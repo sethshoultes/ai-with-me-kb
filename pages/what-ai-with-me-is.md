@@ -4,6 +4,7 @@ summary: AI With Me lets the AI app you already use work on your website and rem
 page_level: public
 topics: [overview, memory, plugins, hosted, roadmap]
 sources:
+  - sethshoultes/ai-with-me-site:.sitekit/layout.json@1d193e0
   - sethshoultes/ai-with-me-dev:docs/architecture/2026-12-05-ai-with-me-family.md@3786f71
   - sethshoultes/ai-with-me-dev#197
   - sethshoultes/ai-with-me-dev#201
@@ -23,11 +24,11 @@ You already talk to an AI app, like Claude, ChatGPT, Gemini or Muse. AI With Me 
 
 ## What you can use today
 
-**Your AI app works on your WordPress site.** Connect your app once. Then say "blog what I did today", and a draft is waiting on your site with a picture and tags. You read it, change what you like, and publish it. It writes drafts unless you switch publishing on for that app, and it never deletes a post.
+**Your AI app works on your WordPress site.** Connect your app once. Then say "blog what I did today", and a draft is waiting on your site with a picture and tags. You read it, change what you like, and publish it. It writes drafts unless you switch publishing on for that app, and AI With Me's own tools never delete a post. Another plugin's tools can, but only if an administrator switches them on. See [What your AI app can and can't do](what-your-app-can-do.md).
 
 **It remembers you.** With the free Memory add-on, your app saves notes on your own site: a plan, a preference, what you decided last week. Next time, in the same app or a different one, it looks the note up instead of asking you again. Your team can share notes too. See [Team memory](team-memory.md).
 
-**No WordPress site?** Sign in at ai-with-me.com with your email and connect your AI apps there. Your notes live where you choose: a private GitHub repository you own, or your own computer.
+**No WordPress site?** Sign in at [mcp.ai-with-me.com/account](https://mcp.ai-with-me.com/account) with your email and connect your AI apps there. Your notes live where you choose: a private GitHub repository you own, or your own computer.
 
 ## How it's put together
 
