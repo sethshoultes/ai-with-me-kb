@@ -10,6 +10,10 @@ For now the pages live here on GitHub. Later, ai-with-me.com will show the same 
 
 | Page | What it covers |
 |---|---|
+| [What AI With Me is](pages/what-ai-with-me-is.md) | What it does for you today, and where it's going |
+| [How connecting works](pages/how-connecting-works.md) | Connecting your AI app to your site, and what the Allow screen asks |
+| [Note levels](pages/note-levels.md) | Private and Public notes, and which of your apps sees which |
+| [Team memory](pages/team-memory.md) | Notes and skills your whole team's AI apps share, approved by a person |
 | [Pricing and services](pages/pricing-and-services.md) | What's free, what the paid plans add, and what is still being decided |
 | [The settings switch](pages/settings-switch.md) | Letting an AI app you trust switch AI With Me's features off for you |
 | [Agent sign-in](pages/agent-sign-in.md) | Letting an AI agent you approve sign in with a one-time email link |
