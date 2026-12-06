@@ -27,7 +27,7 @@ Your memory lives in your AI With Me account. So it isn't tied to this site. Whe
 
 1. Make a free GitHub account, if you don't have one.
 2. Make a new public repository. That's a folder GitHub keeps for you.
-3. Add the home page your AI app writes with you, plus one empty file called `.nojekyll`.
+3. Add the home page your AI app writes with you, plus a file called `.nojekyll` with any one letter in it (GitHub won't save an empty file).
 4. Turn on GitHub Pages: Settings, then Pages, then "Deploy from a branch", `main` and `/ (root)`, then Save.
 5. Wait up to 10 minutes, and open `https://<your GitHub name>.github.io/<repository name>/`.
 
