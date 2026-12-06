@@ -4,6 +4,7 @@ summary: How you connect your AI app to your WordPress site, what the Allow scre
 page_level: public
 topics: [connect, allow-screen, apps, troubleshooting]
 sources:
+  - sethshoultes/ai-with-me-site:.sitekit/layout.json@1d193e0
   - https://ai-with-me.com/connect/ (read 2026-12-06)
   - https://ai-with-me.com/connect/one-try/ (read 2026-12-06)
   - https://ai-with-me.com/docs/ (read 2026-12-06)
@@ -29,21 +30,49 @@ You connect each AI app once. After that, it can leave drafts and, with Memory, 
 
 ## The three steps
 
-1. **Copy your address.** In WordPress, open the AI With Me menu, then Connect an AI app. Pick your app and press Copy address. Lost it? Type your site's address at mcp.ai-with-me.com/find (AI With Me 0.4.2 or newer).
-2. **Paste it into your app** as a custom connector. A connector is how an AI app links to another service.
+1. **Copy your address.** In WordPress, open the AI With Me menu, then Connect an AI app. Pick your app and press Copy address. To start from a phone, scan the QR code there to open the steps with the address ready. Lost it? See [Finding your address](#finding-your-address) below.
+2. **Paste it into your app** as a custom connector. A connector is how an AI app links to another service. Paste only that address. Never type a Client ID, which is a code some apps ask for.
 3. **Sign in and press Allow.** The app sends you to your own site. Sign in with your normal WordPress login, and you'll see the Allow screen.
 
-Our [Connect your AI app](https://ai-with-me.com/connect/) page has the steps for ChatGPT, Claude, Claude Code, Codex, Gemini, Grok and Muse. Any app that lets you add your own connector can connect. Two things to know: on ChatGPT's Pro plan the app can read your site but can't leave drafts, and Muse connects from your computer, not your phone.
+Use your usual browser. If the app opens its own browser and your sign-in page won't load, open the link it shows yourself.
+
+Sign in the usual way. Don't use a password reset to get in, because changing a password disconnects your AI apps. If you got a reset email, you don't need it. If you can't sign in, ask your site's administrator to set you up with a new password, then connect again.
+
+[Connecting each app](connecting-each-app.md) has the steps for ChatGPT, Claude, Claude Code, Codex, Gemini, Grok and Muse. Any app that lets you add your own connector can connect. Two things to know: on ChatGPT's Pro plan the app can read your site but can't leave drafts, and Muse connects from your computer, not your phone.
+
+## Finding your address
+
+Lost the address to paste? Go to [mcp.ai-with-me.com/find](https://mcp.ai-with-me.com/find), type your site's address, like example.com or example.com/blog, and press Find. Your site needs AI With Me 0.4.2 or newer and an https address.
+
+Your own browser asks your site for its AI With Me address, which AI With Me keeps in a small public file on your site, at `/.well-known/ai-catalog.json`. Our server never sees the address you type, and keeps nothing.
+
+- **When the address is on your own site,** or is AI With Me's own mcp.ai-with-me.com, it shows with a Copy button. Paste it into your AI app, then sign in on your site and press Allow.
+- **If your site points somewhere else,** the page names that place and gives no Copy button. Don't connect to it unless you know it.
+- **If it can't find AI With Me,** check the address and update AI With Me to 0.4.2 or newer, or copy the address from the AI With Me menu in WordPress instead.
+
+The page only tells you the address your site gives out. It doesn't prove the site is yours, or that it's safe: anyone can type any address. The Allow screen on your own site is where you check, because that's where you sign in and read whose name the app will act as.
 
 ## What you see on the Allow screen
 
-- **Who's connecting.** "Claude wants to work on yoursite.com", then "Signed in as" and your name. If that's not you, press **Not you?**. The app will act as that person.
+- **Who's connecting.** "Claude wants to work on yoursite.com", then "Signed in as" and your name. Read that name before you press Allow: the app will act as that person. If it isn't you, say an old administrator login your browser kept, press **Not you?**. It signs you out and brings you back to the same Allow screen once you sign in as the right person. Or press Cancel, and nothing is connected.
 - **What it may do.** Write drafts (you publish them), Publish its own posts (like an Author), Edit anything (like an Editor), or Everything I can do (like an Administrator). Anything above your own role is greyed out. An app can never do more than you can.
 - **Which notes it can see**, when Memory is on: Public (ticked to start), Private (unticked), and Team if your site has team memory. See [Note levels](note-levels.md).
 - **What it can use.** Each tool it gets, with a warning for any that can change or remove things.
 - **The app's name and where it sends you back.** Only press Allow if you just started connecting an app yourself.
 
-Publishing is a separate switch. An administrator turns it on under Features, then the person the app acts as presses Let it publish next to that app under Your AI apps. You can change any choice later there, or press Disconnect.
+Publishing is a separate switch, and it stays off until you turn it on. An administrator turns it on under Features, then the person the app acts as presses Let it publish next to that app under Your AI apps.
+
+## After you connect
+
+Under Your AI apps in the AI With Me menu, each app's row says "Acts as" and a name, and whether it can publish. You can change any choice later there. A change to what an app may do saves as soon as you pick.
+
+## Disconnecting an app
+
+Open the AI With Me menu, find the app under Your AI apps, and press Disconnect next to it. Its access stops at once. If you connected an app more than once, disconnect each one.
+
+- **Changing or resetting your password** disconnects all your AI apps too. Each one asks you to connect again.
+- **If you delete a user,** or take away their editing rights, their connections stop working straight away.
+- **Administrators** can see and disconnect every connection. Everyone else sees only their own.
 
 ## When the app waits forever
 
