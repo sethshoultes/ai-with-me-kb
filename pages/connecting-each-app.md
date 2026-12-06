@@ -7,6 +7,8 @@ sources:
   - sethshoultes/ai-with-me-site:.sitekit/layout.json@1d193e0
   - https://ai-with-me.com/connect/
   - https://ai-with-me.com/connect/one-try/
+  - sethshoultes/ai-with-me-cloud:connector/README.md@e6dc81d31
+  - sethshoultes/ai-with-me-cloud:src/oauth/levels.ts@e6dc81d31
 reviewed: 2026-12-06
 status: current
 ---
@@ -116,6 +118,12 @@ Any other AI app works the same way: pick it on Connect an AI app, paste the add
 Using VS Code or Cursor? Our skills set those up too: see [ai-with-me-skills on GitHub](https://github.com/sethshoultes/ai-with-me-skills).
 
 No WordPress site, but a site on Vercel? See [AI With Me on a Vercel site](vercel-site.md).
+
+## Connecting to your AI With Me account instead
+
+If your memory lives in your AI With Me account, not on a WordPress site, every app above connects the same way with one change: the address is `https://mcp.ai-with-me.com`, and you sign in with your email and the code it sends you, not your WordPress login.
+
+For Claude Code, Codex, Cursor and VS Code, one command on your computer does it, for example `npx ai-with-me install claude-code`. Use `codex`, `cursor` or `vscode` in place of `claude-code` for the others.
 
 ## Then ask for a draft
 
