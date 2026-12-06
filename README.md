@@ -11,6 +11,10 @@ For now the pages live here on GitHub. Later, ai-with-me.com will show the same 
 | Page | What it covers |
 |---|---|
 | [Pricing and services](pages/pricing-and-services.md) | What's free, what the paid plans add, and what is still being decided |
+| [The settings switch](pages/settings-switch.md) | Letting an AI app you trust switch AI With Me's features off for you |
+| [Agent sign-in](pages/agent-sign-in.md) | Letting an AI agent you approve sign in with a one-time email link |
+| [Saving notes by WhatsApp](pages/whatsapp.md) | Texting a note to your memory (being built) |
+| [The board, and feedback and reports](pages/board-and-feedback.md) | Asking, sharing, voting, and telling us when something breaks (designed) |
 
 More pages are on the way. Each one goes in this table when it's added.
 
