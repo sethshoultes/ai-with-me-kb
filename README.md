@@ -11,14 +11,25 @@ For now the pages live here on GitHub. Later, ai-with-me.com will show the same 
 | Page | What it covers |
 |---|---|
 | [What AI With Me is](pages/what-ai-with-me-is.md) | What it does for you today, and where it's going |
-| [How connecting works](pages/how-connecting-works.md) | Connecting your AI app to your site, and what the Allow screen asks |
+| [Installing and updating](pages/installing-and-updating.md) | What your site needs, how to install AI With Me, and how updates arrive |
+| [How connecting works](pages/how-connecting-works.md) | Connecting your AI app to your site, what the Allow screen asks, and disconnecting |
+| [Connecting each app](pages/connecting-each-app.md) | The steps for ChatGPT, Claude, Claude Code, Codex, Gemini, Grok and Muse |
+| [AI With Me on a Vercel site](pages/vercel-site.md) | Using AI With Me with no WordPress, on a site hosted on Vercel |
+| [What your AI app can and can't do](pages/what-your-app-can-do.md) | Drafts, publishing and its undo list, and what's out of reach |
+| [What leaves your site](pages/what-leaves-your-site.md) | The three times AI With Me reaches outside your site, and what it keeps |
+| [Add-ons](pages/add-ons.md) | Memory, the post-type store and the other add-ons |
 | [Note levels](pages/note-levels.md) | Private and Public notes, and which of your apps sees which |
 | [Team memory](pages/team-memory.md) | Notes and skills your whole team's AI apps share, approved by a person |
+| [Notes on GitHub](pages/notes-on-github.md) | Keeping your notes in a private GitHub repository you own |
+| [Notes on your computer](pages/notes-on-your-computer.md) | Keeping your notes on your own computer |
+| [Saving an email as a note](pages/email-in.md) | Forwarding an email to your own private address to keep it |
+| [Importing notes](pages/importing-notes.md) | Bringing in what another AI app already knows about you |
 | [Pricing and services](pages/pricing-and-services.md) | What's free, what the paid plans add, and what is still being decided |
 | [The settings switch](pages/settings-switch.md) | Letting an AI app you trust switch AI With Me's features off for you |
 | [Agent sign-in](pages/agent-sign-in.md) | Letting an AI agent you approve sign in with a one-time email link |
 | [Saving notes by WhatsApp](pages/whatsapp.md) | Texting a note to your memory (being built) |
 | [The board, and feedback and reports](pages/board-and-feedback.md) | Asking, sharing, voting, and telling us when something breaks (designed) |
+| [Questions](pages/questions.md) | Multisite, Site Health, home-mcp-bridge, and what MCP and OAuth mean |
 
 More pages are on the way. Each one goes in this table when it's added.
 
