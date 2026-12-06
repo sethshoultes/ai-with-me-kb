@@ -7,7 +7,9 @@ sources:
   - sethshoultes/ai-with-me-site:.sitekit/layout.json@1d193e0
   - https://ai-with-me.com/connect/
   - https://ai-with-me.com/connect/one-try/
-  - sethshoultes/ai-with-me-cloud:connector/README.md@e6dc81d31
+  - sethshoultes/ai-with-me-skills:claude-code/skills/ai-with-me-install-claude-code/SKILL.md@30b40120e
+  - sethshoultes/ai-with-me-skills:codex/ai-with-me-install-codex/SKILL.md@30b40120e
+  - sethshoultes/ai-with-me-skills:vscode/ai-with-me-install-vscode/SKILL.md@30b40120e
   - sethshoultes/ai-with-me-cloud:src/oauth/levels.ts@e6dc81d31
 reviewed: 2026-12-06
 status: current
@@ -123,7 +125,13 @@ No WordPress site, but a site on Vercel? See [AI With Me on a Vercel site](verce
 
 If your memory lives in your AI With Me account, not on a WordPress site, every app above connects the same way with one change: the address is `https://mcp.ai-with-me.com`, and you sign in with your email and the code it sends you, not your WordPress login.
 
-For Claude Code, Codex, Cursor and VS Code, one command on your computer does it, for example `npx ai-with-me install claude-code`. Use `codex`, `cursor` or `vscode` in place of `claude-code` for the others.
+For apps you set up from a terminal:
+
+- **Claude Code:** `claude mcp add --transport http ai-with-me https://mcp.ai-with-me.com`, then `claude mcp login ai-with-me`.
+- **Codex:** `codex mcp add ai-with-me --url https://mcp.ai-with-me.com`, then `codex mcp login ai-with-me`.
+- **VS Code:** `code --add-mcp '{"name":"ai-with-me","type":"http","url":"https://mcp.ai-with-me.com"}'`. VS Code opens the sign-in page when it starts the server.
+
+Each one opens your browser to sign in with your email and press Allow.
 
 ## Then ask for a draft
 
