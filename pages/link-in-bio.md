@@ -10,6 +10,7 @@ sources:
   - sethshoultes/ai-with-me-cloud:src/linkpage/store.ts@e4bd578
   - sethshoultes/ai-with-me-cloud:src/linkpage/state.ts@e4bd578
   - sethshoultes/ai-with-me-cloud:src/linkpage/report.ts@e4bd578
+  - sethshoultes/ai-with-me-cloud:migrations/0043_page_strikes.sql@206af80
   - sethshoultes/ai-with-me-cloud:src/linkpage/model.ts@e4bd578
   - sethshoultes/ai-with-me-cloud:src/linkpage/names.ts@e4bd578
   - sethshoultes/ai-with-me-cloud:src/linkpage/tools.ts@e4bd578
@@ -92,6 +93,8 @@ Changed your mind while a change waits? Ask your app to withdraw it. A waiting e
 Every page has a **Report this page** link at the bottom. Anyone can use it, without an account, to say what's wrong. They pick one reason from a short list. We keep that reason and nothing else: no name, no email address, no words they typed.
 
 A report of phishing (a page trying to get people's passwords or card details) takes the page down at once, unless a person at AI With Me already checked the version it shows. Every other report goes to a person to look at.
+
+If our team takes down your Link in Bio page, we keep a hash of your email address with a count of take-downs, so publishing stays ended if you delete your account and sign up again. It's never your address itself. This isn't on yet.
 
 ## Taking it offline
 
