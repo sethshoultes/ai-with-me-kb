@@ -14,6 +14,7 @@ sources:
   - sethshoultes/ai-with-me-cloud:src/linkpage/ops.ts@5dea38e
   - sethshoultes/ai-with-me-cloud:src/linkpage/store.ts@5dea38e
   - sethshoultes/ai-with-me-cloud:src/pages.ts@5dea38e
+  - sethshoultes/ai-with-me-cloud:pages/wrangler.toml@6253673
   - sethshoultes/ai-with-me-cloud:src/linkpage/model.ts@e4bd578
   - sethshoultes/ai-with-me-cloud:src/linkpage/names.ts@e4bd578
   - sethshoultes/ai-with-me-cloud:src/linkpage/tools.ts@e4bd578
@@ -36,7 +37,7 @@ status: current
 
 A Link in Bio page is one public page with your name, a short bio and your links. You put its address in your social profiles, so people can find everything you do in one place.
 
-Your AI app makes the page and keeps it up to date. You tell it what to change, and it changes it. Each page has its own address, `<your-name>.pages.ai-with-me.com`. It comes with the $10 and $20 plans, one page per account.
+Your AI app makes the page and keeps it up to date. You tell it what to change, and it changes it. Each page has its own address, `<your-name>.aiwithme.link`. It comes with the $10 and $20 plans, one page per account.
 
 ## What goes on it
 
