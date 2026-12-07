@@ -6,11 +6,15 @@ topics: [computer, memory, notes, account]
 sources:
   - sethshoultes/ai-with-me-site:.sitekit/layout.json@1d193e0
   - https://ai-with-me.com/docs/notes-on-your-computer/
-reviewed: 2026-12-06
-status: current
+  - sethshoultes/ai-with-me-dev#92
+  - https://registry.npmjs.org/ai-with-me
+reviewed: 2026-12-07
+status: under review
 ---
 
 # Notes on your computer
+
+**Not available yet.** This needs the `ai-with-me` command on npm, and it isn't published yet, so `npx ai-with-me pair` fails today. Keep your notes in a private GitHub repository for now. This page says how it will work, and it changes when the command is out (sethshoultes/ai-with-me-dev#92).
 
 You can keep your notes on your own Mac or Linux computer. If it's off when your AI app saves a note, the note waits and arrives when the computer is back.
 

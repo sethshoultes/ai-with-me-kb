@@ -14,7 +14,7 @@ sources:
   - https://ai-with-me.com/how-it-works/ (read 2026-12-06)
   - https://ai-with-me.com/add-ons/ (read 2026-12-06)
   - https://ai-with-me.com/docs/ (read 2026-12-06)
-reviewed: 2026-12-06
+reviewed: 2026-12-07
 status: current
 ---
 
@@ -28,7 +28,7 @@ You already talk to an AI app, like Claude, ChatGPT, Gemini or Muse. AI With Me 
 
 **It remembers you.** With the free Memory add-on, your app saves notes on your own site: a plan, a preference, what you decided last week. Next time, in the same app or a different one, it looks the note up instead of asking you again. Your team can share notes too. See [Team memory](team-memory.md).
 
-**No WordPress site?** Sign in at [mcp.ai-with-me.com/account](https://mcp.ai-with-me.com/account) with your email and connect your AI apps there. Your notes live where you choose: a private GitHub repository you own, or your own computer.
+**No WordPress site?** Sign in at [mcp.ai-with-me.com/account](https://mcp.ai-with-me.com/account) with your email and connect your AI apps there. Your notes live in a private GitHub repository you own. Keeping them on your own computer is coming.
 
 ## How it's put together
 
