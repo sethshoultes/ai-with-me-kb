@@ -11,7 +11,7 @@ sources:
   - sethshoultes/ai-with-me-skills:codex/ai-with-me-install-codex/SKILL.md@30b40120e
   - sethshoultes/ai-with-me-skills:vscode/ai-with-me-install-vscode/SKILL.md@30b40120e
   - sethshoultes/ai-with-me-cloud:src/oauth/levels.ts@e6dc81d31
-reviewed: 2026-12-06
+reviewed: 2026-12-07
 status: current
 ---
 
@@ -112,6 +112,7 @@ See Meta's [announcement](https://about.fb.com/news/2026/09/introducing-muse-sma
 - **It asks for a Client ID.** You're on the "Add custom connector" screen in Muse on your phone. That screen can't finish connecting to AI With Me. Close it without typing anything, and do the steps above on your computer.
 - **It says it can't open the page.** Open the link yourself, in the browser you normally use. If Muse gives you no link, remove the connector in Muse, press Disconnect next to it under Your AI apps on your site, and ask Muse again.
 - **You want to start fresh.** Muse treats your address with a slash at the end, or with `?rev=1` added, as the same connector. Remove the connector in Muse's settings, disconnect it on your site under Your AI apps in the AI With Me menu, and then add it again.
+- **Muse is missing tools, like memory.** Its row under Your AI apps says Reconnect to add. See [Reconnecting an app](how-connecting-works.md#reconnecting-an-app).
 
 ## Other apps and editors
 
@@ -139,4 +140,4 @@ Tell your AI app your idea for a post. It leaves a draft on your site and gives 
 
 It writes drafts by default. To have it publish for you, an administrator turns publishing on in the AI With Me menu, under Features. Then the person the app acts as presses **Let it publish** next to that app under Your AI apps, where each app says whether it can publish.
 
-To stop an app, open the AI With Me menu on your site, find it under Your AI apps, and press **Disconnect**.
+To stop an app, open the AI With Me menu on your site, find it under Your AI apps, and press **Disconnect**. If an app's row says Reconnect to add, see [Reconnecting an app](how-connecting-works.md#reconnecting-an-app).
