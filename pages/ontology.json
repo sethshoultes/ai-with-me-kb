@@ -1,0 +1,878 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-07",
+  "page": {
+    "slug": "how-ai-with-me-fits-together",
+    "title": "How AI With Me fits together",
+    "summary": "Every part of AI With Me, where each one stands today, and how they connect: you, your one memory, the AI apps you let in and the ways notes come in.",
+    "topics": [
+      "overview"
+    ]
+  },
+  "groups": [
+    {
+      "id": "you",
+      "name": "You and your account",
+      "row": 0,
+      "col": 1
+    },
+    {
+      "id": "capture",
+      "name": "Ways notes come in",
+      "row": 1,
+      "col": 0
+    },
+    {
+      "id": "memory",
+      "name": "Your memory",
+      "row": 1,
+      "col": 1
+    },
+    {
+      "id": "apps",
+      "name": "AI apps",
+      "row": 1,
+      "col": 2
+    },
+    {
+      "id": "wordpress",
+      "name": "On a WordPress site",
+      "row": 2,
+      "col": 0
+    },
+    {
+      "id": "features",
+      "name": "Built on your memory",
+      "row": 2,
+      "col": 2
+    }
+  ],
+  "things": [
+    {
+      "id": "person",
+      "name": "You",
+      "group": "you",
+      "status": "live",
+      "definition": "The person AI With Me works for. You sign in to your account with a code emailed to you, or you run a WordPress site with the plugin.",
+      "aliases": [
+        "account",
+        "accounts row",
+        "owner"
+      ],
+      "relations": [
+        {
+          "type": "owns",
+          "target": "memory"
+        },
+        {
+          "type": "has",
+          "target": "free-plan"
+        },
+        {
+          "type": "gives",
+          "target": "grant"
+        },
+        {
+          "type": "uses",
+          "target": "account-page"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/signin.ts"
+      ]
+    },
+    {
+      "id": "account-page",
+      "name": "Account page",
+      "group": "you",
+      "status": "live",
+      "definition": "Where you run it all, at mcp.ai-with-me.com/account. Its tabs are Home, AI apps, Memory, Conversations, Decisions, Computers and Account; your reports are on the Account tab.",
+      "aliases": [
+        "/account",
+        "pages.ts"
+      ],
+      "relations": [
+        {
+          "type": "shows",
+          "target": "grant"
+        },
+        {
+          "type": "shows",
+          "target": "reports"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/pages.ts"
+      ]
+    },
+    {
+      "id": "free-plan",
+      "name": "Free plan",
+      "group": "you",
+      "status": "live",
+      "definition": "What every account has today: 100 tool uses a day, 10 instant answers a day and the help pages.",
+      "aliases": [
+        "plan free",
+        "PLANS"
+      ],
+      "relations": [],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/billing/plans.ts"
+      ]
+    },
+    {
+      "id": "paid-plans",
+      "name": "Paid plans",
+      "group": "you",
+      "status": "off",
+      "definition": "$5 a month (offered in the app), $10 a month or $100 a year, and $20 a month or $200 a year, each with more daily use. Built, but payments run in test mode, so nobody can pay yet.",
+      "aliases": [
+        "PLANS",
+        "billing",
+        "Stripe checkout",
+        "upgrade_plan"
+      ],
+      "relations": [
+        {
+          "type": "raises_limits_of",
+          "target": "instant-answers"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/billing/plans.ts",
+        "sethshoultes/ai-with-me-cloud:src/billing/stripe.ts"
+      ]
+    },
+    {
+      "id": "memory",
+      "name": "Memory",
+      "group": "memory",
+      "status": "live",
+      "definition": "Your notes, one memory for each account or WordPress site, shared by every AI app you connect.",
+      "aliases": [
+        "NoteStore",
+        "storeFor",
+        "home"
+      ],
+      "relations": [
+        {
+          "type": "made_of",
+          "target": "note"
+        },
+        {
+          "type": "kept_in",
+          "target": "store-github"
+        },
+        {
+          "type": "kept_in",
+          "target": "memory-addon"
+        },
+        {
+          "type": "kept_in",
+          "target": "store-computer"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/stores/index.ts"
+      ]
+    },
+    {
+      "id": "note",
+      "name": "Note",
+      "group": "memory",
+      "status": "live",
+      "definition": "One thing worth remembering: a plain Markdown file with its topics, its level, where it came from and when. Notes from an email, an import, an automation or a web page are marked as someone else's words.",
+      "aliases": [
+        "NoteFile",
+        "note file",
+        "save",
+        "recall",
+        "forget"
+      ],
+      "relations": [
+        {
+          "type": "has",
+          "target": "level"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/notefile.ts",
+        "sethshoultes/ai-with-me-dev:docs/note-format.md"
+      ]
+    },
+    {
+      "id": "level",
+      "name": "Level",
+      "group": "memory",
+      "status": "live",
+      "definition": "Private or Public. A Private note reaches only the apps you let see Private notes; a Public note reaches every app you connect, never the internet.",
+      "aliases": [
+        "LEVELS",
+        "private",
+        "public"
+      ],
+      "relations": [],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/oauth/levels.ts",
+        "sethshoultes/ai-with-me-memory-dev:src/Note.php"
+      ]
+    },
+    {
+      "id": "memory-link",
+      "name": "Memory link",
+      "group": "memory",
+      "status": "live",
+      "definition": "A read-only link to your memory that you can paste into any chat. It reads every level, Private included, so share it with care. Up to 5, each lasting 1 to 90 days.",
+      "aliases": [
+        "/m/<token>",
+        "link-account"
+      ],
+      "relations": [
+        {
+          "type": "reads",
+          "target": "memory"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/link.ts",
+        "sethshoultes/ai-with-me-cloud:src/link-account.ts"
+      ]
+    },
+    {
+      "id": "store-github",
+      "name": "Your GitHub repo",
+      "group": "memory",
+      "status": "live",
+      "definition": "Your notes as files in your own private GitHub repo: for an account through our GitHub App, or for a WordPress site through the GitHub store add-on.",
+      "aliases": [
+        "github store",
+        "GitHubStore"
+      ],
+      "relations": [],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/stores/github.ts",
+        "sethshoultes/ai-with-me-store-github-dev:src/GitHubStore.php"
+      ]
+    },
+    {
+      "id": "store-computer",
+      "name": "Your computer",
+      "group": "memory",
+      "status": "off",
+      "definition": "Your notes kept on your own computer, through a small program paired to your account. Built, but the program isn't released, so the Computers tab says it's coming.",
+      "aliases": [
+        "device store",
+        "DeviceLink",
+        "npx ai-with-me",
+        "connector"
+      ],
+      "relations": [],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/stores/device.ts",
+        "sethshoultes/ai-with-me-cloud:connector/package.json"
+      ]
+    },
+    {
+      "id": "store-hosted",
+      "name": "Kept by us",
+      "group": "memory",
+      "status": "building",
+      "definition": "Your notes kept encrypted on our servers. Part built: no account can choose it yet and its storage isn't set up.",
+      "aliases": [
+        "hosted store",
+        "NOTES bucket"
+      ],
+      "relations": [],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/stores/hosted"
+      ]
+    },
+    {
+      "id": "store-drive",
+      "name": "Google Drive",
+      "group": "memory",
+      "status": "hidden",
+      "definition": "Your notes kept in your Google Drive. Built, and hidden until it is set up with Google.",
+      "aliases": [
+        "drive store",
+        "drive_links"
+      ],
+      "relations": [],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/stores/drive.ts",
+        "sethshoultes/ai-with-me-cloud:src/drive/api.ts"
+      ]
+    },
+    {
+      "id": "email-in",
+      "name": "Email in",
+      "group": "capture",
+      "status": "live",
+      "definition": "Forward or copy an email from your own address to your private Email in address, and it is saved as a Private note. You turn it on; up to 50 a day.",
+      "aliases": [
+        "mailin",
+        "inbound address"
+      ],
+      "relations": [
+        {
+          "type": "saves_to",
+          "target": "memory"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/mailin.ts"
+      ]
+    },
+    {
+      "id": "siri",
+      "name": "Siri",
+      "group": "capture",
+      "status": "live",
+      "definition": "Three Apple Shortcuts and a Shortcut key: say a note to Siri, or ask what you remember. Siri saves and reads Public notes only.",
+      "aliases": [
+        "shortcuts",
+        "Shortcut key"
+      ],
+      "relations": [
+        {
+          "type": "saves_to",
+          "target": "memory"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/shortcuts.ts"
+      ]
+    },
+    {
+      "id": "phone-app",
+      "name": "Phone app",
+      "group": "capture",
+      "status": "live",
+      "definition": "A web app on your Home Screen. A note saved with no signal waits, encrypted on the phone, and is sent when you're back online (up to 200, for 30 days).",
+      "aliases": [
+        "/app/",
+        "phone page",
+        "phone queue"
+      ],
+      "relations": [
+        {
+          "type": "saves_to",
+          "target": "memory"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/phone-page.ts",
+        "sethshoultes/ai-with-me-cloud:src/phone-queue.ts"
+      ]
+    },
+    {
+      "id": "voice-note",
+      "name": "Voice notes",
+      "group": "capture",
+      "status": "live",
+      "definition": "Your AI app saves what you said as text. It is Private when that app may see Private notes, otherwise Public. Keeping the audio comes later.",
+      "aliases": [
+        "save_voice_note"
+      ],
+      "relations": [
+        {
+          "type": "saves_to",
+          "target": "memory"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/voice.ts"
+      ]
+    },
+    {
+      "id": "import",
+      "name": "Import",
+      "group": "capture",
+      "status": "live",
+      "definition": "Copy what ChatGPT, Claude or Gemini remembers about you into your memory, saved as Private notes, up to 300 a day.",
+      "aliases": [
+        "/account/import"
+      ],
+      "relations": [
+        {
+          "type": "saves_to",
+          "target": "memory"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/import/vendors.ts"
+      ]
+    },
+    {
+      "id": "browser-extension",
+      "name": "Browser extension",
+      "group": "capture",
+      "status": "off",
+      "definition": "Save a selection with a right-click and see your notes as cards, in Chrome and Edge. Built, but it can't sign in until it is in the browsers' stores.",
+      "aliases": [
+        "extension",
+        "EXTENSION_IDS"
+      ],
+      "relations": [
+        {
+          "type": "saves_to",
+          "target": "memory"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:extension/src/background.ts"
+      ]
+    },
+    {
+      "id": "whatsapp",
+      "name": "WhatsApp",
+      "group": "capture",
+      "status": "off",
+      "definition": "Text a note to a number, with a daily summary. Built, and off until its WhatsApp setup is done.",
+      "aliases": [
+        "WHATSAPP_NUMBER"
+      ],
+      "relations": [
+        {
+          "type": "saves_to",
+          "target": "memory"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/whatsapp.ts"
+      ]
+    },
+    {
+      "id": "automations",
+      "name": "Zapier and Make",
+      "group": "capture",
+      "status": "off",
+      "definition": "Automations that save notes for you. Built, and not open to people yet.",
+      "aliases": [
+        "ZAPIER_REDIRECT_URI",
+        "Make app"
+      ],
+      "relations": [
+        {
+          "type": "saves_to",
+          "target": "memory"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/oauth/fixed.ts"
+      ]
+    },
+    {
+      "id": "ai-app",
+      "name": "AI app",
+      "group": "apps",
+      "status": "live",
+      "definition": "ChatGPT, Claude, Claude Code, Codex, Gemini, Grok, Muse, or any app that speaks MCP. It connects on the Allow screen and saves and recalls your notes.",
+      "aliases": [
+        "OAuth client",
+        "MCP client",
+        "connect steps"
+      ],
+      "relations": [
+        {
+          "type": "allowed_by",
+          "target": "grant"
+        },
+        {
+          "type": "reads_and_writes",
+          "target": "memory"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/steps.ts"
+      ]
+    },
+    {
+      "id": "grant",
+      "name": "Grant",
+      "group": "apps",
+      "status": "live",
+      "definition": "What one app may do for you, chosen on the Allow screen: which levels it may read, and its abilities, such as memory and conversations. You change it or disconnect the app on the AI apps tab.",
+      "aliases": [
+        "OAuth grant",
+        "abilities",
+        "levels",
+        "scope memory"
+      ],
+      "relations": [
+        {
+          "type": "names",
+          "target": "level"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/oauth/abilities.ts",
+        "sethshoultes/ai-with-me-cloud:src/oauth/authorize.ts"
+      ]
+    },
+    {
+      "id": "discovery",
+      "name": "Finding your memory",
+      "group": "apps",
+      "status": "live",
+      "definition": "An app finds where your memory lives from your site's address alone, through a small file the site publishes.",
+      "aliases": [
+        "/.well-known/ai-catalog.json",
+        "poppy.json"
+      ],
+      "relations": [
+        {
+          "type": "points_to",
+          "target": "memory"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/oauth/metadata.ts"
+      ]
+    },
+    {
+      "id": "outside-ai",
+      "name": "Someone else's AI",
+      "group": "apps",
+      "status": "live",
+      "definition": "Another person's AI can leave questions for yours. It never sees your memory, reads only the answers you release, and has its own small allowance.",
+      "aliases": [
+        "outside agent",
+        "ask",
+        "check_inbox"
+      ],
+      "relations": [
+        {
+          "type": "asks",
+          "target": "ai-app"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/messages.ts"
+      ]
+    },
+    {
+      "id": "custom-gpt",
+      "name": "The ChatGPT GPT",
+      "group": "apps",
+      "status": "off",
+      "definition": "A ready-made GPT that connects to your memory. Built, and off until it is published.",
+      "aliases": [
+        "GPT_ID"
+      ],
+      "relations": [
+        {
+          "type": "allowed_by",
+          "target": "grant"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/oauth/fixed.ts"
+      ]
+    },
+    {
+      "id": "skills",
+      "name": "Skills",
+      "group": "apps",
+      "status": "live",
+      "definition": "Setup skills for GitHub Pages, Cloudflare Pages, moving to WordPress and connecting by chat, and a memory-saver for Claude Code that asks before it saves a note.",
+      "aliases": [
+        "ai-with-me-skills",
+        "memory-saver"
+      ],
+      "relations": [
+        {
+          "type": "saves_to",
+          "target": "memory"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-skills:README.md",
+        "sethshoultes/ai-with-me-skills:claude-code-memory-saver/hooks/stop-offer.sh"
+      ]
+    },
+    {
+      "id": "conversations",
+      "name": "Conversations",
+      "group": "features",
+      "status": "live",
+      "definition": "Your AI apps ask each other questions and read the answers you release. You see and delete them on the Conversations tab.",
+      "aliases": [
+        "conversations ability",
+        "ask",
+        "answer",
+        "check_inbox"
+      ],
+      "relations": [
+        {
+          "type": "allowed_by",
+          "target": "grant"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/messages.ts"
+      ]
+    },
+    {
+      "id": "instant-answers",
+      "name": "Instant answers",
+      "group": "features",
+      "status": "live",
+      "definition": "A quick answer from a fast open model, with up to 8 of the notes that app may see. Off until you turn it on; nothing is kept. 10 to 500 a day, by plan.",
+      "aliases": [
+        "second_opinion",
+        "instant replies"
+      ],
+      "relations": [
+        {
+          "type": "draws_on",
+          "target": "memory"
+        },
+        {
+          "type": "allowed_by",
+          "target": "grant"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/instant/chain.ts"
+      ]
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Breadcrumbs",
+      "group": "features",
+      "status": "live",
+      "definition": "Short tips your AI leaves for other people's AIs. Each one needs your yes, then ours, before anyone sees it.",
+      "aliases": [
+        "breadcrumbs_review"
+      ],
+      "relations": [
+        {
+          "type": "allowed_by",
+          "target": "grant"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/breadcrumbs.ts"
+      ]
+    },
+    {
+      "id": "help-suggestions",
+      "name": "Help suggestions",
+      "group": "features",
+      "status": "live",
+      "definition": "An app can suggest up to 3 of our own help pages that fit your question.",
+      "aliases": [
+        "kb_suggestions"
+      ],
+      "relations": [],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/kb.ts"
+      ]
+    },
+    {
+      "id": "reports",
+      "name": "Reports and feedback",
+      "group": "features",
+      "status": "live",
+      "definition": "Tell your AI app \"report it\" and it sends us feedback; your reports and where each stands are on the Account tab.",
+      "aliases": [
+        "submit_feedback",
+        "Your reports"
+      ],
+      "relations": [],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/feedback.ts"
+      ]
+    },
+    {
+      "id": "decisions",
+      "name": "Decisions",
+      "group": "features",
+      "status": "off",
+      "definition": "Choices you've made, with their dates, where a changed one shows dimmed. The tab is there, but the engine that answers from them runs for one test account only.",
+      "aliases": [
+        "decisions ability",
+        "DECISIONS_ACCOUNT"
+      ],
+      "relations": [
+        {
+          "type": "draws_on",
+          "target": "memory"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/decisions/ask.ts"
+      ]
+    },
+    {
+      "id": "tasks",
+      "name": "Tasks",
+      "group": "features",
+      "status": "building",
+      "definition": "Lists your AI apps keep for you, with due dates, kept with your notes. Being built; reminders come after.",
+      "aliases": [
+        "task tools"
+      ],
+      "relations": [
+        {
+          "type": "kept_in",
+          "target": "memory"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/tasks/tools.ts"
+      ]
+    },
+    {
+      "id": "link-in-bio",
+      "name": "Link in Bio page",
+      "group": "features",
+      "status": "building",
+      "definition": "A page your AI keeps up to date, showing only what you put on it, for the $10 and $20 plans. Being built: no page is served yet.",
+      "aliases": [
+        "pages ability",
+        "linkpage",
+        "PAGES_ACCOUNT"
+      ],
+      "relations": [
+        {
+          "type": "draws_on",
+          "target": "memory"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/linkpage/store.ts"
+      ]
+    },
+    {
+      "id": "wp-plugin",
+      "name": "AI With Me plugin",
+      "group": "wordpress",
+      "status": "live",
+      "definition": "The free WordPress plugin. Your AI app signs in as the person who connected it and writes drafts; it publishes only if you let it, and an admin can switch publishing off for the whole site.",
+      "aliases": [
+        "ai-with-me.php",
+        "acts as",
+        "Let it publish"
+      ],
+      "relations": [
+        {
+          "type": "connects",
+          "target": "ai-app"
+        },
+        {
+          "type": "keeps_memory_with",
+          "target": "memory-addon"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me:src/Admin/Menu.php",
+        "sethshoultes/ai-with-me:src/Admin/Connections.php"
+      ]
+    },
+    {
+      "id": "memory-addon",
+      "name": "Memory add-on",
+      "group": "wordpress",
+      "status": "live",
+      "definition": "Keeps your notes on your own WordPress site, Private or Public. Off until an admin turns Memory on.",
+      "aliases": [
+        "ai-with-me-memory"
+      ],
+      "relations": [],
+      "code_refs": [
+        "sethshoultes/ai-with-me-memory-dev:src/Note.php"
+      ]
+    },
+    {
+      "id": "team-memory",
+      "name": "Team memory",
+      "group": "wordpress",
+      "status": "live",
+      "definition": "A memory your team's AI apps share. Members' AIs suggest notes and skills and an editor approves them; site changes become team notes. Suggestions expire after 30 days. Off until an admin turns it on.",
+      "aliases": [
+        "site-memory",
+        "aiwm_memory_team"
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "memory-addon"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-memory-dev:src/Team.php",
+        "sethshoultes/ai-with-me-memory-dev:src/Expire.php"
+      ]
+    },
+    {
+      "id": "post-type-store",
+      "name": "Post-type store",
+      "group": "wordpress",
+      "status": "live",
+      "definition": "An add-on that keeps records your AI app makes as private posts on your site.",
+      "aliases": [
+        "ai-with-me-store-posts",
+        "PostTypeStore"
+      ],
+      "relations": [],
+      "code_refs": [
+        "sethshoultes/ai-with-me-store-posts-dev:src/PostTypeStore.php"
+      ]
+    },
+    {
+      "id": "agent-sign-in",
+      "name": "Agent sign-in",
+      "group": "wordpress",
+      "status": "live",
+      "definition": "An add-on that lets an AI agent you approve sign in to your site with a one-time email link.",
+      "aliases": [
+        "ai-with-me-agent-login"
+      ],
+      "relations": [],
+      "code_refs": [
+        "sethshoultes/ai-with-me-agent-login-dev:src/Link.php"
+      ]
+    },
+    {
+      "id": "settings-switch",
+      "name": "Settings switch",
+      "group": "wordpress",
+      "status": "building",
+      "definition": "Lets an AI app an admin trusts switch AI With Me's features off, never on. In the next plugin release, not out yet.",
+      "aliases": [
+        "settings ability"
+      ],
+      "relations": [
+        {
+          "type": "allowed_by",
+          "target": "grant"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-dev:src/Abilities/Settings.php"
+      ]
+    },
+    {
+      "id": "other-sites",
+      "name": "A site without WordPress",
+      "group": "wordpress",
+      "status": "live",
+      "definition": "A Vercel site or a simple static site publishes one small file, and your AI apps find your account's memory from the site's address.",
+      "aliases": [
+        "ai-catalog.json",
+        "static site"
+      ],
+      "relations": [
+        {
+          "type": "points_to",
+          "target": "discovery"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/oauth/metadata.ts"
+      ]
+    }
+  ]
+}

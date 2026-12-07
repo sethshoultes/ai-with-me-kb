@@ -11,6 +11,7 @@ For now the pages live here on GitHub. Later, ai-with-me.com will show the same 
 | Page | What it covers |
 |---|---|
 | [What AI With Me is](pages/what-ai-with-me-is.md) | What it does for you today, and where it's going |
+| [How AI With Me fits together](pages/ontology.json) | Every part, where it stands and how they connect. The file is the source; the page on ai-with-me.com is made from it |
 | [Installing and updating](pages/installing-and-updating.md) | What your site needs, how to install AI With Me, and how updates arrive |
 | [How connecting works](pages/how-connecting-works.md) | Connecting your AI app to your site, what the Allow screen asks, and disconnecting |
 | [Connecting your AI to your WordPress site, by chat](pages/connect-your-ai-by-chat.md) | Your AI reads your site, sets up your memory and connects itself, including Agent sign-in |
@@ -38,6 +39,10 @@ For now the pages live here on GitHub. Later, ai-with-me.com will show the same 
 | [Payment links from an AI agent](pages/agent-payment-links.md) | What an agent can and can't do with payment links (test mode for now) |
 | [The board, and feedback and reports](pages/board-and-feedback.md) | Asking, sharing, voting, and telling us when something breaks (designed) |
 | [Questions](pages/questions.md) | Multisite, Site Health, home-mcp-bridge, and what MCP and OAuth mean |
+
+## The map for agents
+
+`pages/ontology.json` is the one source for what each part of AI With Me is, where it stands (live, off, hidden or building), what the code calls it, how it connects to the others and which files make it real. AI apps and agents ground on it; it is served at https://ai-with-me.com/ontology.json, and the page "How AI With Me fits together" is made from it. A change that adds or changes a kind of thing updates this file in the same pull request.
 
 More pages are on the way. Each one goes in this table when it's added.
 
