@@ -19,6 +19,7 @@ For now the pages live here on GitHub. Later, ai-with-me.com will show the same 
 | [What your AI app can and can't do](pages/what-your-app-can-do.md) | Drafts, publishing and its undo list, and what's out of reach |
 | [What leaves your site](pages/what-leaves-your-site.md) | The three times AI With Me reaches outside your site, and what it keeps |
 | [Add-ons](pages/add-ons.md) | Memory, the post-type store and the other add-ons |
+| [Where your notes live, and what AI With Me keeps](pages/words-and-trust.md) | What AI With Me keeps, what stays behind when you forget or delete, and what each word on your account means |
 | [Note levels](pages/note-levels.md) | Private and Public notes, and which of your apps sees which |
 | [Team memory](pages/team-memory.md) | Notes and skills your whole team's AI apps share, approved by a person |
 | [Notes on GitHub](pages/notes-on-github.md) | Keeping your notes in a private GitHub repository you own |
