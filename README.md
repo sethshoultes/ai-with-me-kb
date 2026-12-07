@@ -26,6 +26,7 @@ For now the pages live here on GitHub. Later, ai-with-me.com will show the same 
 | [Importing notes](pages/importing-notes.md) | Bringing in what another AI app already knows about you |
 | [Build a site on GitHub Pages](pages/site-on-github-pages.md) | Your first website, with a memory that follows you to every site and app |
 | [Build a site on Cloudflare Pages](pages/site-on-cloudflare-pages.md) | Your first website by drag and drop, with a memory that follows you |
+| [Moving between a static site and WordPress](pages/static-site-and-wordpress.md) | Going from a simple site to WordPress, or back, with your memory |
 | [Pricing and services](pages/pricing-and-services.md) | What's free, what the paid plans add, and what is still being decided |
 | [The settings switch](pages/settings-switch.md) | Letting an AI app you trust switch AI With Me's features off for you |
 | [Agent sign-in](pages/agent-sign-in.md) | Letting an AI agent you approve sign in with a one-time email link |
