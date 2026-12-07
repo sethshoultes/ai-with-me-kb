@@ -1,6 +1,6 @@
 ---
 title: AI With Me on a Vercel site
-summary: With one small file, your site on Vercel can say where your AI With Me memory lives, while your notes stay in a store you choose.
+summary: With one small file, your site on Vercel can say where your AI With Me memory lives, while your notes stay in storage you choose.
 page_level: public
 topics: [vercel, connect, account, memory]
 sources:
@@ -12,7 +12,7 @@ status: current
 
 # AI With Me on a Vercel site
 
-No WordPress? Your site on Vercel can still say where your memory lives, with one small file. It works with your AI With Me account at mcp.ai-with-me.com, and your notes stay in a store you choose.
+No WordPress? Your site on Vercel can still say where your memory lives, with one small file. It works with your AI With Me account at mcp.ai-with-me.com, and your notes stay in storage you choose.
 
 ## Set it up once
 
