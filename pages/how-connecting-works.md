@@ -60,7 +60,7 @@ The page only tells you the address your site gives out. It doesn't prove the si
 ## What you see on the Allow screen
 
 - **Who's connecting.** "Claude wants to work on yoursite.com", then "Signed in as" and your name. Read that name before you press Allow: the app will act as that person. If it isn't you, say an old administrator login your browser kept, press **Not you?**. It signs you out and brings you back to the same Allow screen once you sign in as the right person. Or press Cancel, and nothing is connected.
-- **What it may do.** Write drafts (you publish them), Publish its own posts (like an Author), Edit anything (like an Editor), or Everything I can do (like an Administrator). Anything above your own role is greyed out. An app can never do more than you can. The first time, it suggests Publish its own posts, and publishing stays off until you press Let it publish under Your AI apps. After that, it starts on whatever you picked last time. From AI With Me 0.4.7 this is the only place you choose; there are no role cards on the Connect tab.
+- **What it may do.** Write drafts (you publish them), Publish its own posts (like an Author), Edit anything (like an Editor), or Everything I can do (like an Administrator). Anything above your own role is greyed out. An app can never do more than you can. The first time, it suggests Publish its own posts, and publishing stays off until you press Let it publish under Your AI apps. After that, it starts on whatever you picked last time. The Allow screen is the only place you choose this.
 - **Which notes it can see**, when Memory is on: Public (ticked to start), Private (unticked), and Team if your site has team memory. See [Note levels](note-levels.md).
 - **What it can use.** Each tool it gets, with a warning for any that can change or remove things.
 - **The app's name and where it sends you back.** Only press Allow if you just started connecting an app yourself.
@@ -73,19 +73,17 @@ Under Your AI apps in the AI With Me menu, each app's row says whose account it 
 
 ## Reconnecting an app
 
-Reconnect ends an app's connection so it signs in again, and you get the Allow screen. Use it to give an app memory or new tools, or to choose again what it may do. Your notes stay.
+Reconnect ends an app's connection so it signs in again, and you get the Allow screen. Use it to give an app memory or new tools, or to choose again what it may do and who it acts as. Your notes stay.
 
-Each of your own apps has **Reconnect** on its row under Your AI apps (from AI With Me 0.4.8). When AI With Me gets new tools, an app you connected earlier doesn't have them yet, and its row says **Reconnect to add** and the tools' names instead.
+Each of your own apps has **Reconnect** on its row under Your AI apps. When AI With Me gets new tools, an app you connected earlier doesn't have them yet, and its row says **Reconnect to add** and the tools' names instead.
 
 1. Press **Reconnect** (or **Reconnect to add …**). A question opens on the page. Press the button inside it. This ends that connection.
 2. Use AI With Me in the app again. It should ask you to sign in. If it doesn't, remove its connector in the app and add it again with your address.
-3. Sign in, read the "Signed in as" name, and on the Allow screen pick what it may do and which notes it can see. Then press Allow.
+3. Sign in, and read the "Signed in as" name. If it isn't the person the app should act as, press **Not you?** and sign in as them; you come back to the same Allow screen. Then pick what it may do and which notes it can see, and press Allow.
 
 Only the person an app acts as can reconnect it. On someone else's app you see a line like "Connected by Jane. Only Jane can reconnect it.", with no button.
 
-On AI With Me 0.4.7, only an app missing tools has Reconnect. Before 0.4.7, Reconnect only opened the Connect tab, which can't add tools or memory. On those versions, disconnect the app, remove its connector in the app, and connect again.
-
-**If an app acts as the wrong person,** say an administrator login your browser kept, Reconnect can't change that. Disconnect it, sign in to WordPress as the right person, and connect again.
+**If an app acts as the wrong person,** say an administrator login your browser kept, Reconnect fixes that too: on the Allow screen, press **Not you?** and sign in as the right person (step 3).
 
 ## Disconnecting an app
 
