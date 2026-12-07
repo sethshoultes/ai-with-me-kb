@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "updated": "2026-12-07",
   "page": {
     "slug": "how-ai-with-me-fits-together",
@@ -53,7 +53,7 @@
       "name": "You",
       "group": "you",
       "status": "live",
-      "definition": "The person AI With Me works for. You sign in to your account with a code emailed to you, or you run a WordPress site with the plugin.",
+      "definition": "The person AI With Me works for. You sign in to your account with a code emailed to you, or you run a WordPress site with the plugin, and you give each AI app a grant: what it may do for you.",
       "aliases": [
         "account",
         "accounts row",
@@ -492,12 +492,13 @@
       "name": "Grant",
       "group": "apps",
       "status": "live",
-      "definition": "What one app may do for you, chosen on the Allow screen: which levels it may read, and its abilities, such as memory and conversations. You change it or disconnect the app on the AI apps tab.",
+      "definition": "What one app may do for you, chosen on the Allow screen: which levels it may read, and its abilities, such as memory, conversations and, once its box is on the Allow screen, tasks. You change it or disconnect the app on the AI apps tab.",
       "aliases": [
         "OAuth grant",
         "abilities",
         "levels",
-        "scope memory"
+        "scope memory",
+        "tasks ability"
       ],
       "relations": [
         {
@@ -710,7 +711,7 @@
       "name": "Tasks",
       "group": "features",
       "status": "building",
-      "definition": "Lists your AI apps keep for you, with due dates, kept with your notes. Being built; reminders come after.",
+      "definition": "Lists your AI apps keep for you, with due dates, kept with your notes. Being built: the task tools and their ability exist, but no Allow screen grants them yet; reminders come after.",
       "aliases": [
         "task tools"
       ],
