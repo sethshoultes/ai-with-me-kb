@@ -11,6 +11,8 @@ sources:
   - sethshoultes/ai-with-me-cloud:src/linkpage/state.ts@e4bd578
   - sethshoultes/ai-with-me-cloud:src/linkpage/report.ts@e4bd578
   - sethshoultes/ai-with-me-cloud:migrations/0043_page_strikes.sql@206af80
+  - sethshoultes/ai-with-me-cloud:src/linkpage/store.ts@7cd3d6ed
+  - sethshoultes/ai-with-me-cloud:src/linkpage/account.ts@7cd3d6ed
   - sethshoultes/ai-with-me-cloud:src/linkpage/ops.ts@5dea38e
   - sethshoultes/ai-with-me-cloud:src/linkpage/store.ts@5dea38e
   - sethshoultes/ai-with-me-cloud:src/pages.ts@5dea38e
@@ -104,6 +106,14 @@ If our team takes your page down, we keep a count of take-downs against a hash o
 
 Ask your app to take your page offline, and it's gone on the next view. You can publish it again later. You can take it offline on any plan, even after your plan has ended.
 
+## Search engines
+
+A page asks search engines not to list it until you turn on **Let search engines list my page**, on your account page under **AI apps**. Your AI app can't turn it on for you. Turn it off and search engines stop listing the page, though a listing can take a while to go.
+
+While it's on, a person at AI With Me checks every change before it shows, so search engines only ever see a version a person checked. While a change waits, the page stays listed on the version they last checked. Your AI app can withdraw the change, or you can turn listing off to make quick edits.
+
+A page isn't listed while it isn't showing, while our team's take-down of it stands, or while your plan has ended. Downloads and the preview are never listed. This isn't on yet.
+
 ## Download your page
 
 Your page is yours. On your account page, under **AI apps**, you can download it as HTML, to put up on your own site, or as JSON, its words and links as data. The HTML has no Report link. You can download it whatever state the page is in, offline included. Your AI app can then put it up for you on GitHub Pages, Cloudflare Pages or WordPress.
@@ -114,10 +124,6 @@ Your page is yours. On your account page, under **AI apps**, you can download it
 - **A refund or a dispute:** your page goes offline at once.
 - **90 days after it goes offline,** the page is deleted. Until then you can still download it. Its name then waits 90 days before anyone else can take it.
 - **Your plan comes back** before the page is deleted: it goes live again.
-
-## Still being built
-
-- **Search engines.** Every page asks search engines not to list it for now. Letting you choose is planned.
 
 ## Still being decided
 
