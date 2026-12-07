@@ -34,7 +34,7 @@ For now the pages live here on GitHub. Later, ai-with-me.com will show the same 
 | [Pricing and services](pages/pricing-and-services.md) | What's free, what the paid plans add, and what is still being decided |
 | [The settings switch](pages/settings-switch.md) | Letting an AI app you trust switch AI With Me's features off for you |
 | [Agent sign-in](pages/agent-sign-in.md) | Letting an AI agent you approve sign in with a one-time email link |
-| [Saving notes by WhatsApp](pages/whatsapp.md) | Texting a note to your memory (being built) |
+| [Saving notes by WhatsApp](pages/whatsapp.md) | Texting a note to your memory (no WhatsApp number connected yet) |
 | [Your reports](pages/your-reports.md) | Telling your AI app "report it", and where each report stands |
 | [Your Link in Bio page](pages/link-in-bio.md) | A public page of your links, at `<your-name>.aiwithme.link`, that your AI app keeps up to date |
 | [Payment links from an AI agent](pages/agent-payment-links.md) | What an agent can and can't do with payment links (test mode for now) |
