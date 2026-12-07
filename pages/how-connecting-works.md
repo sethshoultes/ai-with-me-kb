@@ -17,6 +17,8 @@ sources:
   - sethshoultes/ai-with-me-dev#229
   - sethshoultes/ai-with-me-dev#230
   - sethshoultes/ai-with-me-dev#233
+  - sethshoultes/ai-with-me-dev#243
+  - https://ai-with-me.com/updates/ai-with-me-0.4.13.zip (src/Admin/Connections.php, read 2026-12-07)
 reviewed: 2026-12-07
 status: current
 ---
@@ -63,7 +65,7 @@ The page only tells you the address your site gives out. It doesn't prove the si
 - **What it can use.** Each tool it gets, with a warning for any that can change or remove things.
 - **The app's name and where it sends you back.** Only press Allow if you just started connecting an app yourself.
 
-Publishing is a separate switch, and it stays off until you turn it on. An administrator turns it on under Features, then the person the app acts as presses Let it publish next to that app under Your AI apps.
+Publishing is a separate switch, and it stays off until you turn it on. An administrator turns it on under Features, then the person the app acts as presses Let it publish next to that app under Your AI apps. **Stop publishing** on the same row turns it off again: the app goes back to leaving drafts, and posts it already published or scheduled stay as they are.
 
 ## After you connect
 
@@ -71,21 +73,23 @@ Under Your AI apps in the AI With Me menu, each app's row says whose account it 
 
 ## Reconnecting an app
 
-When AI With Me gets new tools, an app you connected earlier doesn't have them yet. Its row under Your AI apps then says **Reconnect to add** and the tools' names, under the app's name.
+Reconnect ends an app's connection so it signs in again, and you get the Allow screen. Use it to give an app memory or new tools, or to choose again what it may do. Your notes stay.
 
-1. Press **Reconnect to add …**. A question opens on the page. Press the button inside it. This ends that connection.
+Each of your own apps has **Reconnect** on its row under Your AI apps (from AI With Me 0.4.8). When AI With Me gets new tools, an app you connected earlier doesn't have them yet, and its row says **Reconnect to add** and the tools' names instead.
+
+1. Press **Reconnect** (or **Reconnect to add …**). A question opens on the page. Press the button inside it. This ends that connection.
 2. Use AI With Me in the app again. It should ask you to sign in. If it doesn't, remove its connector in the app and add it again with your address.
 3. Sign in, read the "Signed in as" name, and on the Allow screen pick what it may do and which notes it can see. Then press Allow.
 
-Only the person an app acts as can reconnect it. An administrator looking at someone else's app sees a line like "Reconnect to add Save a note: only Jane can." with no button.
+Only the person an app acts as can reconnect it. On someone else's app you see a line like "Connected by Jane. Only Jane can reconnect it.", with no button.
 
-Before AI With Me 0.4.7, Reconnect only opened the Connect tab, which can't add tools or memory. On those versions, disconnect the app, remove its connector in the app, and connect again.
+On AI With Me 0.4.7, only an app missing tools has Reconnect. Before 0.4.7, Reconnect only opened the Connect tab, which can't add tools or memory. On those versions, disconnect the app, remove its connector in the app, and connect again.
 
 **If an app acts as the wrong person,** say an administrator login your browser kept, Reconnect can't change that. Disconnect it, sign in to WordPress as the right person, and connect again.
 
 ## Disconnecting an app
 
-Open the AI With Me menu, find the app under Your AI apps, and press Disconnect next to it. From 0.4.7 a question opens on the page, like "Disconnect Claude?". Press Disconnect again inside it. Its access stops at once. If you connected an app more than once, disconnect each one.
+Open the AI With Me menu, find the app under Your AI apps, and press Disconnect next to it. A question opens on the page: "This ends Claude's connection. Your notes stay. To connect again, use AI With Me in Claude, or Connect an AI app." Press Disconnect again inside it. Its access stops at once. If you connected an app more than once, disconnect each one.
 
 - **Changing or resetting your password** disconnects all your AI apps too. Each one asks you to connect again.
 - **If you delete a user,** or take away their editing rights, their connections stop working straight away.
