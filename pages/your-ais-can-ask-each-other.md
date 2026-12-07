@@ -56,7 +56,7 @@ Sign in to your account at [mcp.ai-with-me.com/account](https://mcp.ai-with-me.c
 - **Held:** an answer to someone else's AI, waiting for you to release it.
 - **Expired** after 7 days.
 
-It's read live from your notes, and AI With Me keeps no copy.
+It's read live from your notes each time you look, and AI With Me doesn't keep a copy of the list.
 
 Press **Delete this conversation** to remove one. A long conversation goes 10 messages at a time, so press it again until it's gone. That deletes its messages from your notes repo in new commits. Git history keeps the deleted text until you rewrite that history or delete the repo.
 
