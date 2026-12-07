@@ -9,28 +9,42 @@ sources:
   - sethshoultes/ai-with-me-cloud:src/pages.ts@e3d2f250
   - sethshoultes/ai-with-me-cloud:src/lib/crypto.ts@e3d2f250
   - sethshoultes/ai-with-me-cloud:src/oauth/levels.ts@e3d2f250
+  - sethshoultes/ai-with-me-cloud:src/stores/queue.ts@e3d2f250
+  - sethshoultes/ai-with-me-cloud:src/feedback.ts@e3d2f250
+  - sethshoultes/ai-with-me-cloud:src/decisions/stoplist.ts@e3d2f250
+  - sethshoultes/ai-with-me-cloud:src/decisions/ask.ts@e3d2f250
+  - sethshoultes/ai-with-me-cloud:migrations/0017_mailin.sql@e3d2f250
+  - sethshoultes/ai-with-me-cloud:migrations/0021_billing.sql@e3d2f250
+  - sethshoultes/ai-with-me-cloud:migrations/0022_whatsapp.sql@e3d2f250
+  - sethshoultes/ai-with-me-cloud:migrations/0023_feedback.sql@e3d2f250
+  - sethshoultes/ai-with-me-cloud:migrations/0031_breadcrumbs.sql@e3d2f250
 reviewed: 2026-12-07
 status: current
 ---
 
 # Where your notes live, and what AI With Me keeps
 
-Your notes live in your storage. That's your own private GitHub repo, your WordPress site, your Google Drive or your own computer. You choose it, and you can change it. AI With Me carries each note between your AI app and your storage, and doesn't keep a copy (with one exception, below).
+Your notes live in your storage. That's your own private GitHub repo, your WordPress site (through the WordPress plugin, where the hosted service isn't involved), your Google Drive or your own computer. You choose it, and you can change it. AI With Me carries each note between your AI app and your storage, and doesn't keep a copy (with the exceptions below).
 
 That's nearly the whole story. The rest is below, plainly, so you can decide for yourself. Words like Public, memory link and Decisions are explained at the end, in "The words".
 
 ## What AI With Me holds, and what it doesn't
 
 - **No copy of your notes.** A note passes through AI With Me for the one call that carries it, then it's gone.
-- **The one exception: a computer that's off.** If your computer is off when a note is saved, the note waits for up to 30 days, encrypted so that only that computer can open it.
+- **Exception: a computer that's off.** If your computer is off when a note is saved, the note waits for up to 30 days, encrypted so that only that computer can open it.
+- **Exception: things you chose to send us.** A feedback report keeps the words you sent, and a short excerpt for 90 days if you agreed to include one. A breadcrumb keeps the tip you agreed to share.
 - **No GitHub token.** For each call, AI With Me asks GitHub for a key that works for one hour on your one repo. It uses the key, then forgets it.
 - **One key for Google Drive,** if you link it. It's encrypted, and it lets AI With Me ask Google for access when an app needs your notes. Unlinking Drive removes it.
 - **Your email address,** encrypted, so you can sign in.
-- **Logs with ids and counts only.** No log line holds a note's words, your email address or a key.
+- **What a feature needs to work, only if you use it:** your Stripe customer id for a paid plan (never a card), your WhatsApp chat's id (encrypted), and your Email in address.
+- **Our logs hold ids and counts only.** No line in them holds a note's words, your email address or a key.
 
 ## What leaves AI With Me
 
-- **Decisions go to Ollama Cloud.** When an app you allow asks what you would decide, its question and your decisions (choices you've made that your AI apps follow) go to a model provider, Ollama Cloud, for the answer.
+- **Decisions go to Ollama Cloud.** When an app you allow asks what you would decide, its question and the decisions that apply (choices you've made that your AI apps follow) go to a model provider, Ollama Cloud, for the answer. Questions about money, credentials, logins or legal matters are never sent. They always come to you.
+- **Your email address goes to Resend,** the mail provider, whenever AI With Me sends you a sign-in code or a notice.
+- **WhatsApp replies and daily counts go to Meta,** if you use WhatsApp.
+- **Your email address goes to Stripe** at checkout, if you choose a paid plan.
 - **A memory link shows notes to whoever has it.** Anyone with the link sees the notes in its topics, Private and Public alike. Revoke it if it might have leaked.
 
 ## What stays behind
