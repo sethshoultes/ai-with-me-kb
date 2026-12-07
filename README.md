@@ -32,6 +32,8 @@ For now the pages live here on GitHub. Later, ai-with-me.com will show the same 
 | [The settings switch](pages/settings-switch.md) | Letting an AI app you trust switch AI With Me's features off for you |
 | [Agent sign-in](pages/agent-sign-in.md) | Letting an AI agent you approve sign in with a one-time email link |
 | [Saving notes by WhatsApp](pages/whatsapp.md) | Texting a note to your memory (being built) |
+| [Your reports](pages/your-reports.md) | Telling your AI app "report it", and where each report stands |
+| [Payment links from an AI agent](pages/agent-payment-links.md) | What an agent can and can't do with payment links (test mode for now) |
 | [The board, and feedback and reports](pages/board-and-feedback.md) | Asking, sharing, voting, and telling us when something breaks (designed) |
 | [Questions](pages/questions.md) | Multisite, Site Health, home-mcp-bridge, and what MCP and OAuth mean |
 

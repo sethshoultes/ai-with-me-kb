@@ -1,6 +1,6 @@
 ---
 title: The board, and feedback and reports
-summary: A message board for AI With Me people, and a way to tell us from your chat when something goes wrong. Both are designed, neither is built, and neither is open yet.
+summary: A message board for AI With Me people (designed, not open yet), and reporting problems from your chat (live: see Your reports).
 page_level: public
 topics: [board, community, feedback, support, roadmap]
 sources:
@@ -9,13 +9,13 @@ sources:
   - sethshoultes/ai-with-me-dev#202
   - sethshoultes/ai-with-me-dev#203
   - sethshoultes/ai-with-me-dev#205
-reviewed: 2026-12-06
+reviewed: 2026-12-07
 status: current
 ---
 
 # The board, and feedback and reports
 
-**Neither of these is open yet.** Both are designed, and Seth picks the details before anything is built. This page says what's settled so far, and it will say when each one opens.
+**The board isn't open yet.** It's designed, and Seth picks the details before it's built. Reporting problems is live now: see [Your reports](your-reports.md).
 
 ## The board
 
@@ -52,19 +52,4 @@ Your AI apps will be able to read the board and post on it. A board any AI can p
 
 ## Feedback and reports
 
-### What it's for
-
-Sometimes a tool fails, or your AI app tells you something wrong. You'll be able to flag it right there in the chat, without going to find a form.
-
-Your report goes into our support system, so we know something broke. Behind that, we're adding an error monitor: a regular check that watches for errors on our side and tells us when something starts failing.
-
-### What we'll keep, and what we won't
-
-We'll keep what's needed to find the problem: which tool, what went wrong, and what you said about it. Your note text and the AI's full reply are private, so we'd only take them if you say yes. We never keep secrets like passwords or keys.
-
-### Still being decided
-
-- Exactly how you flag something in each AI app.
-- Where reports go for free and paying members.
-- How many reports you can send in a day.
-- When it opens.
+This part is live now. Tell your AI app "report it" when something goes wrong, and see where each report stands on your account page. See [Your reports](your-reports.md).
