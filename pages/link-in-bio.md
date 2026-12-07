@@ -1,6 +1,6 @@
 ---
 title: Your Link in Bio page
-summary: A public page of your links, at <your-name>.aiwithme.link, that your AI app makes and keeps up to date, on the $10 and $20 plans, monthly or yearly.
+summary: A public page of your links, with its own aiwithme.link address, that your AI app makes and keeps up to date, on the $10 and $20 plans, monthly or yearly.
 page_level: public
 topics: [link-in-bio, pages, plans, ai-apps, reports]
 sources:
