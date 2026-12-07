@@ -13,6 +13,7 @@ For now the pages live here on GitHub. Later, ai-with-me.com will show the same 
 | [What AI With Me is](pages/what-ai-with-me-is.md) | What it does for you today, and where it's going |
 | [Installing and updating](pages/installing-and-updating.md) | What your site needs, how to install AI With Me, and how updates arrive |
 | [How connecting works](pages/how-connecting-works.md) | Connecting your AI app to your site, what the Allow screen asks, and disconnecting |
+| [Connecting your AI to your WordPress site, by chat](pages/connect-your-ai-by-chat.md) | Your AI reads your site, sets up your memory and connects itself, including Agent sign-in |
 | [Connecting each app](pages/connecting-each-app.md) | The steps for ChatGPT, Claude, Claude Code, Codex, Gemini, Grok and Muse |
 | [AI With Me on a Vercel site](pages/vercel-site.md) | Using AI With Me with no WordPress, on a site hosted on Vercel |
 | [What your AI app can and can't do](pages/what-your-app-can-do.md) | Drafts, publishing and its undo list, and what's out of reach |
