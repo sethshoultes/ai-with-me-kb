@@ -24,14 +24,14 @@ status: current
 
 # Where your notes live, and what AI With Me keeps
 
-Your notes live in your storage. That's your own private GitHub repo, your WordPress site (through the WordPress plugin, where the hosted service isn't involved) or your own computer, with Google Drive coming. You choose it, and you can change it. AI With Me carries each note between your AI app and your storage, and doesn't keep a copy (with the exceptions below).
+Your notes live in your storage. That's your own private GitHub repo, or your WordPress site (through the WordPress plugin, where the hosted service isn't involved), with your own computer and Google Drive coming. You choose it, and you can change it. AI With Me carries each note between your AI app and your storage, and doesn't keep a copy (with the exceptions below).
 
 That's nearly the whole story. The rest is below, plainly, so you can decide for yourself. Words like Public, memory link and Decisions are explained at the end, in "The words".
 
 ## What AI With Me holds, and what it doesn't
 
 - **No copy of your notes.** A note passes through AI With Me for the one call that carries it, then it's gone.
-- **Exception: a computer that's off.** If your computer is off when a note is saved, the note waits for up to 30 days, encrypted so that only that computer can open it.
+- **Exception: a computer that's off (coming with your own computer).** If your computer is off when a note is saved, the note waits for up to 30 days, encrypted so that only that computer can open it.
 - **Exception: things you chose to send us.** A feedback report keeps the words you sent, and a short excerpt for 90 days if you agreed to include one. A breadcrumb keeps the tip you agreed to share.
 - **No GitHub token.** For each call, AI With Me asks GitHub for a key that works for one hour on your one repo. It uses the key, then forgets it.
 - **A key for Google Drive,** once you can link it and if you do. It's encrypted, and it lets AI With Me ask Google for access when an app needs your notes. Unlinking Drive removes it.
@@ -58,8 +58,8 @@ That's nearly the whole story. The rest is below, plainly, so you can decide for
 
 - **Memory:** the notes your AI apps save for you and read back later, in any app you connect.
 - **Note:** one thing saved. It has your words, a level (Private or Public) and topics.
-- **Storage:** where your notes are kept. That's your own private GitHub repo, your WordPress site or your own computer. Google Drive is coming.
-- **Computer:** your own Mac or Linux computer, running AI With Me's small program and acting as your storage. See [Notes on your computer](notes-on-your-computer.md).
+- **Storage:** where your notes are kept. That's your own private GitHub repo, or your WordPress site (through the plugin), with your own computer and Google Drive coming.
+- **Computer (coming):** your own Mac or Linux computer, running AI With Me's small program and acting as your storage. See [Notes on your computer](notes-on-your-computer.md).
 - **Private:** notes that reach only the AI apps you've let see Private notes.
 - **Public:** notes that every AI app you've given Public can see. They're never on the internet. [Note levels](note-levels.md) says more about both.
 - **Topics:** short labels on a note, like "garden" or "work", so an app can find related notes. "All topics" means every note.
