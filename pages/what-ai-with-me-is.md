@@ -43,6 +43,7 @@ You already talk to an AI app, like Claude, ChatGPT, Gemini or Muse. AI With Me 
 - **This knowledge base and a board.** The knowledge base starts here on GitHub, and ai-with-me.com will show the same pages later. A board for suggestions and votes has been designed and isn't open yet.
 - **A browser extension.** AI With Me for Chrome saves what you read to your memory. It's on its way to the Chrome Web Store.
 - **Phones.** Keeping notes on your phone, and an app to browse them, are planned for a later step. Nothing for them is built yet.
+- **Meta's glasses.** Our home page says they're next. Nothing for them is built yet.
 - **Moving your notes** from one place to another, say from your site to GitHub, isn't built yet.
 
 Further ideas, like an assistant that runs on your own site and paid skills, are in our plans but not built or decided yet. This page will say when they are.
