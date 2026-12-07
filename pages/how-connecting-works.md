@@ -1,8 +1,8 @@
 ---
 title: How connecting works
-summary: How you connect your AI app to your WordPress site, what the Allow screen asks you, and what to do when an app can't find how to sign in.
+summary: How you connect your AI app to your WordPress site, what the Allow screen asks you, how to reconnect or disconnect an app, and what to do when an app can't find how to sign in.
 page_level: public
-topics: [connect, allow-screen, apps, troubleshooting]
+topics: [connect, allow-screen, apps, reconnect, troubleshooting]
 sources:
   - sethshoultes/ai-with-me-site:.sitekit/layout.json@1d193e0
   - https://ai-with-me.com/connect/ (read 2026-12-06)
@@ -14,7 +14,10 @@ sources:
   - sethshoultes/ai-with-me-dev#113
   - sethshoultes/ai-with-me-dev#191
   - sethshoultes/ai-with-me-dev#196
-reviewed: 2026-12-06
+  - sethshoultes/ai-with-me-dev#229
+  - sethshoultes/ai-with-me-dev#230
+  - sethshoultes/ai-with-me-dev#233
+reviewed: 2026-12-07
 status: current
 ---
 
@@ -55,7 +58,7 @@ The page only tells you the address your site gives out. It doesn't prove the si
 ## What you see on the Allow screen
 
 - **Who's connecting.** "Claude wants to work on yoursite.com", then "Signed in as" and your name. Read that name before you press Allow: the app will act as that person. If it isn't you, say an old administrator login your browser kept, press **Not you?**. It signs you out and brings you back to the same Allow screen once you sign in as the right person. Or press Cancel, and nothing is connected.
-- **What it may do.** Write drafts (you publish them), Publish its own posts (like an Author), Edit anything (like an Editor), or Everything I can do (like an Administrator). Anything above your own role is greyed out. An app can never do more than you can.
+- **What it may do.** Write drafts (you publish them), Publish its own posts (like an Author), Edit anything (like an Editor), or Everything I can do (like an Administrator). Anything above your own role is greyed out. An app can never do more than you can. The first time, it suggests Publish its own posts, and publishing stays off until you press Let it publish under Your AI apps. After that, it starts on whatever you picked last time. From AI With Me 0.4.7 this is the only place you choose; there are no role cards on the Connect tab.
 - **Which notes it can see**, when Memory is on: Public (ticked to start), Private (unticked), and Team if your site has team memory. See [Note levels](note-levels.md).
 - **What it can use.** Each tool it gets, with a warning for any that can change or remove things.
 - **The app's name and where it sends you back.** Only press Allow if you just started connecting an app yourself.
@@ -64,11 +67,25 @@ Publishing is a separate switch, and it stays off until you turn it on. An admin
 
 ## After you connect
 
-Under Your AI apps in the AI With Me menu, each app's row says "Acts as" and a name, and whether it can publish. You can change any choice later there. A change to what an app may do saves as soon as you pick.
+Under Your AI apps in the AI With Me menu, each app's row says whose account it works as: "Acts as you" on your own apps, or the person's name on someone else's, with the login and role after it, like "Acts as you (jane, Author)". It also says whether it can publish. You can change any choice later there. A change to what an app may do saves as soon as you pick.
+
+## Reconnecting an app
+
+When AI With Me gets new tools, an app you connected earlier doesn't have them yet. Its row under Your AI apps then says **Reconnect to add** and the tools' names, under the app's name.
+
+1. Press **Reconnect to add …**. A question opens on the page. Press the button inside it. This ends that connection.
+2. Use AI With Me in the app again. It should ask you to sign in. If it doesn't, remove its connector in the app and add it again with your address.
+3. Sign in, read the "Signed in as" name, and on the Allow screen pick what it may do and which notes it can see. Then press Allow.
+
+Only the person an app acts as can reconnect it. An administrator looking at someone else's app sees a line like "Reconnect to add Save a note: only Jane can." with no button.
+
+Before AI With Me 0.4.7, Reconnect only opened the Connect tab, which can't add tools or memory. On those versions, disconnect the app, remove its connector in the app, and connect again.
+
+**If an app acts as the wrong person,** say an administrator login your browser kept, Reconnect can't change that. Disconnect it, sign in to WordPress as the right person, and connect again.
 
 ## Disconnecting an app
 
-Open the AI With Me menu, find the app under Your AI apps, and press Disconnect next to it. Its access stops at once. If you connected an app more than once, disconnect each one.
+Open the AI With Me menu, find the app under Your AI apps, and press Disconnect next to it. From 0.4.7 a question opens on the page, like "Disconnect Claude?". Press Disconnect again inside it. Its access stops at once. If you connected an app more than once, disconnect each one.
 
 - **Changing or resetting your password** disconnects all your AI apps too. Each one asks you to connect again.
 - **If you delete a user,** or take away their editing rights, their connections stop working straight away.
