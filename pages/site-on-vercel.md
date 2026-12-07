@@ -6,11 +6,12 @@ topics: [setup, vercel, static-site, memory]
 sources:
   - sethshoultes/ai-with-me-dev#166
   - sethshoultes/ai-with-me-dev:docs/superpowers/specs/2026-12-07-vercel-beyond-the-file.md
-  - sethshoultes/ai-with-me-vercel-starter
+  - sethshoultes/ai-with-me-vercel-starter@0d5014e3
+  - https://ai-with-me-vercel-starter.vercel.app (read 2026-12-07)
   - https://vercel.com/docs/deploy-button
   - https://mcp.ai-with-me.com/.well-known/ai-catalog.json
 reviewed: 2026-12-07
-status: draft
+status: current
 ---
 
 # Build a site on Vercel, with a memory that follows you
