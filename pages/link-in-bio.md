@@ -18,6 +18,8 @@ sources:
   - sethshoultes/ai-with-me-cloud:src/mail.ts@e4bd578
   - sethshoultes/ai-with-me-cloud:src/linkpage/account.ts@e4bd578
   - sethshoultes/ai-with-me-cloud#222
+  - sethshoultes/ai-with-me-cloud#227
+  - sethshoultes/ai-with-me-cloud:src/linkpage/preview.ts@d8e881e
 reviewed: 2026-12-07
 status: current
 ---
@@ -95,16 +97,19 @@ A report of phishing (a page trying to get people's passwords or card details) t
 
 Ask your app to take your page offline, and it's gone on the next view. You can publish it again later. You can take it offline on any plan, even after your plan has ended.
 
+## Download your page
+
+Your page is yours. On your account page, under **AI apps**, you can download it as HTML, to put up on your own site, or as JSON, its words and links as data. The HTML has no Report link. You can download it whatever state the page is in, offline included. Your AI app can then put it up for you on GitHub Pages, Cloudflare Pages or WordPress.
+
 ## When your plan ends
 
 - **Your plan runs out, or you move to a plan without pages:** your page stays up for 30 days, and we email you to say when it goes offline. Then it's offline.
 - **A refund or a dispute:** your page goes offline at once.
-- **90 days after it goes offline,** the page is deleted. Its name then waits 90 days before anyone else can take it.
+- **90 days after it goes offline,** the page is deleted. Until then you can still download it. Its name then waits 90 days before anyone else can take it.
 - **Your plan comes back** before the page is deleted: it goes live again.
 
 ## Still being built
 
-- **Download my page.** It's planned to give you your page as HTML and as JSON, so you can put it up on your own site: GitHub Pages, Cloudflare Pages or WordPress. The download isn't built yet.
 - **Search engines.** Every page asks search engines not to list it for now. Letting you choose is planned.
 
 ## Still being decided
