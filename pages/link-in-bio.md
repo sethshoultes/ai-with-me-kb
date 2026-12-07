@@ -1,6 +1,6 @@
 ---
 title: Your Link in Bio page
-summary: A public page of your links, with its own address, that your AI app makes and keeps up to date, on the $10 and $20 plans. It's being built and isn't switched on yet.
+summary: A public page of your links, at <your-name>.aiwithme.link, that your AI app makes and keeps up to date, on the $10 and $20 plans, monthly or yearly.
 page_level: public
 topics: [link-in-bio, pages, plans, ai-apps, reports]
 sources:
@@ -27,19 +27,22 @@ sources:
   - sethshoultes/ai-with-me-cloud#222
   - sethshoultes/ai-with-me-cloud#227
   - sethshoultes/ai-with-me-cloud:src/linkpage/preview.ts@d8e881e
+  - sethshoultes/ai-with-me-cloud:src/linkpage/store.ts@9a03da6
+  - sethshoultes/ai-with-me-cloud:src/linkpage/model.ts@9a03da6
+  - sethshoultes/ai-with-me-cloud:src/billing/plans.ts@9a03da6
+  - sethshoultes/ai-with-me-cloud:src/pages-worker.ts@9a03da6
+  - https://<name>.aiwithme.link/ (the deployed pages Worker, read 2026-12-07)
 reviewed: 2026-12-07
 status: current
 ---
 
 # Your Link in Bio page
 
-**This isn't switched on yet.** It's being built, and no page is served until it launches. This page says how it will work, and will say when you can use it.
-
 ## What it is
 
 A Link in Bio page is one public page with your name, a short bio and your links. You put its address in your social profiles, so people can find everything you do in one place.
 
-Your AI app makes the page and keeps it up to date. You tell it what to change, and it changes it. Each page has its own address, `<your-name>.aiwithme.link`. It comes with the $10 and $20 plans, one page per account.
+Your AI app makes the page and keeps it up to date. You tell it what to change, and it changes it. Each page has its own address, `<your-name>.aiwithme.link`. It comes with the $10 a month, $100 a year, $20 a month and $200 a year plans, one page per account.
 
 ## What goes on it
 
@@ -49,7 +52,7 @@ Only what you or your AI app put there:
 - **a title** of up to 60 characters, and **a bio** of up to 280;
 - **a picture:** your initials on a colour, or one emoji;
 - **a look:** plain, paper, night, garden or ocean;
-- **up to 30 items:** links, each with a label and an https address, and copies of notes you chose.
+- **up to 30 items:** links, each with a label and an https address, and copies of notes or recipes you chose.
 
 Nothing from your memory goes on the page by itself, Private or Public. A note goes on it only as a copy you agreed to and then confirmed (below).
 
@@ -100,7 +103,7 @@ Every page has a **Report this page** link at the bottom. Anyone can use it, wit
 
 A report of phishing (a page trying to get people's passwords or card details) takes the page down at once, unless a person at AI With Me already checked the version it shows. Every other report goes to a person to look at.
 
-If our team takes your page down, we keep a count of take-downs against a hash of your email address, never the address itself. A take-down for phishing or a scam ends publishing from your account at once; for any other reason, publishing ends at the second take-down. The count stays after you delete your account, so it still applies if you sign up again with the same address. If our team undoes a take-down as a mistake, it no longer counts. This isn't on yet.
+If our team takes your page down, we keep a count of take-downs against a hash of your email address, never the address itself. A take-down for phishing or a scam ends publishing from your account at once; for any other reason, publishing ends at the second take-down. The count stays after you delete your account, so it still applies if you sign up again with the same address. If our team undoes a take-down as a mistake, it no longer counts.
 
 ## Taking it offline
 
@@ -112,7 +115,7 @@ A page asks search engines not to list it until you turn on **Let search engines
 
 While it's on, a person at AI With Me checks every change before it shows, so search engines only ever see a version a person checked. While a change waits, the page stays listed on the version they last checked. Your AI app can withdraw the change, or you can turn listing off to make quick edits.
 
-A page isn't listed while it isn't showing, while our team's take-down of it stands, or while your plan has ended. Downloads and the preview are never listed. This isn't on yet.
+A page isn't listed while it isn't showing, while our team's take-down of it stands, or while your plan has ended. Downloads and the preview are never listed.
 
 ## Download your page
 
@@ -125,6 +128,3 @@ Your page is yours. On your account page, under **AI apps**, you can download it
 - **90 days after it goes offline,** the page is deleted. Until then you can still download it. Its name then waits 90 days before anyone else can take it.
 - **Your plan comes back** before the page is deleted: it goes live again.
 
-## Still being decided
-
-- When it switches on.
