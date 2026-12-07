@@ -35,7 +35,7 @@ You already talk to an AI app, like Claude, ChatGPT, Gemini or Muse. AI With Me 
 - **Small pieces.** The main plugin stays small. Everything extra, like Memory, is its own add-on that you install only if you want it.
 - **Free and open source.** The plugins are free, and they stay that way. What you'd pay for is the service around them. See [Pricing and services](pricing-and-services.md).
 - **Your chat is where you use it.** Most of AI With Me works behind the scenes, in the AI app you already talk to. The parts you look at stay small, like this knowledge base.
-- **Your notes stay yours.** They live on your site, in your GitHub repository or on your computer, never locked inside one AI app.
+- **Your notes stay yours.** They live on your site or in your GitHub repository, never locked inside one AI app. Your own computer is coming.
 
 ## Where it's going
 
