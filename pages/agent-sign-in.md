@@ -11,7 +11,8 @@ sources:
   - sethshoultes/ai-with-me-agent-login-dev:README.md@2db32d0ef76c234f279c0a5af9b9d338fee9a90c
   - https://ai-with-me.com/add-ons/agent-sign-in/
   - https://ai-with-me.com/add-ons/
-reviewed: 2026-12-06
+  - sethshoultes/ai-with-me-skills#8
+reviewed: 2026-12-07
 status: current
 ---
 
@@ -24,7 +25,7 @@ Agent sign-in is for one case: an AI agent that opens your site in its own brows
 ## How it works for you
 
 1. Install AI With Me, then the Agent sign-in add-on from [ai-with-me.com/add-ons](https://ai-with-me.com/add-ons/). It needs AI With Me 0.2.0 or newer.
-2. In WordPress, open the AI With Me menu, then Add-ons, then Agent sign-in. You need to be an administrator, because approving an agent creates a user.
+2. In WordPress, open the AI With Me menu, then More, then Agent sign-in. You need to be an administrator, because approving an agent creates a user.
 3. Type the agent's own email address. Use an inbox the AI itself reads, not yours. Whoever can read that inbox can sign in.
 4. Pick a role, which is what the agent is allowed to do, and press Approve. The page says in a sentence what each role can do. Pick the smallest one that gets the job done.
 5. Tell the agent to ask for a sign-in link on your login page. The link goes to its inbox.
