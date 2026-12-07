@@ -11,6 +11,9 @@ sources:
   - sethshoultes/ai-with-me-cloud:src/linkpage/state.ts@e4bd578
   - sethshoultes/ai-with-me-cloud:src/linkpage/report.ts@e4bd578
   - sethshoultes/ai-with-me-cloud:migrations/0043_page_strikes.sql@206af80
+  - sethshoultes/ai-with-me-cloud:src/linkpage/ops.ts@5dea38e
+  - sethshoultes/ai-with-me-cloud:src/linkpage/store.ts@5dea38e
+  - sethshoultes/ai-with-me-cloud:src/pages.ts@5dea38e
   - sethshoultes/ai-with-me-cloud:src/linkpage/model.ts@e4bd578
   - sethshoultes/ai-with-me-cloud:src/linkpage/names.ts@e4bd578
   - sethshoultes/ai-with-me-cloud:src/linkpage/tools.ts@e4bd578
@@ -94,7 +97,7 @@ Every page has a **Report this page** link at the bottom. Anyone can use it, wit
 
 A report of phishing (a page trying to get people's passwords or card details) takes the page down at once, unless a person at AI With Me already checked the version it shows. Every other report goes to a person to look at.
 
-If our team takes down your Link in Bio page, we keep a hash of your email address with a count of take-downs, so publishing stays ended if you delete your account and sign up again. It's never your address itself. This isn't on yet.
+If our team takes your page down, we keep a count of take-downs against a hash of your email address, never the address itself. A take-down for phishing or a scam ends publishing from your account at once; for any other reason, publishing ends at the second take-down. The count stays after you delete your account, so it still applies if you sign up again with the same address. If our team undoes a take-down as a mistake, it no longer counts. This isn't on yet.
 
 ## Taking it offline
 
