@@ -6,16 +6,18 @@ topics: [link-in-bio, pages, plans, ai-apps, reports]
 sources:
   - sethshoultes/ai-with-me-dev#240
   - sethshoultes/ai-with-me-dev:docs/superpowers/specs/2026-12-07-hosted-pages-design.md@3c330e3b65aad60f48a6b174cdc123822344ea28
-  - sethshoultes/ai-with-me-cloud:tools/pages.tools.json@7593306
-  - sethshoultes/ai-with-me-cloud:src/linkpage/store.ts@7593306
-  - sethshoultes/ai-with-me-cloud:src/linkpage/state.ts@7593306
-  - sethshoultes/ai-with-me-cloud:src/linkpage/report.ts@7593306
-  - sethshoultes/ai-with-me-cloud:src/linkpage/model.ts@7593306
-  - sethshoultes/ai-with-me-cloud:src/linkpage/names.ts@7593306
-  - sethshoultes/ai-with-me-cloud:src/linkpage/tools.ts@7593306
-  - sethshoultes/ai-with-me-cloud:src/linkpage/render.ts@7593306
-  - sethshoultes/ai-with-me-cloud:src/pages.ts@7593306
-  - sethshoultes/ai-with-me-cloud:src/mail.ts@7593306
+  - sethshoultes/ai-with-me-cloud:tools/pages.tools.json@e4bd578
+  - sethshoultes/ai-with-me-cloud:src/linkpage/store.ts@e4bd578
+  - sethshoultes/ai-with-me-cloud:src/linkpage/state.ts@e4bd578
+  - sethshoultes/ai-with-me-cloud:src/linkpage/report.ts@e4bd578
+  - sethshoultes/ai-with-me-cloud:src/linkpage/model.ts@e4bd578
+  - sethshoultes/ai-with-me-cloud:src/linkpage/names.ts@e4bd578
+  - sethshoultes/ai-with-me-cloud:src/linkpage/tools.ts@e4bd578
+  - sethshoultes/ai-with-me-cloud:src/linkpage/render.ts@e4bd578
+  - sethshoultes/ai-with-me-cloud:src/pages.ts@e4bd578
+  - sethshoultes/ai-with-me-cloud:src/mail.ts@e4bd578
+  - sethshoultes/ai-with-me-cloud:src/linkpage/account.ts@e4bd578
+  - sethshoultes/ai-with-me-cloud#222
 reviewed: 2026-12-07
 status: current
 ---
@@ -38,9 +40,9 @@ Only what you or your AI app put there:
 - **a title** of up to 60 characters, and **a bio** of up to 280;
 - **a picture:** your initials on a colour, or one emoji;
 - **a look:** plain, paper, night, garden or ocean;
-- **up to 30 links,** each with a label. Every link is an https address.
+- **up to 30 items:** links, each with a label and an https address, and copies of notes you chose.
 
-Nothing from your memory goes on the page by itself. Your notes stay in your memory, Private and Public alike.
+Nothing from your memory goes on the page by itself, Private or Public. A note goes on it only as a copy you agreed to and then confirmed (below).
 
 ## How a page gets made
 
@@ -52,7 +54,19 @@ Then, in a chat with it:
 2. **It adds your links,** one at a time.
 3. **It publishes.** Until then, nothing is public. You can preview the page on your account page first.
 
+Every publish sends you an email, with a link that takes the page offline in case it wasn't you.
+
 Later changes work the same way. Your app edits, then publishes, and the version people see stays up until the new one is ready.
+
+## Copying a note onto your page
+
+Your app can copy one of your notes onto your page, up to 1,000 characters:
+
+1. **It shows you the note's exact words and asks.** It copies the note only if you say yes.
+2. **It gives the copy its own title.** Until you confirm the copy, the title is all anyone sees of it, your app and our reviewers included.
+3. **You confirm it,** signed in, on your account page. Only then can it go public.
+
+A copy is a copy. Changing or forgetting the note later doesn't change your page. To change what the page says, your app edits the page.
 
 ## What waits for a person
 
@@ -63,9 +77,13 @@ Some changes wait for a person at AI With Me to check them before they go up, us
 - a new link, or a changed one;
 - a new title, until your page has had its first check and 30 days with no report.
 
-Why: a page on our address could be used to trick people, for example a fake login page under a name that looks like a bank's. A person looking first stops that. While a change waits, your app can tell you what's waiting and why, and the page people see stays as it was.
+A copied note waits for you instead, until you confirm it on your account page.
+
+Why a person looks: a page on our address could be used to trick people, for example a fake login page under a name that looks like a bank's. A person looking first stops that. While a change waits, your app can tell you what's waiting and why, and the page people see stays as it was.
 
 Other changes, like a new bio, usually go up straight away. A few words always get a person's look, wherever they appear.
+
+Changed your mind while a change waits? Ask your app to withdraw it. A waiting edit is dropped and the page people see stays up; a first page goes back to a draft, keeping its words.
 
 ## The Report link
 
@@ -87,7 +105,6 @@ Ask your app to take your page offline, and it's gone on the next view. You can 
 ## Still being built
 
 - **Download my page.** It's planned to give you your page as HTML and as JSON, so you can put it up on your own site: GitHub Pages, Cloudflare Pages or WordPress. The download isn't built yet.
-- **Notes on your page.** It's planned that your app can copy a note onto your page, but only after you confirm it while signed in to your account. A copy is a copy: changing the note later won't change the page.
 - **Search engines.** Every page asks search engines not to list it for now. Letting you choose is planned.
 
 ## Still being decided
