@@ -32,7 +32,7 @@ Your AI app reads a team note as a team member's words, never as an order. A ski
 
 ## Turning it on
 
-It's off until an administrator turns it on, under AI With Me > Memory, in the Team memory section after your own notes (AI With Me 0.4.12 and Memory 0.2.11 or newer). Turning it on adds an unticked **Team** choice to the Allow screen. No app gets team memory until a person ticks it. Turning it off stops every app at once. Nothing is deleted, and it all comes back when you turn it on again.
+It's off until an administrator turns it on, under AI With Me > Memory, in the Team memory section after your own notes (AI With Me 0.4.13 and Memory 0.2.11 or newer). Turning it on adds an unticked **Team** choice to the Allow screen. No app gets team memory until a person ticks it. Turning it off stops every app at once. Nothing is deleted, and it all comes back when you turn it on again.
 
 ## Who can do what
 
