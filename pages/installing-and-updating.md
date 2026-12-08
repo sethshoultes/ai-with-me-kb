@@ -6,7 +6,7 @@ topics: [install, updates, wordpress, cloudpanel, troubleshooting]
 sources:
   - sethshoultes/ai-with-me-site:.sitekit/layout.json@1d193e0
   - https://ai-with-me.com/docs/
-  - sethshoultes/ai-with-me-dev:src/Admin/Health.php@d94463f
+  - sethshoultes/ai-with-me-dev:src/Admin/Health.php@9650044
 reviewed: 2026-12-08
 status: current
 ---
@@ -35,15 +35,15 @@ Then follow [How connecting works](how-connecting-works.md), and the steps for y
 Your AI app first looks for your site's sign-in details at addresses that start with `/.well-known/`. If those don't reach WordPress, no app can connect, and the AI With Me menu says "AI apps cannot find how to sign in".
 
 - **Plain permalinks:** choose any permalink structure other than Plain, in Settings, Permalinks.
-- **CloudPanel:** its standard site settings answer every `/.well-known/` address before WordPress sees it. Open your site in CloudPanel, go to its Vhost tab, and change this one line:
+- **CloudPanel:** its standard setup stops AI apps before they reach WordPress. In CloudPanel, click Sites, open your site, then click the tab labelled Vhost. Find this line:
 
   `location ~ /.well-known {`
 
-  to:
+  and change only that line to:
 
   `location ^~ /.well-known/acme-challenge/ {`
 
-  Then save. Your site's certificate keeps renewing, because only the certificate check stays with the web server.
+  Leave the rest of the block as it is. CloudPanel applies it when you save. Your site's certificate keeps renewing, because only the certificate check stays with the web server.
 - **Another host:** ask your host to let requests to `/.well-known/` reach WordPress.
 
 Once the addresses reach WordPress, AI apps can also find your site from its address alone.
