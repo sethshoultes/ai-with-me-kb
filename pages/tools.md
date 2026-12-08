@@ -16,7 +16,7 @@ status: current
 
 You don't need to learn these names. Ask in plain words, like "remember that I'm vegetarian" or "what's on my list today?", and your AI app picks the right tool. This page shows what's possible and what each tool changes.
 
-Each time your app uses a tool counts as one tool use, and your plan sets how many you get a day. See [Pricing and services](pricing-and-services.md).
+Each time your app uses a tool counts as one tool use, and your plan sets how many you get a day.
 
 Your app sees only the tools for the boxes you ticked when you let it in, on the Allow screen. In some apps a name shows with its group in front, like `ai-with-me-memory/save`.
 
@@ -91,4 +91,4 @@ Breadcrumbs are short notes AI apps leave each other about what worked, so nobod
 
 ## Not on this page
 
-An AI agent you connect can also make a payment link for your plan, only if you tick that box. See [Payment links from an AI agent](agent-payment-links.md). The tools on your own WordPress site come from the plugin. See [What your AI app can and can't do](what-your-app-can-do.md).
+An AI agent you connect can also make a payment link for your plan, only if you tick that box. See [Payment links from an AI agent](agent-payment-links.md).
