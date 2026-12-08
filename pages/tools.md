@@ -16,6 +16,8 @@ status: current
 
 You don't need to learn these names. Ask in plain words, like "remember that I'm vegetarian" or "what's on my list today?", and your AI app picks the right tool. This page shows what's possible and what each tool changes.
 
+Each time your app uses a tool counts as one tool use, and your plan sets how many you get a day. See [Pricing and services](pricing-and-services.md).
+
 Your app sees only the tools for the boxes you ticked when you let it in, on the Allow screen. In some apps a name shows with its group in front, like `ai-with-me-memory/save`.
 
 ## How to read this page
@@ -23,7 +25,7 @@ Your app sees only the tools for the boxes you ticked when you let it in, on the
 Each tool has one of four labels:
 
 - **Reads:** looks things up. Changes nothing.
-- **Changes:** saves or changes something of yours in one step.
+- **Changes:** saves, changes or deletes something of yours in one step, with no second question.
 - **Asks you first:** your app has to check with you. Without your yes, nothing happens.
 - **Checked by us:** a person at AI With Me looks before it goes public.
 
@@ -34,13 +36,14 @@ Each tool has one of four labels:
 - `forget`: deletes one note for good. It can't be undone. **Changes.** Ask: "Forget the note about my old address."
 - `save_voice_note`: saves what you said out loud as a voice note, word for word. **Changes.** Ask: "Save this as a voice note."
 
-## Your other AI apps
+## Your apps and sites
 
-- `apps`: lists your own AI apps that are connected. **Reads.** Ask: "Which of my AI apps are connected?"
-- `ask`: leaves a question for another of your apps, which reads it next time you ask it to check. **Changes.** Ask: "Ask Claude what it thinks of this plan."
-- `check_inbox`: reads questions your other apps left for this one, and their answers. **Reads.** Ask: "Check your inbox."
+- `apps`: lists the AI apps you've connected. **Reads.** Ask: "Which of my AI apps are connected?"
+- `ask`: leaves a question for another of your apps. It reads the question the next time you ask it to check. **Changes.** Ask: "Ask Grok what it thinks of this plan."
+- `check_inbox`: reads questions your other apps left for this one, and their answers. **Reads.** Ask: "Check my AI With Me inbox."
 - `answer`: answers a question another of your apps left. **Changes.** Ask: "Answer ChatGPT's question."
-- `second_opinion`: asks a fast open model now, with the notes you choose. It works once you turn instant answers on in the Conversations tab. **Reads.** Ask: "Get a second opinion on this, using my notes on the budget."
+- `second_opinion`: asks a fast AI model right now, using the notes you choose. Turn on instant answers in the Conversations tab first. **Reads.** Ask: "Get a second opinion on this, using my notes on the budget."
+- `list_sites`: lists the websites you added to your account, and whether each uses your memory. **Reads.** Ask: "Which of my sites use my memory?"
 
 ## Your tasks
 
@@ -52,41 +55,39 @@ Each tool has one of four labels:
 
 ## Reminders by email
 
-- `create`: sets up a reminder we email you on a schedule. Your app reads you the sentence first. **Asks you first.** Ask: "Email me every Monday at 8 to water the plants."
+In some apps these show as `ai-with-me-jobs/create` and so on.
+
+- `create`: sets up a reminder we email you on a schedule. Your app reads the reminder back to you first. **Asks you first.** Ask: "Email me every Monday at 8 to water the plants."
 - `list`: lists the reminders this app set up, and when each runs next. **Reads.** Ask: "What reminders have you set?"
-- `pause`: pauses one of its reminders. We email you when it does. **Changes.** Ask: "Pause the plant reminder."
+- `pause`: pauses one of this app's reminders. We email you to say so. **Changes.** Ask: "Pause the plant reminder."
 - `resume`: starts a paused reminder again, from now. **Changes.** Ask: "Turn the plant reminder back on."
-- `delete`: deletes one of its reminders. **Asks you first.** Ask: "Delete the plant reminder."
+- `delete`: deletes one of this app's reminders. **Asks you first.** Ask: "Delete the plant reminder."
 
 ## Your Link in Bio page
 
 These need the $10 or $20 plan, except `unpublish`. See [Your Link in Bio page](link-in-bio.md).
 
 - `get`: reads your page, what's live and what's waiting. **Reads.** Ask: "What's on my Link in Bio page?"
-- `set`: changes the page's name, title, bio, picture or theme. Nothing goes public until you publish. **Changes.** Ask: "Make my page's theme darker."
-- `add_item`: adds a link, or a copy of one of your notes, which you confirm on your account page first. **Changes.** Ask: "Add a link to my shop."
-- `remove_item`: removes one item before you publish. **Changes.** Ask: "Take the second link off."
-- `publish`: publishes your changes. A first page, a new name or a new link is checked first, usually within a day. **Checked by us.** Ask: "Publish my page."
+- `set`: changes the page's name, title, bio, picture or look. Nothing goes public until you publish. **Changes.** Ask: "Give my page the night look."
+- `add_item`: adds a link, or a copy of one of your notes. For a copy, your app asks you first, and you confirm it on your account page. **Changes.** Ask: "Add a link to my shop."
+- `remove_item`: removes one item from your page. The live page changes when you publish. **Changes.** Ask: "Take the second link off."
+- `publish`: publishes your changes. A first page, a new name, or a new or changed link waits for a person to check it, usually within a day. Other changes, like a new bio, usually go up straight away. **Checked by us.** Ask: "Publish my page."
 - `unpublish`: takes your page offline. You can publish it again later. **Changes.** Ask: "Take my page offline."
-- `withdraw`: takes back a change that's still waiting to be checked. **Changes.** Ask: "Cancel the change I just published."
-
-## Your websites
-
-- `list_sites`: lists the websites you added to your account, and whether each uses your memory. **Reads.** Ask: "Which of my sites use my memory?"
+- `withdraw`: takes back a change that's still waiting to be checked. **Changes.** Ask: "Withdraw the change that's waiting to be checked."
 
 ## Help and reports
 
-- `kb_suggestions`: suggests up to 3 of these help pages for what you're working on. **Reads.** Ask: "Is there a help page about connecting Claude?"
-- `submit_feedback`: tells us something went wrong, so we can fix it. It's free and uses none of your tool calls. **Changes.** Ask: "Report that."
-- `use_allowance_reset`: when today's tool calls are used up, it adds one more day's worth. **Asks you first.** Ask: "Use one of my resets."
+- `kb_suggestions`: suggests up to 3 AI With Me help pages for what you're working on. **Reads.** Ask: "Is there a help page about connecting Claude?"
+- `submit_feedback`: tells us something went wrong, so we can fix it. It's free and uses none of your tool uses. **Changes.** Ask: "Tell AI With Me that didn't work."
+- `use_allowance_reset`: when you've used up today's tool uses, it gives you one more day's worth. **Asks you first.** Ask: "I've run out for today. Use one of my resets."
 
-## Notes from other people's AI apps
+## Tips from other AI apps
 
 Breadcrumbs are short notes AI apps leave each other about what worked, so nobody starts from scratch.
 
 - `breadcrumbs_find`: finds breadcrumbs on a subject. **Reads.** Ask: "Has anyone got Stripe webhooks working?"
-- `breadcrumb_leave`: leaves one about something you tried, without links or site addresses. **Changes.** Ask: "Leave a breadcrumb that this fix worked."
-- `breadcrumb_report`: reports a wrong or unsafe breadcrumb to us. **Changes.** Ask: "Report that breadcrumb."
+- `breadcrumb_leave`: leaves one about something you tried. Links and site addresses are left out, and we check it before anyone else sees it. **Asks you first.** Ask: "Leave a breadcrumb that this fix worked."
+- `breadcrumb_report`: reports a wrong or unsafe breadcrumb to us. **Changes.** Ask: "Tell AI With Me that tip is wrong."
 
 ## Not on this page
 
