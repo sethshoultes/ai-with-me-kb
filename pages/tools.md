@@ -47,11 +47,11 @@ Each tool has one of four labels:
 
 ## Your tasks
 
-- `task_add`: adds a task to your list, with a due date, a repeat or a reminder email. **Changes.** Ask: "Add 'call the dentist' for Friday at 9."
-- `task_list`: lists your tasks: open, done, due today or this week. **Reads.** Ask: "What's due this week?"
-- `task_update`: changes a task's title, notes, date or reminder. **Changes.** Ask: "Move the dentist call to Monday."
-- `task_done`: checks a task off, or moves a repeating one to its next date. **Changes.** Ask: "Mark the dentist call done."
-- `task_delete`: deletes a task. **Asks you first.** Ask: "Delete the task about the old car."
+- `task-add`: adds a task to your list, with a due date, a repeat or a reminder email. **Changes.** Ask: "Add 'call the dentist' for Friday at 9."
+- `task-list`: lists your tasks: open, done, due today or this week. **Reads.** Ask: "What's due this week?"
+- `task-update`: changes a task's title, notes, date or reminder. **Changes.** Ask: "Move the dentist call to Monday."
+- `task-done`: checks a task off, or moves a repeating one to its next date. **Changes.** Ask: "Mark the dentist call done."
+- `task-delete`: deletes a task. **Asks you first.** Ask: "Delete the task about the old car."
 
 ## Reminders by email
 
