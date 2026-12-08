@@ -6,7 +6,7 @@ topics: [tools, drafts, publishing, images, safety]
 sources:
   - sethshoultes/ai-with-me-site:.sitekit/layout.json@1d193e0
   - https://ai-with-me.com/docs/
-reviewed: 2026-12-06
+reviewed: 2026-12-08
 status: current
 ---
 
@@ -16,7 +16,7 @@ Before you let an AI app work on your site, you want to know where it stops. Her
 
 ## The tools
 
-Everything your app can do comes from a list of tools. A tool is one job the app can ask your site to do. The list comes straight from the plugin, so it always matches the version you download, and a short line beside each tool's name says what it means for your site. The full list is on [our docs page](https://ai-with-me.com/docs/). It's written for your AI app, so you don't need to read it to use AI With Me.
+Everything your app can do comes from a list of tools. A tool is one job the app can ask your site to do. The list comes straight from the plugin, so it always matches the version you download, and your app reads it when it connects. It's written for your app, so you don't need to read it to use AI With Me. The tools AI With Me's own service gives your app, wherever your site runs, are on [ai-with-me.com/tools](https://ai-with-me.com/tools/), with the plugin's own.
 
 - **Drafts by default.** AI With Me's own tools write drafts.
 - **Publishing is opt-in.** The publishing tools work only for an app you switched publishing on for, and only on the signed-in person's own posts.
