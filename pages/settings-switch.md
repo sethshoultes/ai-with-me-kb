@@ -10,7 +10,9 @@ sources:
   - sethshoultes/ai-with-me-dev#208
   - sethshoultes/ai-with-me-dev:docs/superpowers/specs/2026-12-06-settings-through-the-connection-design.md@3786f715e8730d5e53004bc763bcca7bdfe9d310
   - https://ai-with-me.com/updates/ai-with-me.json
-reviewed: 2026-12-06
+  - sethshoultes/ai-with-me-dev:src/Admin/Menu.php@785d7d83
+  - sethshoultes/ai-with-me-dev:src/Plugin.php@785d7d83
+reviewed: 2026-12-08
 status: current
 ---
 
@@ -37,7 +39,7 @@ Switching a feature off turns it off for every app on your site. That's the one 
 
 It takes two steps, both by hand, and both by an administrator.
 
-1. **For the site.** In the AI With Me menu, under Features, switch on Settings. It's off until you do.
+1. **For the site.** In the AI With Me menu, on the Settings tab, switch on Changing settings. It's off until you do.
 2. **For one app.** Under Your AI apps, next to that app, press "Let it change settings". Only the person the app acts as can press it, and only when the app acts as an administrator.
 
 Connecting an app never turns this on. The screen where you approve a new app only tells you it can't change settings unless you turn that on later.

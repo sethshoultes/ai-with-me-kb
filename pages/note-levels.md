@@ -11,7 +11,10 @@ sources:
   - sethshoultes/ai-with-me:readme.txt@8bd87cc
   - sethshoultes/ai-with-me-memory-dev:readme.txt@870615f
   - https://ai-with-me.com/docs/ (read 2026-12-06)
-reviewed: 2026-12-06
+  - sethshoultes/ai-with-me-dev:src/Admin/Menu.php@785d7d83
+  - sethshoultes/ai-with-me-cloud:src/pages.ts@e5071afd
+  - sethshoultes/ai-with-me-cloud:src/memory.ts@e5071afd
+reviewed: 2026-12-08
 status: current
 ---
 
@@ -40,7 +43,9 @@ An app reads and writes only the levels you gave it. To an app without Private, 
 
 When your app saves a note, it uses the level it asks for, if it holds that level. If it doesn't ask, the note is Private when the app holds Private, and Public otherwise. An app can never save a note at a level it couldn't read back.
 
-There's no edit tool. To move a note to a different level, your app saves it again at the new level and forgets the old one.
+Your apps have no edit tool. To move a note to a different level, your app saves it again at the new level and forgets the old one.
+
+You can change a note's words yourself. In WordPress, open AI With Me, then Memory, and press Edit or Forget on one of your notes. On your account at mcp.ai-with-me.com, the Memory tab has Edit. An edited note keeps its level and names you, not the app that wrote the old text.
 
 ## Levels and other people
 

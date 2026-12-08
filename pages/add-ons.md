@@ -6,7 +6,8 @@ topics: [add-ons, memory, plugins, wordpress]
 sources:
   - sethshoultes/ai-with-me-site:.sitekit/layout.json@1d193e0
   - https://ai-with-me.com/docs/
-reviewed: 2026-12-06
+  - sethshoultes/ai-with-me-dev:src/Admin/Menu.php@785d7d83
+reviewed: 2026-12-08
 status: current
 ---
 
@@ -18,7 +19,7 @@ Each add-on is its own plugin, installed next to AI With Me, so you add only wha
 
 Memory lets your AI app keep notes on your site.
 
-After you activate it, an administrator switches it on in the AI With Me menu, under Features. Then connect your AI app again, so it gets the new tools.
+After you activate it, an administrator switches it on in the AI With Me menu, on the Settings tab. Then connect your AI app again, so it gets the new tools.
 
 Which notes each app can see is on [Note levels](note-levels.md). Notes your whole team shares are on [Team memory](team-memory.md).
 

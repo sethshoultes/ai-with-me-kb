@@ -14,7 +14,8 @@ sources:
   - https://ai-with-me.com/how-it-works/ (read 2026-12-06)
   - https://ai-with-me.com/add-ons/ (read 2026-12-06)
   - https://ai-with-me.com/docs/ (read 2026-12-06)
-reviewed: 2026-12-07
+  - sethshoultes/ai-with-me-cloud:src/pages.ts@e5071afd
+reviewed: 2026-12-08
 status: current
 ---
 
@@ -39,7 +40,7 @@ You already talk to an AI app, like Claude, ChatGPT, Gemini or Muse. AI With Me 
 
 ## Where it's going
 
-- **Paid plans.** More tool use each day, support, and your memory kept on our servers too. Use is only counted on our hosted service, never inside the plugin on your own site. The details are on [Pricing and services](pricing-and-services.md).
+- **Paid plans.** More actions each day, support, and your memory kept on our servers too. Use is only counted on our hosted service, never inside the plugin on your own site. The details are on [Pricing and services](pricing-and-services.md).
 - **This knowledge base and a board.** The knowledge base starts here on GitHub, and ai-with-me.com will show the same pages later. A board for suggestions and votes has been designed and isn't open yet.
 - **A browser extension.** AI With Me for Chrome saves what you read to your memory. It's on its way to the Chrome Web Store.
 - **Phones.** Keeping notes on your phone, and an app to browse them, are planned for a later step. Nothing for them is built yet.

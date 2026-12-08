@@ -20,6 +20,7 @@ sources:
   - sethshoultes/ai-with-me-dev#233
   - sethshoultes/ai-with-me-dev#243
   - https://ai-with-me.com/updates/ai-with-me-0.4.13.zip (src/Admin/Connections.php, read 2026-12-07)
+  - sethshoultes/ai-with-me-dev:src/Admin/Menu.php@785d7d83
 reviewed: 2026-12-08
 status: current
 ---
@@ -66,7 +67,7 @@ The page only tells you the address your site gives out. It doesn't prove the si
 - **What it can use.** Each tool it gets, with a warning for any that can change or remove things.
 - **The app's name and where it sends you back.** Only press Allow if you just started connecting an app yourself.
 
-Publishing is a separate switch, and it stays off until you turn it on. An administrator turns it on under Features, then the person the app acts as presses Let it publish next to that app under Your AI apps. **Stop publishing** on the same row turns it off again: the app goes back to leaving drafts, and posts it already published or scheduled stay as they are.
+Publishing is a separate switch, and it stays off until you turn it on. An administrator turns it on on the Settings tab, then the person the app acts as presses Let it publish next to that app under Your AI apps. **Stop publishing** on the same row turns it off again: the app goes back to leaving drafts, and posts it already published or scheduled stay as they are.
 
 ## After you connect
 

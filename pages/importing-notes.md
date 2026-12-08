@@ -6,7 +6,8 @@ topics: [import, memory, notes, account]
 sources:
   - sethshoultes/ai-with-me-site:.sitekit/layout.json@1d193e0
   - https://ai-with-me.com/docs/import/
-reviewed: 2026-12-06
+  - sethshoultes/ai-with-me-cloud:src/pages.ts@e5071afd
+reviewed: 2026-12-08
 status: current
 ---
 
@@ -16,7 +17,7 @@ Your old AI app already knows things about you. You can copy what ChatGPT, Claud
 
 ## How
 
-1. Sign in at [mcp.ai-with-me.com](https://mcp.ai-with-me.com/account), open the Memory tab, and press **Import from ChatGPT or Claude**. It works for Gemini too.
+1. Sign in at [mcp.ai-with-me.com](https://mcp.ai-with-me.com/account), open the Memory tab, and press **Import from ChatGPT, Claude or Gemini**.
 2. The page gives you a message to send your old AI app. Send it, and copy its whole answer.
 3. Choose the app, paste the answer, and press **Show what will be saved**.
 4. Untick anything you'd rather leave behind, then press **Save**.

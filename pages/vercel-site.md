@@ -6,7 +6,8 @@ topics: [vercel, connect, account, memory]
 sources:
   - sethshoultes/ai-with-me-site:.sitekit/layout.json@1d193e0
   - https://ai-with-me.com/connect/vercel/
-reviewed: 2026-12-07
+  - sethshoultes/ai-with-me-cloud:src/router.ts@e5071afd
+reviewed: 2026-12-08
 status: current
 ---
 
@@ -21,7 +22,7 @@ No WordPress? Your site on Vercel can still say where your memory lives, with on
 3. **Check it.** Open your site's address with `/.well-known/ai-catalog.json` on the end. You should see the file.
 4. **Connect your AI app.** Add a connection with the address `https://mcp.ai-with-me.com`, the same way as on [Connecting each app](connecting-each-app.md). Sign in with your email and press Allow. The Allow screen says who is signed in.
 
-That address is for your AI app only. In a browser it shows an error. Your account page is the one in step 1.
+That address is for your AI app. Open it in a browser and it takes you to your account page, the one in step 1.
 
 ## What the file does
 

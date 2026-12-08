@@ -8,6 +8,7 @@ sources:
   - sethshoultes/ai-with-me-cloud:src/oauth/abilities.ts@01ff03c
   - "tools/list on mcp.ai-with-me.com, a test account with every box ticked, 2026-12-08: 33 tools"
   - sethshoultes/ai-with-me-dev#320
+  - sethshoultes/ai-with-me-cloud:src/pages.ts@e5071afd
 reviewed: 2026-12-08
 status: current
 ---
@@ -16,7 +17,7 @@ status: current
 
 You don't need to learn these names. Ask in plain words, like "remember that I'm vegetarian" or "what's on my list today?", and your AI app picks the right tool. This page shows what's possible and what each tool changes.
 
-Each time your app uses a tool counts as one tool use, and your plan sets how many you get a day.
+Each time your app uses a tool counts as one action, and your plan sets how many you get a day.
 
 Your app sees only the tools for the boxes you ticked when you let it in, on the Allow screen. In some apps a name shows with its group in front, like `ai-with-me-memory/save`.
 
@@ -78,8 +79,8 @@ These need the $10 or $20 plan, except `unpublish`. See [Your Link in Bio page](
 ## Help and reports
 
 - `kb_suggestions`: suggests up to 3 AI With Me help pages for what you're working on. **Reads.** Ask: "Is there a help page about connecting Claude?"
-- `submit_feedback`: tells us something went wrong, so we can fix it. It's free and uses none of your tool uses. **Changes.** Ask: "Tell AI With Me that didn't work."
-- `use_allowance_reset`: when you've used up today's tool uses, it gives you one more day's worth. **Asks you first.** Ask: "I've run out for today. Use one of my resets."
+- `submit_feedback`: tells us something went wrong, so we can fix it. It's free and uses none of your actions. **Changes.** Ask: "Tell AI With Me that didn't work."
+- `use_allowance_reset`: when you've used up today's actions, it gives you one more day's worth. **Asks you first.** Ask: "I've run out for today. Use one of my resets."
 
 ## Tips from other AI apps
 

@@ -6,7 +6,8 @@ topics: [pricing, plans, memory, support]
 sources:
   - sethshoultes/ai-with-me-dev#197
   - sethshoultes/ai-with-me-dev#201
-reviewed: 2026-12-06
+  - sethshoultes/ai-with-me-cloud:src/pages.ts@e5071afd
+reviewed: 2026-12-08
 status: current
 ---
 
@@ -24,11 +25,11 @@ On a paid plan, we keep that memory on our servers too. It's backed up there eve
 
 ## The plans
 
-A "tool use" is one time your AI app asks one of our tools to do something, like saving a note or finding one. Each plan comes with a number of them a day.
+An "action" is one time your AI app asks one of our tools to do something, like saving a note or finding one. Each plan comes with a number of them a day.
 
 | | Free | $10 a month, or $100 a year | $20 a month, or $200 a year |
 |---|---|---|---|
-| Tool uses a day | 100 | 500 | 1,000 |
+| Actions a day | 100 | 500 | 1,000 |
 | Resets a week | 1 | 3 | 5 |
 | Support | The WordPress.org forums | Support | Support for every add-on, including a person by email |
 | Memory kept on our servers | No | Yes | Yes, the most of any plan |
@@ -53,6 +54,6 @@ The $20 plan is the everything plan: the most help, the most memory, and a real 
 These aren't settled yet. This page will say when they are.
 
 - **How much memory each plan keeps on our servers:** how many notes, and how much storage.
-- **Exactly what a reset does.** The current reading is that it refills your tool uses for the day early. That still has to be confirmed.
+- **Exactly what a reset does.** The current reading is that it refills your actions for the day early. That still has to be confirmed.
 
 Prices change only when Seth decides they do, and this page changes with them.
