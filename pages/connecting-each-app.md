@@ -11,7 +11,9 @@ sources:
   - sethshoultes/ai-with-me-skills:codex/ai-with-me-install-codex/SKILL.md@30b40120e
   - sethshoultes/ai-with-me-skills:vscode/ai-with-me-install-vscode/SKILL.md@30b40120e
   - sethshoultes/ai-with-me-cloud:src/oauth/levels.ts@e6dc81d31
-reviewed: 2026-12-07
+  - sethshoultes/ai-with-me-dev:src/Admin/Steps.php@785d7d83
+  - sethshoultes/ai-with-me-dev:src/Admin/Menu.php@785d7d83
+reviewed: 2026-12-08
 status: current
 ---
 
@@ -91,6 +93,8 @@ To have Codex walk you through it instead, save [its skill](https://ai-with-me.c
 2. Sign in to your site and you'll see an Allow screen.
 3. Pick what Gemini may do. Done. Add it on the web: it then shows in the Gemini phone app too.
 
+Gemini needs a personal Google account in the US. Work and school accounts can't add it. On Gemini Enterprise, your admin can.
+
 ## Grok
 
 1. On grok.com, on the web, open Connectors, then New Connector, then Custom.
@@ -138,6 +142,6 @@ Each one opens your browser to sign in with your email and press Allow.
 
 Tell your AI app your idea for a post. It leaves a draft on your site and gives you a link. Open it, read it, change what you like, and publish it yourself in WordPress.
 
-It writes drafts by default. To have it publish for you, an administrator turns publishing on in the AI With Me menu, under Features. Then the person the app acts as presses **Let it publish** next to that app under Your AI apps, where each app says whether it can publish.
+It writes drafts by default. To have it publish for you, an administrator turns publishing on in the AI With Me menu, on the Settings tab. Then the person the app acts as presses **Let it publish** next to that app under Your AI apps, where each app says whether it can publish.
 
 To stop an app, open the AI With Me menu on your site, find it under Your AI apps, and press **Disconnect**. If an app's row says Reconnect to add, see [Reconnecting an app](how-connecting-works.md#reconnecting-an-app).

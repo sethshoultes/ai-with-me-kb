@@ -110,7 +110,7 @@
       "name": "Free plan",
       "group": "you",
       "status": "live",
-      "definition": "What every account has today: 100 tool uses a day, 10 instant answers a day and the help pages.",
+      "definition": "What every account has today: 100 actions a day, 10 instant answers a day and the help pages.",
       "aliases": [
         "plan free",
         "PLANS"

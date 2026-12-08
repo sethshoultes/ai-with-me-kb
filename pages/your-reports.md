@@ -9,7 +9,8 @@ sources:
   - sethshoultes/ai-with-me-cloud:src/feedback.ts@a1b6c5d
   - sethshoultes/ai-with-me-cloud:src/pages.ts@a1b6c5d
   - sethshoultes/ai-with-me-cloud:src/cron.ts@a1b6c5d
-reviewed: 2026-12-07
+  - sethshoultes/ai-with-me-cloud:src/pages.ts@e5071afd
+reviewed: 2026-12-08
 status: current
 ---
 
@@ -23,7 +24,7 @@ In the chat where it went wrong, say "report it", and add what happened if you l
 
 If your app wants to include part of the conversation, it asks you first. Only what you OK is sent, and we keep that part for 90 days. Anything that looks like a password or a key is taken out before it's kept.
 
-Reporting is free. It doesn't count against your daily tool uses. Each account can send up to 20 reports a day.
+Reporting is free. It doesn't count against your daily actions. Each account can send up to 20 reports a day.
 
 ## Where to find them
 
