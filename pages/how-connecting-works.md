@@ -12,6 +12,7 @@ sources:
   - sethshoultes/ai-with-me:src/OAuth/Consent.php@8bd87cc
   - sethshoultes/ai-with-me:readme.txt@8bd87cc
   - sethshoultes/ai-with-me-dev#113
+  - sethshoultes/ai-with-me:src/Admin/Health.php@6e246fe
   - sethshoultes/ai-with-me-dev#191
   - sethshoultes/ai-with-me-dev#196
   - sethshoultes/ai-with-me-dev#229
@@ -19,7 +20,7 @@ sources:
   - sethshoultes/ai-with-me-dev#233
   - sethshoultes/ai-with-me-dev#243
   - https://ai-with-me.com/updates/ai-with-me-0.4.13.zip (src/Admin/Connections.php, read 2026-12-07)
-reviewed: 2026-12-07
+reviewed: 2026-12-08
 status: current
 ---
 
@@ -95,6 +96,4 @@ Open the AI With Me menu, find the app under Your AI apps, and press Disconnect 
 
 ## When the app waits forever
 
-Some hosts block the hidden address AI apps use to find your site's sign-in, CloudPanel's standard setup among them. Today, Tools > Site Health tells you ("AI apps cannot find how to sign in") and what to change. On CloudPanel, that's one line in your site's web server settings: replace `location ~ /.well-known` with `location ^~ /.well-known/acme-challenge/`.
-
-A plainer warning is built and waiting for the next release: the Connect tab will say "Connecting an app will wait until this is fixed", with the fix under How to fix it.
+Some hosts block the hidden address AI apps use to find your site's sign-in, CloudPanel's standard setup among them. When that happens, the Connect tab says "Connecting an app will wait until this is fixed", with the fix under How to fix it, and Tools > Site Health says "AI apps cannot find how to sign in". The steps, including CloudPanel's, are in [If AI apps can't find how to sign in](installing-and-updating.md#if-ai-apps-cant-find-how-to-sign-in).
