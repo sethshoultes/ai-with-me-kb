@@ -17,7 +17,7 @@ If you use Claude Code, Codex, Cursor or VS Code, one line connects it to AI Wit
 
 ## Before you start
 
-You need a Mac or Linux computer with Node 22.13 or later. Node is a free program that runs small tools like this one. To see if you have it, open a terminal and type `node --version`.
+You need a Mac or Linux computer with Node 22.13 or later. Node is a free program that runs small tools like this one. To see if you have it, open a terminal and type `node --version`. If it shows v22.13 or a higher number, you're set. If it shows nothing, or a lower number, install it free from [nodejs.org](https://nodejs.org).
 
 A terminal is a window where you type a line and press Return. On a Mac, open Terminal: it's in Applications, in the Utilities folder. Every line below goes in that window. Type it exactly, then press Return.
 
@@ -48,7 +48,7 @@ npx ai-with-me install vscode
   npx ai-with-me install claude-code --site https://your-site
   ```
 
-- **The app isn't on your computer yet?** The line tells you it couldn't find the app, and nothing is changed. Install the app, then type the line again.
+- **Is the app on your computer?** If it isn't, the line tells you it couldn't find the app and changes nothing. Install the app, then type the line again.
 
 To connect an app by hand instead, see [Connecting each app](connecting-each-app.md).
 

@@ -20,17 +20,16 @@ Your notes can live on your own Mac or Linux computer. Your AI apps save and rea
 
 ## What you need
 
-A Mac or Linux computer with Node 22.13 or later. Node is a free program that runs small tools like this one. To see if you have it, open a terminal and type `node --version`.
+A Mac or Linux computer with Node 22.13 or later. Node is a free program that runs small tools like this one. To see if you have it, open a terminal and type `node --version`. If it shows v22.13 or a higher number, you're set. If it shows nothing, or a lower number, install it free from [nodejs.org](https://nodejs.org).
 
 A terminal is a window where you type a line and press Return. On a Mac, open Terminal: it's in Applications, in the Utilities folder. Every line below goes in that window. Type it exactly, then press Return.
 
-Today this works on a Mac or Linux computer.
 
 ## Pair your computer
 
 Pairing tells your account which computer is yours.
 
-1. In a terminal, type this and press Return. (`npx` fetches a small program called `ai-with-me` and runs it.) It gives your computer a short code. It also shows two fingerprints, which are short strings of letters and numbers that identify your computer's two keys:
+1. In a terminal, type this and press Return. (`npx` fetches a small program called `ai-with-me` and runs it.) It gives your computer a short code. It also shows two fingerprints: short strings of letters and numbers that work like a name tag for your computer.
 
    ```
    npx ai-with-me pair
@@ -47,7 +46,7 @@ npx ai-with-me status
 
 ## Keep it running
 
-This makes the program start by itself every time you log in, so your notes are ready, with signed updates. Pair your computer first, then type:
+This makes the program start by itself every time you log in, so your notes are ready, and it keeps itself up to date. Pair your computer first, then type:
 
 ```
 npx ai-with-me service install
@@ -61,10 +60,10 @@ To stop it from starting on its own and take away what that line set up, type:
 npx ai-with-me service remove
 ```
 
-Your notes, keys and logs stay where they are, in case you come back. A key is a long secret that belongs to this computer. Yours live here:
+Your notes and keys stay where they are, in case you come back. A key is a long secret that belongs to this computer. Yours live here:
 
 - **Mac:** `~/Library/Application Support/AI With Me`
-- **Linux:** `$XDG_CONFIG_HOME/ai-with-me`, or `~/.config/ai-with-me` if that isn't set
+- **Linux:** usually `~/.config/ai-with-me`
 
 ## When your computer is off
 
