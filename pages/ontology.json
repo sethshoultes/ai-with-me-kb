@@ -258,7 +258,7 @@
       "id": "store-computer",
       "name": "Your computer",
       "group": "memory",
-      "status": "off",
+      "status": "live",
       "definition": "Your notes kept on your own computer, through a small program paired to your account. The program is on npm as ai-with-me.",
       "aliases": [
         "device store",

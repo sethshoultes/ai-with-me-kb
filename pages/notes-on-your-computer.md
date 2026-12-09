@@ -20,10 +20,9 @@ Your notes can live on your own Mac or Linux computer. Your AI apps save and rea
 
 ## What you need
 
-A Mac or Linux computer with Node 22.13 or later. Node is a free program that runs small tools like this one. To see if you have it, open a terminal and type `node --version`. If it shows v22.13 or a higher number, you're set. If it shows nothing, or a lower number, install it free from [nodejs.org](https://nodejs.org).
+A Mac or Linux computer with Node 22.13 or later. Node is a free program that runs small tools like this one. To see if you have it, open a terminal and type `node --version`. If it shows v22.13 or a higher number, you're set. If it says command not found, or shows a lower number, install it free from [nodejs.org](https://nodejs.org).
 
 A terminal is a window where you type a line and press Return. On a Mac, open Terminal: it's in Applications, in the Utilities folder. Every line below goes in that window. Type it exactly, then press Return.
-
 
 ## Pair your computer
 
