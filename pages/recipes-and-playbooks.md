@@ -38,7 +38,7 @@ They work with any AI app you've connected to your WordPress site. See [How conn
 
 ## How to use one
 
-Copy the link for the recipe you want, paste it into your AI app, and say what you'd like. For example: "Follow this recipe and turn my notes into a post." Your app does the job on your site.
+Copy the link for the recipe you want, paste it into your AI app, and say what you'd like. For example: "Follow this recipe and turn my notes into a post." Your app does the job on your site. The link opens a page on GitHub. You don't need to read it; your app does.
 
 When a recipe writes something, it leaves a draft and gives you two links: one to edit it and one to preview it.
 
