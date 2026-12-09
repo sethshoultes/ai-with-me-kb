@@ -63,7 +63,7 @@ Only what you or your AI app put there:
 - **a look:** plain, paper, night, garden or ocean;
 - **up to 30 items:** links, each with a label and a web address, and copies of notes or recipes you chose.
 
-Nothing from your memory goes on the page by itself, Private or Public. A note goes on it only as a copy you agreed to and then confirmed (below).
+Nothing from your memory goes on the page by itself. A note goes on it only as a copy you agreed to and then confirmed (below).
 
 A page can't use hidden characters, or a word that mixes ordinary letters with look-alikes from another alphabet, or a word spelled with spaces between its letters. Writing in another alphabet isn't refused. If your page has one of these, your app is told which part, and you retype it.
 
@@ -87,7 +87,7 @@ Then, in a chat with it:
 2. **It adds your links,** one at a time.
 3. **It publishes.** Until then, nothing is public. You can preview the page on your account page first.
 
-When you publish your first page, we check it automatically. If the check has nothing to flag, your page goes up straight away. If it flags something, or can't run, a person on our team looks at it first. A person also looks at every first page that has a photo, a copied note or recipe, or words often used to trick people, like a bank's name or "password". If the check can't read something on your page, a person looks. The check is a first look, not a stamp of approval.
+When you publish your first page, we check it automatically. If the check has nothing to flag, your page goes up straight away. If it flags something, or can't run, a person on our team looks at it first. A person also looks at every first page that has a photo, a copied note or recipe, or words often used to trick people, like a bank's name or "password". The check is a first look, not a stamp of approval.
 
 Every publish that changes your page sends you an email, with a link that takes the page offline in case it wasn't you.
 
@@ -119,9 +119,9 @@ Your yes in the chat doesn't publish a change at once on these pages. The change
 
 If our team declines a change, your yes can't push that same change through. For a day after, your yes can't publish any change to the page. After that day your yes works again for a reworded change. During the day, anything your app publishes gets the usual checks below.
 
-If your app publishes without your yes, some changes wait for a person: a new name, a new or changed link, a link to a new website, and, until your page has had a person's look and 30 days with no report, a new title. So do words often used to trick people, like a bank's or a big brand's name, or "password", "log in" or "gift card". A new photo waits for your yes in the chat. While a change waits, the page people see stays as it was.
+Your app can also publish some changes without asking you. Some of those still wait for a person: a new name, a new or changed link, a link to a new website, and, until your page has had a person's look and 30 days with no report, a new title. So do words often used to trick people, like a bank's or a big brand's name, or "password", "log in" or "gift card". A new photo waits for your yes in the chat. While a change waits, the page people see stays as it was.
 
-Why we look: a page on our address could be used to trick people, for example a fake login page under a name that looks like a bank's. So we check pages, and a person looks at the ones that matter most.
+Why we look: a page on our address could be used to trick people, for example a fake login page under a name that looks like a bank's. So we check every first page, and a person looks at the ones the check or our rules send them.
 
 ## Recent changes, and going back
 
@@ -145,7 +145,7 @@ Ask your app to take your page offline, and it's gone on the next view. You can 
 
 A page asks search engines not to list it until you turn on **Let search engines list my page**, on your account page under **AI apps**. Your AI app can't turn it on for you. Turn it off and search engines stop listing the page, though a listing can take a while to go.
 
-While it's on, search engines only ever see a version a person on our team checked. A change you publish with your yes goes up for visitors at once, and the listing follows once a person has checked it. Until then, search engines keep the version they last checked. A page that went up on the automatic check alone isn't listed until a person has looked at it.
+While it's on, search engines only ever list a version a person on our team checked. A change you publish with your yes goes up for visitors at once, and the listing follows once a person has checked it. Until then, search engines keep the version they last checked. A page that went up on the automatic check alone isn't listed until a person has looked at it.
 
 A page isn't listed while it isn't showing, while our team's take-down of it stands, or while your plan has ended. Downloads and the preview are never listed.
 
