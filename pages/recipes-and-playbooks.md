@@ -20,6 +20,8 @@ status: current
 
 You have notes, an old post, or one idea, and no time to turn it into something. A recipe is a small job your AI app can do for you, by name, like turning your notes into a draft post. A playbook is a bigger job, like a week of posts from one idea. You say which one, and your app leaves its work as drafts for you to read.
 
+Denise runs a bakery site. On Monday she pastes in her notes from the weekend market, and by lunch there's a draft post waiting for her.
+
 They work with any AI app you've connected to your WordPress site. See [How connecting works](how-connecting-works.md).
 
 ## The recipes
@@ -36,10 +38,12 @@ They work with any AI app you've connected to your WordPress site. See [How conn
 
 ## How to use one
 
-Give your AI app the recipe's link and say what you want, for example "Follow this recipe and turn my notes into a post." Your app reads the steps and does the job on your site.
+Copy the link for the recipe you want, paste it into your AI app, and say what you'd like. For example: "Follow this recipe and turn my notes into a post." Your app does the job on your site. The link opens a page on GitHub. You don't need to read it; your app does.
 
 When a recipe writes something, it leaves a draft and gives you two links: one to edit it and one to preview it.
 
 ## Who decides what goes live?
 
-You do. Every recipe that writes leaves a draft, and you publish when you're happy with it. If you've let your app publish and you ask it to, the playbook can also schedule its posts for you. See [What your AI app can and can't do](what-your-app-can-do.md).
+You do. Every recipe that writes leaves a draft, and you publish when you're happy with it. If you've let your app publish, the week-of-posts playbook can also set the days for you. See [What your AI app can and can't do](what-your-app-can-do.md).
+
+You bring the idea. Your app does the legwork. You hit publish.
