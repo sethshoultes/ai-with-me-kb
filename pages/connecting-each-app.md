@@ -122,7 +122,7 @@ See Meta's [announcement](https://about.fb.com/news/2026/09/introducing-muse-sma
 
 Any other AI app works the same way: pick it on Connect an AI app, paste the address, sign in on your own site, read the name, and press Allow.
 
-Using VS Code or Cursor? Our skills set those up too: see [ai-with-me-skills on GitHub](https://github.com/sethshoultes/ai-with-me-skills).
+Using VS Code or Cursor? Our skills set those up too: see [ai-with-me-skills on GitHub](https://github.com/sethshoultes/ai-with-me-skills). Or type one line in a terminal, with no experience needed: see [Add AI With Me from a terminal](add-it-to-an-app.md).
 
 No WordPress site, but a site on Vercel? See [AI With Me on a Vercel site](vercel-site.md).
 

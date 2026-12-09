@@ -17,7 +17,7 @@ No WordPress? Your site on Vercel can still say where your memory lives, with on
 
 ## Set it up once
 
-1. **Open your account.** In your browser, open [your AI With Me account](https://mcp.ai-with-me.com/account) and sign in with your email. Connect your own private GitHub repo for your notes. Keeping them on your computer is coming: see [Notes on your computer](notes-on-your-computer.md).
+1. **Open your account.** In your browser, open [your AI With Me account](https://mcp.ai-with-me.com/account) and sign in with your email. Connect your own private GitHub repo for your notes. You can keep them on your own computer instead: see [Notes on your computer](notes-on-your-computer.md).
 2. **Add the file.** Download [ai-catalog.json](https://mcp.ai-with-me.com/.well-known/ai-catalog.json) and save it in your project as `public/.well-known/ai-catalog.json`. Then deploy. On Next.js and most other frameworks, `public/` is served from the top of your site. If the file ever changes, download it again from the same link and deploy.
 3. **Check it.** Open your site's address with `/.well-known/ai-catalog.json` on the end. You should see the file.
 4. **Connect your AI app.** Add a connection with the address `https://mcp.ai-with-me.com`, the same way as on [Connecting each app](connecting-each-app.md). Sign in with your email and press Allow. The Allow screen says who is signed in.

@@ -1,53 +1,73 @@
 ---
 title: Notes on your computer
-summary: Keep your AI With Me notes on your own Mac or Linux computer, and notes saved while it's off wait safely until it's back.
+summary: Keep your notes on your own Mac or Linux computer, so your AI apps save and read them there.
 page_level: public
 topics: [computer, memory, notes, account]
 sources:
   - sethshoultes/ai-with-me-site:.sitekit/layout.json@1d193e0
   - https://ai-with-me.com/docs/notes-on-your-computer/
   - sethshoultes/ai-with-me-dev#92
-  - https://registry.npmjs.org/ai-with-me
-reviewed: 2026-12-07
-status: under review
+  - sethshoultes/ai-with-me-dev#371
+  - sethshoultes/ai-with-me-cloud:connector/README.md
+  - https://www.npmjs.com/package/ai-with-me
+reviewed: 2026-12-09
+status: current
 ---
 
 # Notes on your computer
 
-**Not available yet.** This needs the `ai-with-me` command on npm, and it isn't published yet, so `npx ai-with-me pair` fails today. Keep your notes in a private GitHub repository for now. This page says how it will work, and it changes when the command is out (sethshoultes/ai-with-me-dev#92).
-
-You can keep your notes on your own Mac or Linux computer. If it's off when your AI app saves a note, the note waits and arrives when the computer is back.
+Your notes can live on your own Mac or Linux computer. Your AI apps save and read them there. If your computer is off when a note is saved, the note waits and arrives when it's back.
 
 ## What you need
 
-A Mac or a Linux computer with Node 22.13 or later. Node is a free program that runs tools like this one. Windows isn't supported yet.
+A Mac or Linux computer with Node 22.13 or later. Node is a free program that runs small tools like this one. To see if you have it, open a terminal and type `node --version`. If it shows v22.13 or a higher number, you're set. If it says command not found, or shows a lower number, install it free from [nodejs.org](https://nodejs.org).
 
-## Set it up
+A terminal is a window where you type a line and press Return. On a Mac, open Terminal: it's in Applications, in the Utilities folder. Every line below goes in that window. Type it exactly, then press Return.
 
-1. In a terminal, run this. It shows a code:
+## Pair your computer
+
+Pairing tells your account which computer is yours.
+
+1. In a terminal, type this and press Return. (`npx` fetches a small program called `ai-with-me` and runs it.) It gives your computer a short code. It also shows two fingerprints: short strings of letters and numbers that work like a name tag for your computer.
 
    ```
    npx ai-with-me pair
    ```
 
-2. Sign in at [mcp.ai-with-me.com](https://mcp.ai-with-me.com/account), open the Computers tab, and type the code under Add a computer.
-3. To keep it running, and up to date on its own, run this:
+2. Sign in at [mcp.ai-with-me.com/account](https://mcp.ai-with-me.com/account), open the Computers tab, and type the code under Add a computer.
+3. The terminal asks you to check that both fingerprints match. If they do, it's your computer.
 
-   ```
-   npx ai-with-me service install
-   ```
+To see whether this computer is paired, and its key fingerprint, type this any time:
+
+```
+npx ai-with-me status
+```
+
+## Keep it running
+
+This makes the program start by itself every time you log in, so your notes are ready, and it keeps itself up to date. Pair your computer first, then type:
+
+```
+npx ai-with-me service install
+```
+
+## Remove it
+
+To stop it from starting on its own and take away what that line set up, type:
+
+```
+npx ai-with-me service remove
+```
+
+Your notes and keys stay where they are, in case you come back. A key is a long secret that belongs to this computer. Yours live here:
+
+- **Mac:** `~/Library/Application Support/AI With Me`
+- **Linux:** usually `~/.config/ai-with-me`
 
 ## When your computer is off
 
-Notes you save or forget while your computer is offline wait for it, locked so only your computer can read them. Up to 200 can wait, for up to 30 days. When it's back, they arrive oldest first.
+Notes saved while your computer is off wait for it, locked so only your computer can read them. When it's back, they arrive.
 
-- While a note is on its way, your AI app is told so, and won't find it until it lands.
-- If one never arrives, your AI app tells you once, so you can save it again.
-- If too many are waiting, a new save fails and says so.
+That's it. Your notes stay on your computer, and your AI apps find them.
 
-## Updates
-
-- Version 0.1.2 reads all your notes at once quickly, which makes an [import](importing-notes.md) fast.
-- Running as a service, it checks for an update a minute after it starts, then once a day.
-- Every update is signed and checked before it's installed.
-- If a new version fails to start three times, it goes back to the one that worked and skips that version.
+To connect Claude Code, Codex, Cursor or VS Code to AI With Me with one line, see [Add AI With Me from a terminal](add-it-to-an-app.md). The program lives on npm, at [npmjs.com/package/ai-with-me](https://www.npmjs.com/package/ai-with-me).

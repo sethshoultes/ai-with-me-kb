@@ -36,7 +36,7 @@ If the first file is missing, AI With Me isn't installed or switched on yet. See
 Your notes live in your AI With Me account, not in your site, so they follow you to every site and app. Your AI sets that up before anything else:
 
 1. It adds `https://mcp.ai-with-me.com` to your app. You sign in with your email and a 6-digit code.
-2. The first time, it asks you to connect a private GitHub repository for your notes: a new one with nothing in it, where you install the AI With Me app on GitHub for that one repository. Keeping notes on your own computer is coming, but its setup command isn't published yet. See [Notes on your computer](notes-on-your-computer.md).
+2. The first time, it asks you to connect a private GitHub repository for your notes: a new one with nothing in it, where you install the AI With Me app on GitHub for that one repository. You can keep them on your own computer instead: see [Notes on your computer](notes-on-your-computer.md).
 3. On the Allow screen, tick the same boxes for every app you connect, so every app finds every note. See [Note levels](note-levels.md).
 
 ## Then your site
