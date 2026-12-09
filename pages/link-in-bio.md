@@ -117,7 +117,7 @@ Your yes in the chat doesn't publish a change at once on these pages. The change
 - a page our team has taken down before, or any page on an account with a take-down;
 - a page that went up on the automatic check alone, until a person has looked at it once.
 
-If our team declines a change, your yes can't push that same change through. For a day after, your yes can't publish any change to the page. Reword it: a day after the decline your yes works again, and until then your app can publish it without your yes, where it gets the usual checks.
+If our team declines a change, your yes can't push that same change through. For a day after, your yes can't publish any change to the page. After that day your yes works again for a reworded change. During the day, anything your app publishes gets the usual checks below.
 
 If your app publishes without your yes, some changes wait for a person: a new name, a new or changed link, a link to a new website, and, until your page has had a person's look and 30 days with no report, a new title. So do words often used to trick people, like a bank's or a big brand's name, or "password", "log in" or "gift card". A new photo waits for your yes in the chat. While a change waits, the page people see stays as it was.
 
