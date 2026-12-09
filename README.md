@@ -27,6 +27,7 @@ For now the pages live here on GitHub. Later, ai-with-me.com will show the same 
 | [Team memory](pages/team-memory.md) | Notes and skills your whole team's AI apps share, approved by a person |
 | [Notes on GitHub](pages/notes-on-github.md) | Keeping your notes in a private GitHub repository you own |
 | [Notes on your computer](pages/notes-on-your-computer.md) | Keeping your notes on your own computer |
+| [Add AI With Me from a terminal](pages/add-it-to-an-app.md) | One line in a terminal connects Claude Code, Codex, Cursor or VS Code |
 | [Saving an email as a note](pages/email-in.md) | Forwarding an email to your own private address to keep it |
 | [Importing notes](pages/importing-notes.md) | Bringing in what another AI app already knows about you |
 | [Build a site on GitHub Pages](pages/site-on-github-pages.md) | Your first website, with a memory that follows you to every site and app |

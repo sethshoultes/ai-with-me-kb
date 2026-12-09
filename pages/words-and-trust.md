@@ -24,7 +24,7 @@ status: current
 
 # Where your notes live, and what AI With Me keeps
 
-Your notes live in your storage. That's your own private GitHub repo, or your WordPress site (through the WordPress plugin, where the hosted service isn't involved), or your own computer, with Google Drive coming. You choose it, and you can change it. AI With Me carries each note between your AI app and your storage, and doesn't keep a copy (with the exceptions below).
+Your notes live in your storage. That's your own private GitHub repo, or your WordPress site (through the WordPress plugin, where the hosted service isn't involved), or your own computer. Google Drive is next. You choose it, and you can change it. AI With Me carries each note between your AI app and your storage, and doesn't keep a copy (with the exceptions below).
 
 That's nearly the whole story. The rest is below, plainly, so you can decide for yourself. Words like Public, memory link and Decisions are explained at the end, in "The words".
 
@@ -58,7 +58,7 @@ That's nearly the whole story. The rest is below, plainly, so you can decide for
 
 - **Memory:** the notes your AI apps save for you and read back later, in any app you connect.
 - **Note:** one thing saved. It has your words, a level (Private or Public) and topics.
-- **Storage:** where your notes are kept. That's your own private GitHub repo, or your WordPress site (through the plugin), or your own computer, with Google Drive coming.
+- **Storage:** where your notes are kept. That's your own private GitHub repo, or your WordPress site (through the plugin), or your own computer. Google Drive is next.
 - **Computer:** your own Mac or Linux computer, running AI With Me's small program and acting as your storage. See [Notes on your computer](notes-on-your-computer.md).
 - **Private:** notes that reach only the AI apps you've let see Private notes.
 - **Public:** notes that every AI app you've given Public can see. They're never on the internet. [Note levels](note-levels.md) says more about both.
