@@ -259,7 +259,7 @@
       "name": "Your computer",
       "group": "memory",
       "status": "off",
-      "definition": "Your notes kept on your own computer, through a small program paired to your account. Built, but the program isn't released, so the Computers tab says it's coming.",
+      "definition": "Your notes kept on your own computer, through a small program paired to your account. The program is on npm as ai-with-me.",
       "aliases": [
         "device store",
         "DeviceLink",

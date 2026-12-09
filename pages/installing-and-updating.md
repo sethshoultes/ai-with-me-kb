@@ -28,7 +28,7 @@ Install AI With Me once, and your AI app can start leaving drafts on your site. 
 2. [Download AI With Me](https://ai-with-me.com/download/), upload the zip on your WordPress Plugins screen, and activate it. WordPress won't activate it until the adapter is active.
 3. Open the AI With Me menu. Under Connect an AI app, pick your app and press Copy address. That's the address you give your AI app.
 
-Then follow [How connecting works](how-connecting-works.md), and the steps for your app on [Connecting each app](connecting-each-app.md).
+Then follow [How connecting works](how-connecting-works.md), and the steps for your app on [Connecting each app](connecting-each-app.md). Prefer a terminal? One command adds AI With Me to Claude Code, Codex, Cursor or VS Code: see [Notes on your computer](notes-on-your-computer.md#add-ai-with-me-to-an-app).
 
 ## If AI apps can't find how to sign in
 
