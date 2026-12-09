@@ -1,6 +1,6 @@
 {
   "version": "1.0.1",
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "page": {
     "slug": "how-ai-with-me-fits-together",
     "title": "How AI With Me fits together",
@@ -710,8 +710,8 @@
       "id": "tasks",
       "name": "Tasks",
       "group": "features",
-      "status": "building",
-      "definition": "Lists your AI apps keep for you, with due dates, kept with your notes. Being built: the task tools and their ability exist, but no Allow screen grants them yet; reminders come after.",
+      "status": "live",
+      "definition": "Lists your AI apps keep for you, with due dates, kept with your notes. An app gets them when you tick Tasks on its Allow screen; reminders come after.",
       "aliases": [
         "task tools"
       ],
@@ -729,8 +729,8 @@
       "id": "link-in-bio",
       "name": "Link in Bio page",
       "group": "features",
-      "status": "building",
-      "definition": "A page your AI keeps up to date, showing only what you put on it, for the $10 and $20 plans. Being built: no page is served yet.",
+      "status": "live",
+      "definition": "A public page of your links at your-name.aiwithme.link that your AI app makes and keeps up to date, showing only what you put on it, on the $10 and $20 plans. A first publish waits for a person on our team to review it.",
       "aliases": [
         "pages ability",
         "linkpage",
