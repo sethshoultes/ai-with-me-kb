@@ -1,6 +1,6 @@
 {
   "version": "1.0.1",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "page": {
     "slug": "how-ai-with-me-fits-together",
     "title": "How AI With Me fits together",
@@ -834,6 +834,20 @@
       "relations": [],
       "code_refs": [
         "sethshoultes/ai-with-me-agent-login-dev:src/Link.php"
+      ]
+    },
+    {
+      "id": "case-studies",
+      "name": "Case studies",
+      "group": "wordpress",
+      "status": "live",
+      "definition": "An add-on that lets your AI app turn a job and its video into a draft blog post, and shows your published jobs as a list of cards and as related jobs.",
+      "aliases": [
+        "ai-with-me-case-studies"
+      ],
+      "relations": [],
+      "code_refs": [
+        "sethshoultes/ai-with-me-case-studies-dev:src/Block.php"
       ]
     },
     {

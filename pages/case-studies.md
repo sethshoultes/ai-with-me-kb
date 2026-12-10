@@ -1,6 +1,6 @@
 ---
 title: Case studies
-summary: A free add-on that turns one sentence and a video into a draft blog post about a job, through the AI app you already connected, then shows your published jobs as a list and with related jobs.
+summary: A free add-on that lets your AI app turn one sentence about a job and a video into a draft blog post. You publish it, and your published jobs show on your site as a list of cards and as related jobs.
 page_level: public
 topics: [add-ons, case-studies, video, blog, drafts]
 sources:
@@ -8,55 +8,65 @@ sources:
   - sethshoultes/ai-with-me-dev#413
   - sethshoultes/ai-with-me-case-studies-dev:tools/case-studies.tools.json
   - sethshoultes/ai-with-me-case-studies-dev:blocks/video-case-study/block.json
-reviewed: 2026-12-09
-status: draft
+reviewed: 2026-12-10
+status: current
 ---
 
 # Case studies
 
-Case studies is a free add-on for AI With Me. It adds one block, "Video case study", and lets your AI app write a blog post about a job you did, built around a short video of it. You tell your app about the job, give it the video, and it saves a draft for you to check.
+You did a good job today, and you filmed it. Case studies is a free add-on for AI With Me that turns that moment into a blog post. Tell your AI app about the job in one sentence, give it the video, and it writes a draft. You read it, and you decide whether it goes live.
 
-## What a case study holds
+## What your app writes
+
+Every case study is a blog post with the same simple layout, made from one block called "Video case study":
 
 - **The video:** a YouTube link, or a video in your Media Library.
 - **What happened:** the problem that brought the customer in.
 - **What was done:** the fix.
 - **The expert's take:** a line from the person who knows the work best.
-- **A location:** the town or area, so case studies can be grouped by place later.
-- **A short write-up**, if you want more than the three parts.
+- **The place:** the town or area of the job.
+- **A short write-up**, if you want more than those three lines.
 
 Your theme sets the colours and fonts. The video shows as a plain cover with a play button, and nothing loads from YouTube until a visitor presses it.
 
 ## Asking your app for one
 
-After you install and activate it, an administrator switches it on in the AI With Me menu, on the Settings tab. Then connect your AI app again with Case studies ticked, so it gets the new tools. Then ask in your own words, for example:
+1. Install and activate the add-on from [our add-ons page](https://ai-with-me.com/add-ons/). It needs AI With Me 0.4.16 or newer.
+2. An administrator switches it on in the AI With Me menu, on the Settings tab.
+3. Connect your AI app again, so it gets the new tools.
+4. Put the video on YouTube or in your Media Library. Your app can't upload it for you.
+5. Ask in your own words, for example:
 
-> Add a case study for the broken-spring job in Northside. Here's the video: https://www.youtube.com/shorts/…
-> The door stopped halfway, the technician replaced both springs, and the take is that a heavy door is an early warning sign.
+   > Add a case study for the broken-spring job in Northside. Here's the video: https://www.youtube.com/shorts/…
+   > The door stopped halfway, the technician replaced both springs, and the take is that a door that feels heavy to lift is an early warning sign.
 
-Your app saves a draft and gives you its preview link. It never publishes: you read it, change what you like, and publish it yourself, or ask your app to once you've seen it.
+Your app saves a draft and gives you a preview link.
 
-## Videos
+## You publish. Always.
 
-Your app can't upload a video for you. Put it on YouTube or in your Media Library first, then give your app the link or tell it which video it is.
+Your app never publishes a case study, even if you've let it publish other posts. You read the draft, change what you like, and press Publish yourself.
 
-## Changing a draft
+Your app can keep editing a case study while it's a draft. Once you've added your own paragraphs in WordPress, it leaves the post alone and you edit it there. Every change your app makes is listed in the AI With Me menu, under More, and you can undo any of them.
 
-Your app can change a case study while it's still a draft. Once you've added your own paragraphs in WordPress, or published it, your app leaves it alone and you edit it there. Every change your app makes shows under **More**, where you can undo it.
+## How published jobs show on your site
 
-## Showing your case studies
+- **A list of cards.** Add the "Case study list" block to any page. Visitors see your case studies as cards, two across on a wide screen and one at a time on a phone, in a row that scrolls sideways with Previous and Next buttons. You choose a short label, a heading, a line of introduction and a banner, which place to show, how many (up to 12), and newest or oldest first.
+- **Related jobs.** A case study's own page shows up to four other jobs beside it, jobs from the same place first. On a phone they sit below the job. With a keyboard, a card scrolls fully into view when it gets focus.
 
-From version 0.2.1:
+On a block theme, a related job opens in place, and the browser's Back and Forward buttons still work. On a classic theme, or on a job page with a comment form, it opens as a normal page.
 
-- **A list of them.** Add the "Case study list" block to any page. It shows your published case studies as cards, two across on a wide screen and one at a time on a phone. When there are more than fit, the row scrolls sideways, with Previous and Next buttons. You can give it a short label above the heading, a heading, a line of introduction and a banner. You can also show only one location, choose how many to show (up to 12), and choose newest or oldest first.
-- **Related jobs beside each one.** A case study's own page shows the job with a Related jobs column: up to four others, the same location first. On a phone, Related sits below the job and scrolls sideways.
-- **Opening a related job in place.** On a block theme, clicking a related job swaps it into the page without a full reload, and the browser's Back and Forward buttons still work. On a classic theme, which draws its own title, date and links around the post, it opens as a normal page. If anything on the page belongs to the post, such as a comment form, the link opens as a normal page instead. With JavaScript off, every card and related job is still an ordinary link.
-- **Locations stay private until a job is published.** A draft's location never appears in a list or in Related jobs. Locations have no public pages of their own: they choose which jobs a list shows and which come first in Related jobs.
+Only published case studies without a password appear in lists and Related jobs.
 
-Only published posts without a password show up anywhere.
+## Places
+
+The town you give a job shows on the published case study. While it's a draft, it shows nowhere. Places have no pages of their own on your site. They only decide which jobs a list shows and which come first in Related jobs.
+
+## Updates
+
+From version 0.2.1, the add-on updates itself through AI With Me. If your site is on 0.1.0 or 0.2.0, install the newest version by hand once (see [Installing and updating](installing-and-updating.md)), and after that it looks after itself.
 
 ## Membership and paywall sites
 
-A membership or paywall plugin that locks posts should hook `ai_with_me_case_studies_is_public`, so a locked case study stays out of lists, Related jobs and the in-place view. The filter is checked as a signed-out visitor would see the site, so a member's visit never shows a locked case study to anyone else.
+If a membership or paywall plugin locks your posts, pass this to whoever built your site. For developers: the plugin should hook `ai_with_me_case_studies_is_public`, so a locked case study stays out of lists, Related jobs and a related job opened in place.
 
-See [Add-ons](add-ons.md) for installing and updating, and [What your app can do](what-your-app-can-do.md) for how connections and their permissions work.
+See [What your app can do](what-your-app-can-do.md) for how connections and their permissions work.
