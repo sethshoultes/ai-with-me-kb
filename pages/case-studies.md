@@ -1,10 +1,11 @@
 ---
 title: Case studies
-summary: A free add-on that turns one sentence and a video into a draft blog post about a job, in one template, through the AI app you already connected.
+summary: A free add-on that turns one sentence and a video into a draft blog post about a job, through the AI app you already connected, then shows your published jobs as a list and with related jobs.
 page_level: public
 topics: [add-ons, case-studies, video, blog, drafts]
 sources:
   - sethshoultes/ai-with-me-dev#402
+  - sethshoultes/ai-with-me-dev#413
   - sethshoultes/ai-with-me-case-studies-dev:tools/case-studies.tools.json
   - sethshoultes/ai-with-me-case-studies-dev:blocks/video-case-study/block.json
 reviewed: 2026-12-09
@@ -42,5 +43,20 @@ Your app can't upload a video for you. Put it on YouTube or in your Media Librar
 ## Changing a draft
 
 Your app can change a case study while it's still a draft. Once you've added your own paragraphs in WordPress, or published it, your app leaves it alone and you edit it there. Every change your app makes shows under **More**, where you can undo it.
+
+## Showing your case studies
+
+From version 0.2.0:
+
+- **A list of them.** Add the "Case study list" block to any page. It shows your published case studies as cards, two across on a wide screen and one at a time on a phone. When there are more than fit, the row scrolls sideways, with Previous and Next buttons. You can give it a short label above the heading, a heading, a line of introduction and a banner. You can also show only one location, choose how many to show (up to 12), and choose newest or oldest first.
+- **Related jobs beside each one.** A case study's own page shows the job with a Related jobs column: up to four others, the same location first. On a phone, Related sits below the job and scrolls sideways.
+- **Opening a related job in place.** Clicking a related job swaps it into the page without a full reload, and the browser's Back and Forward buttons still work. If anything on the page belongs to the post, such as a comment form, the link opens as a normal page instead. With JavaScript off, every card and related job is still an ordinary link.
+- **Locations stay private until a job is published.** A draft's location never appears in a list, in Related jobs or on a location archive. To a visitor it looks the same as a location that doesn't exist.
+
+Only published posts without a password show up anywhere.
+
+## Membership and paywall sites
+
+A membership or paywall plugin that locks posts should hook `ai_with_me_case_studies_is_public`, so a locked case study stays out of lists, Related jobs and the in-place view. The filter is checked as a signed-out visitor would see the site, so a member's visit never shows a locked case study to anyone else.
 
 See [Add-ons](add-ons.md) for installing and updating, and [What your app can do](what-your-app-can-do.md) for how connections and their permissions work.
