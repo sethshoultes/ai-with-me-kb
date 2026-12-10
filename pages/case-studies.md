@@ -46,12 +46,12 @@ Your app can change a case study while it's still a draft. Once you've added you
 
 ## Showing your case studies
 
-From version 0.2.0:
+From version 0.2.1:
 
 - **A list of them.** Add the "Case study list" block to any page. It shows your published case studies as cards, two across on a wide screen and one at a time on a phone. When there are more than fit, the row scrolls sideways, with Previous and Next buttons. You can give it a short label above the heading, a heading, a line of introduction and a banner. You can also show only one location, choose how many to show (up to 12), and choose newest or oldest first.
 - **Related jobs beside each one.** A case study's own page shows the job with a Related jobs column: up to four others, the same location first. On a phone, Related sits below the job and scrolls sideways.
-- **Opening a related job in place.** Clicking a related job swaps it into the page without a full reload, and the browser's Back and Forward buttons still work. If anything on the page belongs to the post, such as a comment form, the link opens as a normal page instead. With JavaScript off, every card and related job is still an ordinary link.
-- **Locations stay private until a job is published.** A draft's location never appears in a list, in Related jobs or on a location archive. To a visitor it looks the same as a location that doesn't exist.
+- **Opening a related job in place.** On a block theme, clicking a related job swaps it into the page without a full reload, and the browser's Back and Forward buttons still work. On a classic theme, which draws its own title, date and links around the post, it opens as a normal page. If anything on the page belongs to the post, such as a comment form, the link opens as a normal page instead. With JavaScript off, every card and related job is still an ordinary link.
+- **Locations stay private until a job is published.** A draft's location never appears in a list or in Related jobs. Locations have no public pages of their own: they choose which jobs a list shows and which come first in Related jobs.
 
 Only published posts without a password show up anywhere.
 
