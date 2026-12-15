@@ -870,6 +870,32 @@
       ]
     },
     {
+      "id": "featured-image",
+      "name": "Featured image",
+      "group": "wordpress",
+      "status": "live",
+      "definition": "When an AI app drafts a post, the site's own AI key in Settings → Connectors makes the post's featured image and its alt text. Undo removes the image with the draft, unless something else on the site uses it. With no key connected, or on WordPress before 7.0, the draft says why it has no image. Since plugin 0.4.17.",
+      "aliases": [
+        "featured_image",
+        "FeaturedImage",
+        "SiteAi"
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "wp-plugin"
+        },
+        {
+          "type": "allowed_by",
+          "target": "grant"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-dev:src/Abilities/FeaturedImage.php",
+        "sethshoultes/ai-with-me-dev:src/Abilities/SiteAi.php"
+      ]
+    },
+    {
       "id": "other-sites",
       "name": "A site without WordPress",
       "group": "wordpress",
