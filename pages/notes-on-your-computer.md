@@ -34,7 +34,7 @@ Pairing tells your account which computer is yours.
    npx ai-with-me pair
    ```
 
-2. Sign in at [mcp.ai-with-me.com/account](https://mcp.ai-with-me.com/account), open the Computers tab, and type the code under Add a computer.
+2. Sign in at [mcp.ai-with-me.com/account](https://mcp.ai-with-me.com/account), and on Home, in Your computers, type the code under Add a computer.
 3. The terminal asks you to check that both fingerprints match. If they do, it's your computer.
 
 To see whether this computer is paired, and its key fingerprint, type this any time:
