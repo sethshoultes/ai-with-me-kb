@@ -97,7 +97,7 @@ Only the person an app acts as can reconnect it. On someone else's app you see a
 
 An app's connection keeps working as long as you use it. If an app goes 30 days without using AI With Me, its connection stops, and your notes stay. Using the app again within those 30 days starts the count over.
 
-In the week before that, the app's row under Your AI apps says when, under "Last used": "Stops working on (the day) unless (the app) is used before then." AI With Me also emails the person the app acts as, a week before and again a day before, with a link to the app's row. Use the app before that day to keep it, or press Reconnect (see above).
+In the week before that, the app's row under Your AI apps says when, under "Last used": "Stops working on (the day) unless (the app) is used before then." AI With Me also emails the person the app acts as, a week before and again a day before, with a link to the app under Your AI apps. Use the app before that day to keep it, or press Reconnect (see above).
 
 Once it has stopped, the row says "Stopped working on (the day). Reconnect to use (the app) again." for 30 days, and one more email says so. Press **Reconnect**, then use AI With Me in the app and sign in as usual.
 
