@@ -25,6 +25,8 @@ sources:
   - sethshoultes/ai-with-me-dev:readme.txt@06a1f1d (0.4.18 changelog)
   - https://ai-with-me.com/download/ (read 2026-12-17)
   - sethshoultes/ai-with-me-dev#228
+  - sethshoultes/ai-with-me-dev:src/OAuth/Expiry.php@57fe2ef8 (0.4.19)
+  - sethshoultes/ai-with-me-dev:src/Admin/Connections.php@57fe2ef8 (0.4.19)
 reviewed: 2026-12-17
 status: current
 ---
@@ -90,6 +92,16 @@ Each of your own apps has **Reconnect** on its row under Your AI apps. When AI W
 Only the person an app acts as can reconnect it. On someone else's app you see a line like "Connected by Jane. Only Jane can reconnect it.", with no button.
 
 **If an app acts as the wrong person,** say an administrator login your browser kept, Reconnect fixes that too: on the Allow screen, press **Not you?** and sign in as the right person (step 3).
+
+## When a connection stops working
+
+An app's connection keeps working as long as you use it. If an app goes 30 days without using AI With Me, its connection stops, and your notes stay. Using the app again within those 30 days starts the count over.
+
+In the week before that, the app's row under Your AI apps says when, under "Last used": "Stops working on (the day) unless (the app) is used before then." AI With Me also emails the person the app acts as, a week before and again a day before, with a link to the app's row. Use the app before that day to keep it, or press Reconnect (see above).
+
+Once it has stopped, the row says "Stopped working on (the day). Reconnect to use (the app) again." for 30 days, and one more email says so. Press **Reconnect**, then use AI With Me in the app and sign in as usual.
+
+An administrator can turn these emails off under AI With Me, Settings: clear **Email me before an AI app's connection stops working** and press **Save settings**. The lines under Your AI apps still show.
 
 ## Disconnecting an app
 
