@@ -21,7 +21,11 @@ sources:
   - sethshoultes/ai-with-me-dev#243
   - https://ai-with-me.com/updates/ai-with-me-0.4.13.zip (src/Admin/Connections.php, read 2026-12-07)
   - sethshoultes/ai-with-me-dev:src/Admin/Menu.php@785d7d83
-reviewed: 2026-12-08
+  - sethshoultes/ai-with-me-dev:src/Admin/Menu.php@06a1f1d (0.4.18)
+  - sethshoultes/ai-with-me-dev:readme.txt@06a1f1d (0.4.18 changelog)
+  - https://ai-with-me.com/download/ (read 2026-12-17)
+  - sethshoultes/ai-with-me-dev#228
+reviewed: 2026-12-17
 status: current
 ---
 
@@ -32,12 +36,12 @@ You connect each AI app once. After that, it can leave drafts and, with Memory, 
 ## What you need
 
 - WordPress 6.9 or newer, on PHP 8.1 or newer, as a single site (not a multisite network).
-- AI With Me, plus the free MCP Adapter plugin from WordPress.org, which lets AI apps talk to WordPress.
+- AI With Me, from [ai-with-me.com/download](https://ai-with-me.com/download/), plus the free MCP Adapter plugin from WordPress.org, which lets AI apps talk to WordPress.
 - A public address that starts with https. Your AI app reaches your site over the internet, so a site that lives only on your computer won't work.
 
 ## The three steps
 
-1. **Copy your address.** In WordPress, open the AI With Me menu, then Connect an AI app. Pick your app and press Copy address. To start from a phone, scan the QR code there to open the steps with the address ready. Lost it? See [Finding your address](#finding-your-address) below.
+1. **Copy it.** In WordPress, open the AI With Me menu. **Your AI apps** opens with one message to give your AI app, naming your site's address: press **Copy** and paste it into the app, and the app walks you through the rest. Or pick your app below it for its own steps, with the address and its own Copy button. To start from a phone, scan the QR code there to open the steps with the address ready. Lost it? See [Finding your address](#finding-your-address) below.
 2. **Paste it into your app** as a custom connector. A connector is how an AI app links to another service. Paste only that address. Never type a Client ID, which is a code some apps ask for.
 3. **Sign in and press Allow.** The app sends you to your own site. Sign in with your normal WordPress login, and you'll see the Allow screen.
 
@@ -71,7 +75,7 @@ Publishing is a separate switch, and it stays off until you turn it on. An admin
 
 ## After you connect
 
-Under Your AI apps in the AI With Me menu, each app's row says whose account it works as: "Acts as you" on your own apps, or the person's name on someone else's, with the login and role after it, like "Acts as you (jane, Author)". It also says whether it can publish. You can change any choice later there. A change to what an app may do saves as soon as you pick.
+Under Your AI apps in the AI With Me menu, each app's row says whose account it works as: "Acts as you" on your own apps, or the person's name on someone else's, with the login and role after it, like "Acts as you (jane, Author)". It also says whether it can publish. You can change what an app may do later there: pick under **May do** and press **Save**. Nothing saves until you press Save, and Save stays grey until something changed.
 
 ## Reconnecting an app
 
@@ -89,7 +93,7 @@ Only the person an app acts as can reconnect it. On someone else's app you see a
 
 ## Disconnecting an app
 
-Open the AI With Me menu, find the app under Your AI apps, and press Disconnect next to it. A question opens on the page: "This ends Claude's connection. Your notes stay. To connect again, use AI With Me in Claude, or Connect an AI app." Press Disconnect again inside it. Its access stops at once. If you connected an app more than once, disconnect each one.
+Open the AI With Me menu, find the app under Your AI apps, and press Disconnect next to it. A question opens on the page, with **Yes, disconnect** and **Cancel**. Press Yes, disconnect. Its access stops at once, and your notes stay. If you connected an app more than once, disconnect each one; when several connections share one app registration, the question says how many it ends.
 
 - **Changing or resetting your password** disconnects all your AI apps too. Each one asks you to connect again.
 - **If you delete a user,** or take away their editing rights, their connections stop working straight away.
@@ -97,4 +101,4 @@ Open the AI With Me menu, find the app under Your AI apps, and press Disconnect 
 
 ## When the app waits forever
 
-Some hosts block the hidden address AI apps use to find your site's sign-in, CloudPanel's standard setup among them. When that happens, the Connect tab says "Connecting an app will wait until this is fixed", with the fix under How to fix it, and Tools > Site Health says "AI apps cannot find how to sign in". The steps, including CloudPanel's, are in [If AI apps can't find how to sign in](installing-and-updating.md#if-ai-apps-cant-find-how-to-sign-in).
+Some hosts block the hidden address AI apps use to find your site's sign-in, CloudPanel's standard setup among them. When that happens, Your AI apps says "Connecting an app will wait until this is fixed", with the fix under How to fix it, and Tools > Site Health says "AI apps cannot find how to sign in". The steps, including CloudPanel's, are in [If AI apps can't find how to sign in](installing-and-updating.md#if-ai-apps-cant-find-how-to-sign-in).
