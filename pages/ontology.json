@@ -885,6 +885,26 @@
       ]
     },
     {
+      "id": "tasks-addon",
+      "name": "Tasks add-on",
+      "group": "wordpress",
+      "status": "live",
+      "definition": "An add-on that keeps your tasks on your own WordPress site. Once an administrator switches it on, every AI app you allow can add, list, change, check off and delete them, at the note levels it holds. No reminders on WordPress yet.",
+      "aliases": [
+        "ai-with-me-tasks",
+        "Tasks on WordPress"
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "tasks"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-tasks-dev:src/Tools.php"
+      ]
+    },
+    {
       "id": "settings-switch",
       "name": "Settings switch",
       "group": "wordpress",

@@ -32,6 +32,7 @@ Which notes each app can see is on [Note levels](note-levels.md). Notes your who
 
 - [Agent sign-in](agent-sign-in.md): an add-on that lets an AI agent you approve sign in with a one-time email link.
 - [Case studies](case-studies.md): an add-on that lets your AI app turn a job and its video into a draft blog post, and shows your published jobs as cards and related jobs.
+- [Tasks on your WordPress site](tasks-on-wordpress.md): an add-on that keeps your to-do list on your site, so every AI app you allow shares one list.
 - [The settings switch](settings-switch.md): letting an AI app you trust switch AI With Me's features off for you.
 
 ## Removing AI With Me
