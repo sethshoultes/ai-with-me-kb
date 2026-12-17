@@ -62,10 +62,10 @@ Or let Claude walk you through it: [download the skill](https://ai-with-me.com/s
 1. In your terminal, type this, then a space, then your address:
 
    ```
-   claude mcp add --transport http aiwm
+   claude mcp add --transport http ai-with-me
    ```
 
-2. In Claude Code, run `/mcp` (a command you type inside Claude Code) and pick aiwm.
+2. In Claude Code, run `/mcp` (a command you type inside Claude Code) and pick ai-with-me.
 3. Sign in to your site and you'll see an Allow screen. Pick what Claude Code may do.
 
 [Anthropic's help page on Claude Code](https://code.claude.com/docs/en/mcp) has the details. Our skills are free and open, in [ai-with-me-skills on GitHub](https://github.com/sethshoultes/ai-with-me-skills).
