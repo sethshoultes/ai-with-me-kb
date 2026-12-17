@@ -13,7 +13,8 @@ sources:
   - sethshoultes/ai-with-me-cloud:src/oauth/levels.ts@e6dc81d31
   - sethshoultes/ai-with-me-dev:src/Admin/Steps.php@785d7d83
   - sethshoultes/ai-with-me-dev:src/Admin/Menu.php@785d7d83
-reviewed: 2026-12-08
+  - sethshoultes/ai-with-me-cloud#334 (the live ChatGPT retries and tail, 2026-12-17)
+reviewed: 2026-12-17
 status: current
 ---
 
@@ -43,6 +44,8 @@ On a Pro plan, ChatGPT can connect with read access only, so it can read your si
 3. Sign in to your site and you'll see an Allow screen. Pick what ChatGPT may do.
 
 [OpenAI's help page](https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt) has the details.
+
+**If ChatGPT says "Unknown tool"** when it saves or looks up a note, ChatGPT is still using an old list of AI With Me's tools. The request never reaches your site or your account, so nothing is saved. Remove AI With Me from ChatGPT's apps, then add it again with the same address and press Allow. Pressing Refresh tools on its own didn't fix this when we tried it (2026-12-17).
 
 ## Claude
 
