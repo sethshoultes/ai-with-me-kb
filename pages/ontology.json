@@ -82,6 +82,40 @@
       ]
     },
     {
+      "id": "site",
+      "name": "Your sites",
+      "group": "you",
+      "status": "live",
+      "definition": "A website you've added to your account: a WordPress site with the plugin, or a site without WordPress. Your AI apps can see which sites you have, and once you turn it on, a WordPress site can use your account's memory, at the levels you pick, instead of keeping its own.",
+      "aliases": [
+        "sites row",
+        "site_id",
+        "list_sites"
+      ],
+      "relations": [
+        {
+          "type": "belongs_to",
+          "target": "person"
+        },
+        {
+          "type": "can_use",
+          "target": "memory"
+        },
+        {
+          "type": "joins_through",
+          "target": "memory-addon"
+        },
+        {
+          "type": "includes",
+          "target": "other-sites"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/sites.ts",
+        "sethshoultes/ai-with-me-memory-dev:src/Account.php"
+      ]
+    },
+    {
       "id": "account-page",
       "name": "Account page",
       "group": "you",
@@ -148,7 +182,7 @@
       "name": "Memory",
       "group": "memory",
       "status": "live",
-      "definition": "Your notes, one memory for each account or WordPress site, shared by every AI app you connect.",
+      "definition": "Your notes, one memory for each account, shared by every AI app you connect. A WordPress site keeps its own unless you let it use your account's.",
       "aliases": [
         "NoteStore",
         "storeFor",
