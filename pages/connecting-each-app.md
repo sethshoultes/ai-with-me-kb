@@ -45,7 +45,7 @@ On a Pro plan, ChatGPT can connect with read access only, so it can read your si
 
 [OpenAI's help page](https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt) has the details.
 
-**If ChatGPT says "Unknown tool"** when it saves or looks up a note, ChatGPT is still using an old list of AI With Me's tools. The request never reaches your site or your account, so nothing is saved. Remove AI With Me from ChatGPT's apps, then add it again with the same address and press Allow. Pressing Refresh tools on its own didn't fix this when we tried it (2026-12-17).
+**If ChatGPT says "Unknown tool"** when it saves or looks up a note, ChatGPT turned the call down itself. The request never reaches your site or your account, so nothing is saved. Try removing AI With Me from ChatGPT's apps, then add it again with the same address and press Allow. Pressing Refresh tools on its own didn't help when we tried it (2026-12-17, with ChatGPT connected to an AI With Me account), and we haven't yet confirmed that adding it again does. If it still happens after that, tell OpenAI's support: the call never leaves ChatGPT.
 
 ## Claude
 
