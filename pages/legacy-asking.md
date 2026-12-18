@@ -21,7 +21,7 @@ Someone named you in their AI With Me Legacy. That means they chose some of thei
 ## How to ask
 
 1. **Connect your own AI app** to AI With Me at `https://mcp.ai-with-me.com/legacy`. Use an app you chat with, like Claude or ChatGPT. Automations, a ChatGPT GPT, Shortcuts and WhatsApp can't ask. See [Connecting each app](connecting-each-app.md) for where your app takes a connector address.
-2. **Sign in with the address the email came to.** That's the address they named. The Allow screen asks "Let (your app) ask about notes people kept for you?" and says what the app may do: "It can ask one question at a time about the notes of anyone who named you, once they've opened asking. It can't read, change or list anything else in your account."
+2. **Sign in with the address the email came to.** That's the address they named. The Allow screen asks "Let (your app) ask about notes people kept for you?" and says what the app may do: "It can ask one question at a time about the notes of anyone who named you, once asking has opened. It can't read, change or list anything else in your account."
 3. **Ask one question at a time,** about one person, by their email address. For example: **"Using AI With Me Legacy, ask what sam@example.com thought about planting tomatoes."** Never put a key or a password in a question. AI With Me doesn't save what you send. It goes to an outside AI service only to find the answer.
 
 Only when someone asks, your question and their kept notes go to an outside service, Ollama Cloud, to find the answer. What you see is only their own words, quoted and dated.
