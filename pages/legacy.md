@@ -75,25 +75,9 @@ An AI app you use calling AI With Me doesn't cancel a report, because scheduled 
 
 ## Asking
 
-This part is for you if someone named you in their Legacy. When asking opens, we email you to say so.
-
-1. **Connect your own AI app** to AI With Me at `https://mcp.ai-with-me.com/legacy`. Use an app you chat with, like Claude or ChatGPT. Automations, a ChatGPT GPT, Shortcuts and WhatsApp can't ask. See [Connecting each app](connecting-each-app.md) for where your app takes a connector address.
-2. **Sign in with the address the email came to.** That's the address they named. The Allow screen says what the app may do: "Ask about the kept notes of anyone who named you. This app can't read, change or list anything else."
-3. **Ask one question at a time,** about one person, by their email address. For example: **"Using AI With Me Legacy, ask what sam@example.com thought about planting tomatoes."** Never put a key or a password in a question. Nothing you send is saved.
-
-The answer is one of these:
-
-- **Their own words.** One or more quotes, each whole sentences from a note they kept, with the date they wrote it and the note's id. Nothing in it is written for them. If you're their trustee, that id is what you'd use to unmark a note.
-- **"I don't know what they'd think. They didn't say."** Their kept notes don't cover it.
-- **"That touches money, accounts, logins or legal matters, so Legacy doesn't answer it."** These are never answered, whatever they wrote.
-- **"Legacy can't answer that right now. Try again later."** It's busy, or you've reached a limit. You can ask about 10 questions a day about one person.
-- **"Their notes can't be reached right now. Try again later."** Their notes are kept somewhere that isn't answering, like a computer that's switched off.
-- **"There's nothing to ask about for that address."** The same answer whatever the reason: they didn't name you, asking isn't open, they closed it, or there's no such Legacy. If someone named you, you'll get an email when asking opens.
-
-Your app gets only the ask. It can't read, change or list their notes, or anything of yours.
+Once asking is open, each person you named can ask about the notes you kept, one question at a time, through their own AI app at `https://mcp.ai-with-me.com/legacy`. They get your own words, quoted and dated, or a plain answer that you didn't write about it. Only when someone asks, your kept notes and their question go to an outside service, Ollama Cloud, to find the answer. What they see is only your own words, quoted and dated. How it works for them is on [Asking about someone's Legacy](legacy-asking.md).
 
 ## Good to know
 
 - **Turning Legacy off closes asking** straight away, and clears a report. Nothing you kept is deleted.
 - **The people you named are matched by address** when they act. If they delete their account and sign up again with the same address, they're still the person you named.
-- **Asking is limited:** 30 calls an hour for each connection, about 10 questions a day by one person about one person, and 40 a day about one person from everyone.
