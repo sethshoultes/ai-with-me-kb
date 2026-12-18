@@ -29,6 +29,7 @@ For now the pages live here on GitHub. Later, ai-with-me.com will show the same 
 | [Your AIs can ask each other](pages/your-ais-can-ask-each-other.md) | One AI app leaves a question for another and reads the answer later, the Conversations tab, and someone else's AI |
 | [Note levels](pages/note-levels.md) | Private and Public notes, and which of your apps sees which |
 | [Team memory](pages/team-memory.md) | Notes and skills your whole team's AI apps share, approved by a person |
+| [Legacy: what you keep and who may ask](pages/legacy.md) | The notes you keep for the people you name, your trustee, the review, a death report's 30 days, and asking |
 | [Notes on GitHub](pages/notes-on-github.md) | Keeping your notes in a private GitHub repository you own |
 | [Notes on your computer](pages/notes-on-your-computer.md) | Keeping your notes on your own computer |
 | [Add AI With Me from a terminal](pages/add-it-to-an-app.md) | One line in a terminal connects Claude Code, Codex, Cursor or VS Code |
