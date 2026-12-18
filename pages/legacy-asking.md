@@ -37,6 +37,6 @@ Only when someone asks, your question and their kept notes go to an outside serv
 
 ## Good to know
 
-- **Asking can close.** If the person signs in to their own account, asking closes again. Turning Legacy off closes it straight away too.
+- **Asking can close.** If asking opened after a report of their death and the person signs in to their own account, the report is cancelled and asking closes again. The person can also turn Legacy off at any time, which closes it straight away.
 - **Your app gets only the ask.** It can't read, change or list their notes, or anything of yours.
 - **Asking is limited:** 30 calls an hour for each connection, about 10 questions a day by one person about one person, and 40 a day about one person from everyone.
