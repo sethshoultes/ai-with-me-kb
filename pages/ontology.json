@@ -338,6 +338,33 @@
       ]
     },
     {
+      "id": "legacy",
+      "name": "Legacy",
+      "group": "memory",
+      "status": "live",
+      "definition": "The Public notes you keep for the people you name, so they can ask about them after you die, or now if you choose. A trustee reports a death; asking opens 30 days later unless you sign in. Answers are only your own words, quoted and dated.",
+      "aliases": [
+        "legacy ability",
+        "ai-with-me-legacy/ask",
+        "legacyOpen"
+      ],
+      "relations": [
+        {
+          "type": "draws_on",
+          "target": "memory"
+        },
+        {
+          "type": "draws_on",
+          "target": "decisions"
+        }
+      ],
+      "code_refs": [
+        "sethshoultes/ai-with-me-cloud:src/legacy.ts",
+        "sethshoultes/ai-with-me-cloud:src/legacy-people.ts",
+        "sethshoultes/ai-with-me-cloud:src/legacy-ask.ts"
+      ]
+    },
+    {
       "id": "email-in",
       "name": "Email in",
       "group": "capture",
