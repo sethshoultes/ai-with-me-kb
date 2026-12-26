@@ -27,8 +27,6 @@ An AI agent is a program that works on its own for you. If you connect one to yo
 - If you already have a paid plan, it can't make a new link. Changing your plan happens on your billing page, which only you can open, signed in.
 - An account gets at most 3 links a day.
 
-For what each plan costs and includes, see [Pricing and services](pricing-and-services.md).
-
 ## Turning it on
 
 It's off unless you tick it. When an agent connects to your account, the page asks what it may do, one box each:
