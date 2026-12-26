@@ -34,13 +34,13 @@ You already talk to an AI app, like Claude, ChatGPT, Gemini or Muse. AI With Me 
 ## How it's put together
 
 - **Small pieces.** The main plugin stays small. Everything extra, like Memory, is its own add-on that you install only if you want it.
-- **Free and open source.** The plugins are free, and they stay that way. What you'd pay for is the service around them. See [Pricing and services](pricing-and-services.md).
+- **Free and open source.** The plugins are free, and they stay that way. What you'd pay for is the service around them.
 - **Your chat is where you use it.** Most of AI With Me works behind the scenes, in the AI app you already talk to. The parts you look at stay small, like this knowledge base.
 - **Your notes stay yours.** They live on your site or in your GitHub repository, never locked inside one AI app. Your own computer works too.
 
 ## Where it's going
 
-- **Paid plans.** More actions each day, support, and your memory kept on our servers too. Use is only counted on our hosted service, never inside the plugin on your own site. The details are on [Pricing and services](pricing-and-services.md).
+- **Paid plans.** More actions each day, support, and your memory kept on our servers too. Use is only counted on our hosted service, never inside the plugin on your own site.
 - **This knowledge base and a board.** The knowledge base starts here on GitHub, and ai-with-me.com will show the same pages later. A board for suggestions and votes has been designed and isn't open yet.
 - **A browser extension.** AI With Me for Chrome saves what you read to your memory. It's on its way to the Chrome Web Store.
 - **Phones.** Keeping notes on your phone, and an app to browse them, are planned for a later step. Nothing for them is built yet.

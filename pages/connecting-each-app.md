@@ -13,6 +13,7 @@ sources:
   - sethshoultes/ai-with-me-cloud:src/oauth/levels.ts@e6dc81d31
   - sethshoultes/ai-with-me-dev:src/Admin/Steps.php@785d7d83
   - sethshoultes/ai-with-me-dev:src/Admin/Menu.php@785d7d83
+  - sethshoultes/ai-with-me-site#158 (ChatGPT's Add menu and form, seen 2026-12-26)
   - sethshoultes/ai-with-me-cloud#334 (the live ChatGPT retries and tail, 2026-12-17)
 reviewed: 2026-12-17
 status: current
@@ -33,17 +34,18 @@ Install two plugins on your WordPress site:
 
 Then open the AI With Me menu, pick your app under Connect an AI app, and press **Copy address**. That's the address you paste in every step below.
 
-These are the same steps AI With Me shows on its own Connect an AI app page in WordPress. Each app changes its screens now and then. If a button has a different name when you get there, follow the app's own help page.
+These are the same steps AI With Me shows on its own Connect an AI app page in WordPress, except ChatGPT's, which are newer here. Each app changes its screens now and then. If a button has a different name when you get there, follow the app's own help page.
 
 ## ChatGPT
 
-On a Pro plan, ChatGPT can connect with read access only, so it can read your site but can't leave drafts. Business, and Enterprise or Edu, plans can write. Adding a connection works on the web only.
+We opened the screens in steps 1 to 3 on a ChatGPT Business workspace on 26 December 2026. We haven't tried Plus or Pro.
 
-1. In ChatGPT, on the web, open Settings, then Apps and Connectors, turn on Developer mode, then press Create.
-2. Paste your address.
-3. Sign in to your site and you'll see an Allow screen. Pick what ChatGPT may do.
+1. In ChatGPT, on the web, open [Plugins](https://chatgpt.com/plugins). Press **Add**, then **Add custom MCP server**.
+2. Type AI With Me as the name. Under Connection, paste your address into **Server URL**. Leave Authentication on OAuth.
+3. Read the warning, tick **I understand and want to continue**, then press **Create as a plugin**.
+4. Follow what ChatGPT shows next. We haven't seen those screens yet. When you're asked to sign in to your site, sign in and you'll see an Allow screen. Pick what ChatGPT may do.
 
-[OpenAI's help page](https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt) has the details.
+[OpenAI's help page](https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt) says which plans can do this, and has the details.
 
 **If ChatGPT says "Unknown tool"** when it saves or looks up a note, ChatGPT turned the call down itself. The request never reaches your site or your account, so nothing is saved. Try removing AI With Me from ChatGPT's apps, then add it again with the same address and press Allow. Pressing Refresh tools on its own didn't help when we tried it (2026-12-17, with ChatGPT connected to an AI With Me account), and we haven't yet confirmed that adding it again does. If it still happens after that, tell OpenAI's support: the call never leaves ChatGPT.
 
