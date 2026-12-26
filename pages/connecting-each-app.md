@@ -14,6 +14,7 @@ sources:
   - sethshoultes/ai-with-me-dev:src/Admin/Steps.php@785d7d83
   - sethshoultes/ai-with-me-dev:src/Admin/Menu.php@785d7d83
   - sethshoultes/ai-with-me-site#158 (ChatGPT's Add menu and form, seen 2026-12-26)
+  - sethshoultes/ai-with-me-cloud#332 (Claude's and Grok's menus, seen on the web 2026-12-08)
   - sethshoultes/ai-with-me-cloud#334 (the live ChatGPT retries and tail, 2026-12-17)
 reviewed: 2026-12-17
 status: current
@@ -34,7 +35,7 @@ Install two plugins on your WordPress site:
 
 Then open the AI With Me menu, pick your app under Connect an AI app, and press **Copy address**. That's the address you paste in every step below.
 
-These are the same steps AI With Me shows on its own Connect an AI app page in WordPress, except ChatGPT's, which are newer here. Each app changes its screens now and then. If a button has a different name when you get there, follow the app's own help page.
+These are the same steps AI With Me shows on its own Connect an AI app page in WordPress, except ChatGPT's, Claude's and Grok's, which are newer here. Each app changes its screens now and then. If a button has a different name when you get there, follow the app's own help page.
 
 ## ChatGPT
 
@@ -51,7 +52,9 @@ We opened the screens in steps 1 to 3 on a ChatGPT Business workspace on 26 Dece
 
 ## Claude
 
-1. In Claude on the web or desktop, open Settings, then Connectors, then Add custom connector.
+We last saw these menus on 8 December 2026, on the web.
+
+1. In Claude, on the web, open Settings, then Connectors. The page is headed Your plugins. Click **Add**, then **Add custom connector**.
 2. Paste your address.
 3. Sign in to your site and you'll see an Allow screen. Pick what Claude may do. Once it's added on the web, it shows in the Claude phone app too.
 
@@ -102,8 +105,10 @@ Gemini needs a personal Google account in the US. Work and school accounts can't
 
 ## Grok
 
-1. On grok.com, on the web, open Connectors, then New Connector, then Custom.
-2. Paste your address.
+We last saw these menus on 8 December 2026, on the web.
+
+1. On grok.com, on the web, click **+** in the message box, then **Add connector**, then **Add a custom connector**.
+2. Type AI With Me as the name. Paste your address into **Server URL**, then click **Add MCP**.
 3. Sign in to your site and you'll see an Allow screen. Pick what Grok may do. Done.
 
 ## Muse
