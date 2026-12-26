@@ -33,6 +33,7 @@ For now the pages live here on GitHub. Later, ai-with-me.com will show the same 
 | [Asking about someone's Legacy](pages/legacy-asking.md) | For a person someone named: connect your own AI app, sign in with the address the email came to, ask one question at a time, and what each answer means |
 | [Notes on GitHub](pages/notes-on-github.md) | Keeping your notes in a private GitHub repository you own |
 | [Notes on your computer](pages/notes-on-your-computer.md) | Keeping your notes on your own computer |
+| [Your notes are plain files](pages/your-notes-are-plain-files.md) | What a note file looks like, where to find it, changing one yourself, and the public format for other tools |
 | [Add AI With Me from a terminal](pages/add-it-to-an-app.md) | One line in a terminal connects Claude Code, Codex, Cursor or VS Code |
 | [WebMCP for your site](pages/webmcp.md) | A free npm package that hands your site's tools to an AI agent in the browser |
 | [Saving an email as a note](pages/email-in.md) | Forwarding an email to your own private address to keep it |
