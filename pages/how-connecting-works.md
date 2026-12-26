@@ -14,6 +14,7 @@ sources:
   - sethshoultes/ai-with-me-dev#113
   - sethshoultes/ai-with-me:src/Admin/Health.php@6e246fe
   - sethshoultes/ai-with-me-dev#191
+  - sethshoultes/ai-with-me-site#158 (the Pro-plan read-only line removed, as in ai-with-me-kb#42)
   - sethshoultes/ai-with-me-dev#196
   - sethshoultes/ai-with-me-dev#229
   - sethshoultes/ai-with-me-dev#230
@@ -51,7 +52,7 @@ Use your usual browser. If the app opens its own browser and your sign-in page w
 
 Sign in the usual way. Don't use a password reset to get in, because changing a password disconnects your AI apps. If you got a reset email, you don't need it. If you can't sign in, ask your site's administrator to set you up with a new password, then connect again.
 
-[Connecting each app](connecting-each-app.md) has the steps for ChatGPT, Claude, Claude Code, Codex, Gemini, Grok and Muse. Any app that lets you add your own connector can connect. Two things to know: on ChatGPT's Pro plan the app can read your site but can't leave drafts, and Muse connects from your computer, not your phone.
+[Connecting each app](connecting-each-app.md) has the steps for ChatGPT, Claude, Claude Code, Codex, Gemini, Grok and Muse. Any app that lets you add your own connector can connect. Muse connects from your computer, not your phone. [OpenAI's help page](https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt) says which ChatGPT plans can add one.
 
 ## Finding your address
 
