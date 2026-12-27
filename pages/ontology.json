@@ -120,7 +120,7 @@
       "name": "Account page",
       "group": "you",
       "status": "live",
-      "definition": "Where you run it all, at mcp.ai-with-me.com/account. Its tabs are Home, AI apps, Memory, Conversations, Decisions, Computers and Account; your reports are on the Account tab.",
+      "definition": "Where you run it all, at mcp.ai-with-me.com/account. Its tabs are Home, Memory, To-do, Conversations and Account; your reports are on the Account tab.",
       "aliases": [
         "/account",
         "pages.ts"
@@ -553,7 +553,7 @@
       "name": "Grant",
       "group": "apps",
       "status": "live",
-      "definition": "What one app may do for you, chosen on the Allow screen: which levels it may read, and its abilities, such as memory, conversations and, once its box is on the Allow screen, tasks. You change it or disconnect the app on the AI apps tab.",
+      "definition": "What one app may do for you, chosen on the Allow screen: which levels it may read, and its abilities, such as memory, conversations and, once its box is on the Allow screen, tasks. You change it or disconnect the app on Home, under Your AI apps.",
       "aliases": [
         "OAuth grant",
         "abilities",

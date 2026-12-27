@@ -31,13 +31,13 @@ An AI agent is a program that works on its own for you. If you connect one to yo
 
 It's off unless you tick it. When an agent connects to your account, the page asks what it may do, one box each:
 
-- **Read and save your Public notes.** Public notes are the ones any of your own AI apps can see, never the internet.
-- **Make payment links for your plan.** "The agent can send you a Stripe link to upgrade your plan. Nothing is charged unless you open it and pay."
+- **Read, save and delete your Public notes.** Public notes are the ones any of your own AI apps can see, never the internet.
+- **Make payment links for your plan.** "It can send you a Stripe link to upgrade your plan. Nothing is charged unless you open it and pay."
 
 Ticking the first never ticks the second.
 
 ## Turning it off
 
-Open [your account](https://mcp.ai-with-me.com/account), go to the **AI apps** tab, and disconnect the agent. Each agent's line says exactly what it can do, such as "It can read and save your Public notes only, and make payment links for your plan."
+Open [your account](https://mcp.ai-with-me.com/account), find the agent on **Home** under **Your AI apps**, in the **Other** list, and disconnect it. Each agent's line says exactly what it can do, such as "It can read, save and delete your Public notes only, and make payment links for your plan."
 
 To keep the agent but stop the payment links, disconnect it, then connect it again and leave **Make payment links for your plan** unticked.

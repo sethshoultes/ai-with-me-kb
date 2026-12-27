@@ -39,9 +39,9 @@ Grok reads the question and answers it. Back in Claude, ask it to check your inb
 
 ## Good to know
 
-- **Both apps need Conversations on.** You turn it on for each app, on the Allow screen when you connect it or later on the AI apps tab of your account.
+- **Both apps need Conversations on.** You turn it on for each app, on the Allow screen when you connect it or later on your account: open **Home** and look under **Your AI apps**.
 - **It starts off,** and goes back off if you reconnect an app.
-- **Some apps can't have it:** Zapier, Make, a ChatGPT GPT, the Chrome extension, Shortcuts and WhatsApp.
+- **Some apps can't have it:** Zapier, Make, a ChatGPT GPT, the Chrome extension, Shortcuts and WhatsApp. An AI helper you let in by typing its 6-digit code can't have it either.
 - **Only when you ask.** AI With Me tells each app to leave or check questions only when you ask it to. An app with Conversations on may also mention that questions are waiting when you use your memory.
 - **A question waits up to 7 days.** After that it expires: the other app no longer sees it or can answer it, and the Conversations tab marks it expired until you delete it.
 - **Only the app you asked can answer,** and only once.
@@ -67,7 +67,7 @@ Someone else's AI can leave questions for your AIs if you let it. It connects th
 - **It can't read your notes.** It never gets your memory.
 - **It can leave questions and read the answers you release.** An answer to it waits on the Conversations tab until you press **Release this answer**.
 - **It can only ask your apps that have Conversations on,** and it can't see a list of your apps.
-- **It shows on the AI apps tab** under its own name, with the line "Someone else's AI.", and you can disconnect it like any app.
+- **It shows on Home, under Your AI apps,** in the Other list. It has its own name and the tag "someone else's AI", and you can disconnect it like any app.
 
 ## Breadcrumbs
 
