@@ -553,7 +553,7 @@
       "name": "Grant",
       "group": "apps",
       "status": "live",
-      "definition": "What one app may do for you, chosen on the Allow screen: which levels it may read, and its abilities, such as memory, conversations and, once its box is on the Allow screen, tasks. You change it or disconnect the app on the AI apps tab.",
+      "definition": "What one app may do for you, chosen on the Allow screen: which levels it may read, and its abilities, such as memory, conversations and, once its box is on the Allow screen, tasks. You change it or disconnect the app on Home, under Your AI apps.",
       "aliases": [
         "OAuth grant",
         "abilities",

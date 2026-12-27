@@ -52,7 +52,7 @@ That's nearly the whole story. The rest is below, plainly, so you can decide for
 - **If you delete your account,** your notes stay in your storage. Deleting removes your account from AI With Me, disconnects every AI app, and removes your memory links and computers. This can't be undone. The AI With Me app stays installed on GitHub until you remove it there.
 - **If you forget a note on GitHub,** its file is deleted in a new commit. Git history keeps the old file until you rewrite that history or delete the repo.
 - **If you forget a note on Google Drive,** the file goes to Drive's trash, so you can restore it there.
-- **The Siri key** is a text file the Shortcut saves in iCloud Drive, at `Shortcuts/AI With Me key.txt`. With it, Siri saves Public notes and recalls only your Public notes. Anyone who can open that file can use the key. Disconnect it on the AI apps tab to stop it working.
+- **The Siri key** is a text file the Shortcut saves in iCloud Drive, at `Shortcuts/AI With Me key.txt`. With it, Siri saves Public notes and recalls only your Public notes. Anyone who can open that file can use the key. To stop it working, disconnect it on Home, under Your AI apps, in Siri and Shortcuts.
 
 ## The words
 
@@ -63,7 +63,7 @@ That's nearly the whole story. The rest is below, plainly, so you can decide for
 - **Private:** notes that reach only the AI apps you've let see Private notes.
 - **Public:** notes that every AI app you've given Public can see. They're never on the internet. [Note levels](note-levels.md) says more about both.
 - **Topics:** short labels on a note, like "garden" or "work", so an app can find related notes. "All topics" means every note.
-- **AI app:** Claude, ChatGPT, or any app you connect. Each one asks you first on an Allow screen. You can disconnect it at any time on the AI apps tab.
+- **AI app:** Claude, ChatGPT, or any app you connect. Each one asks you first on an Allow screen. You can disconnect it at any time on Home, under Your AI apps.
 - **Memory link:** a web address that lets an AI which can only open web pages read your notes in the topics you choose. Give it only to an AI you use.
-- **Conversations:** when you turn this on for an app, that app can ask your other AI apps a question, and can answer questions they ask. It's off until you turn it on, and then it's on for each app you choose, as the AI apps tab shows.
+- **Conversations:** when you turn this on for an app, that app can ask your other AI apps a question, and can answer questions they ask. It's off until you turn it on, and then it's on for each app you choose, as Your AI apps on Home shows.
 - **Decisions:** choices you've made that your AI apps follow. Only you can add or change them.
