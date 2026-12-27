@@ -48,5 +48,5 @@ WhatsApp saves and reads only your Public notes. Public notes are the ones any o
 
 - Each note is kept in your memory like any other, marked as from WhatsApp.
 - We don't keep your phone number or the text of your messages anywhere else.
-- To stop, send STOP, or disconnect WhatsApp under **AI apps** on your account page. Your notes stay.
+- To stop, send STOP, or disconnect WhatsApp under **Your AI apps** on your account page. Your notes stay.
 

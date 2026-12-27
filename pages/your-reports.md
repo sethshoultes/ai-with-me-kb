@@ -40,4 +40,4 @@ There's nothing you need to do with them. They're for your records.
 
 ## A report from someone else's AI
 
-If you've let an outside AI connect to your memory, it can send reports too, up to 3 a day of its own. Those are marked as from someone else's AI, with the name it gave itself. If you didn't expect it, disconnect it under **AI apps** on your account page.
+If you've let an outside AI connect to your memory, it can send reports too, up to 3 a day of its own. Those are marked as from someone else's AI, with the name it gave itself. If you didn't expect it, disconnect it under **Your AI apps** on your account page.

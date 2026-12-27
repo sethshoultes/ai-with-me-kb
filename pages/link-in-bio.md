@@ -79,7 +79,7 @@ We take the location and camera details out of the photo before we keep it. A ne
 
 ## How a page gets made
 
-You turn on Link in Bio for an AI app, under **AI apps** on your account page. Only the apps you turn it on for can change and publish your page.
+You turn on Link in Bio for an AI app, under **Your AI apps** on your account page. Only the apps you turn it on for can change and publish your page.
 
 Then, in a chat with it:
 
@@ -143,7 +143,7 @@ Ask your app to take your page offline, and it's gone on the next view. You can 
 
 ## Search engines
 
-A page asks search engines not to list it until you turn on **Let search engines list my page**, on your account page under **AI apps**. Your AI app can't turn it on for you. Turn it off and search engines stop listing the page, though a listing can take a while to go.
+A page asks search engines not to list it until you turn on **Let search engines list my page**, on your account page under **Your Link in Bio page**. Your AI app can't turn it on for you. Turn it off and search engines stop listing the page, though a listing can take a while to go.
 
 While it's on, search engines only ever list a version a person on our team checked. A change you publish with your yes goes up for visitors at once, and the listing follows once a person has checked it. Until then, search engines keep the version they last checked. A page that went up on the automatic check alone isn't listed until a person has looked at it.
 
@@ -151,7 +151,7 @@ A page isn't listed while it isn't showing, while our team's take-down of it sta
 
 ## Download your page
 
-Your page is yours. On your account page, under **AI apps**, you can download it as a web page file (HTML) to put up on your own site, or as a plain data file (JSON) of its words and links. The web page file has no Report link, and your photo is inside it. You can download it whatever state the page is in, offline included.
+Your page is yours. On your account page, under **Your Link in Bio page**, you can download it as a web page file (HTML) to put up on your own site, or as a plain data file (JSON) of its words and links. The web page file has no Report link, and your photo is inside it. You can download it whatever state the page is in, offline included.
 
 ## When your plan ends
 
