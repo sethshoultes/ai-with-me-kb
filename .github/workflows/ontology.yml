@@ -1,0 +1,29 @@
+name: ontology
+
+# pages/ontology.json is served live and read by AI apps, so a pull that changes it gets this one check: the file is one
+# valid JSON object (#46). A pull of text pages alone starts nothing here, on purpose: keep the paths this narrow.
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths:
+      - pages/ontology.json
+      - .github/workflows/ontology.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ontology-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  valid-json:
+    if: github.event.pull_request.draft == false
+    runs-on: ubuntu-latest   # a public repo never gets one of our own runners
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: pages/ontology.json is one valid JSON object
+        run: jq -es 'length == 1 and (.[0] | type == "object")' pages/ontology.json
