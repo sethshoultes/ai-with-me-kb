@@ -16,6 +16,8 @@ sources:
   - sethshoultes/ai-with-me-cloud:src/decisions/ask.ts@4058aefd
   - sethshoultes/ai-with-me-cloud:src/oauth/fixed.ts@fd32be05
   - sethshoultes/ai-with-me-cloud:src/legacy-ask.ts@fd32be05
+  - sethshoultes/ai-with-me-cloud:src/instant/notes.ts@6f39c988
+  - sethshoultes/ai-with-me-cloud:src/instant/chain.ts@6f39c988
   - sethshoultes/ai-with-me-cloud:migrations/0017_mailin.sql@4058aefd
   - sethshoultes/ai-with-me-cloud:migrations/0021_billing.sql@4058aefd
   - sethshoultes/ai-with-me-cloud:migrations/0022_whatsapp.sql@4058aefd
@@ -45,6 +47,7 @@ That's nearly the whole story. The rest is below, plainly, so you can decide for
 ## What leaves AI With Me
 
 - **Your decisions go to Ollama Cloud only through Legacy, for now.** [Legacy](legacy.md) lets people you name ask about what you've kept, after you've died, or sooner if you choose. Once asking is open and one of them asks, their question goes to a model provider, Ollama Cloud, for the answer, with notes and decisions from the list you've read there. Legacy looks for words about money, credentials, logins and legal matters, and holds a question back when it finds one. It doesn't catch every such question, so some can still be sent. Your AI apps can't ask about your decisions yet. We're trying that on one test account.
+- **Instant answers send some of your notes out, if you turn them on.** They let one of your AI apps ask a question and get an answer straight back from another AI model. They're off until you turn them on, on the **Conversations** tab of your account. The question and up to 8 of the notes that app may see, Private ones too if you've allowed it, go to a model at Cloudflare. If Cloudflare is busy, slow, down or low for the day, they go to Ollama Cloud, an outside service, so sometimes both get them. We don't keep the question, the notes or the answer.
 - **Your email address goes to Resend,** the mail provider, whenever AI With Me sends you a sign-in code or a notice.
 - **WhatsApp replies and daily counts go to Meta,** if you use WhatsApp.
 - **Your email address goes to Stripe** at checkout, if you choose a paid plan.
