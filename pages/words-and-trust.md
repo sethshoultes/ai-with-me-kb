@@ -44,7 +44,7 @@ That's nearly the whole story. The rest is below, plainly, so you can decide for
 
 ## What leaves AI With Me
 
-- **Your decisions go to Ollama Cloud only through Legacy, for now.** If you've turned Legacy on and someone you named asks a question, it goes to a model provider, Ollama Cloud, for the answer, with notes and decisions from your Legacy review. Questions that mention money, credentials, logins or legal matters are held back, not sent. Your AI apps can't ask about your decisions yet. We're trying that on one test account.
+- **Your decisions go to Ollama Cloud only through Legacy, for now.** [Legacy](legacy.md) lets people you name ask about what you've kept, after you've died, or sooner if you choose. Once asking is open and one of them asks, their question goes to a model provider, Ollama Cloud, for the answer, with notes and decisions from the list you've read there. Questions that mention money, credentials, logins or legal matters are held back, not sent. Your AI apps can't ask about your decisions yet. We're trying that on one test account.
 - **Your email address goes to Resend,** the mail provider, whenever AI With Me sends you a sign-in code or a notice.
 - **WhatsApp replies and daily counts go to Meta,** if you use WhatsApp.
 - **Your email address goes to Stripe** at checkout, if you choose a paid plan.
