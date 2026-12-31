@@ -33,7 +33,7 @@ Turn Legacy on in the **Legacy** box on the **Memory** tab of your account at [m
 - **Your marks are stored on ai-with-me.com,** not in your note files. Your notes themselves never move.
 - **Turning Legacy off keeps your marks,** so you can turn it on again later. Remove all your marks with **Remove all**, which asks first.
 - **Some notes are left out.** Legacy looks for words about money, passwords, logins and legal matters, for text that looks like a key, and for hidden text. When it finds one, it doesn't use that note. The review marks each one with "Won't be used" and the reason, so you can reword it.
-- **It doesn't catch every such note.** When you read your list, unmark anything you wouldn't want quoted.
+- **It doesn't catch every such note.** When you read your list, look for notes you wouldn't want quoted, and unmark each one, or its topic.
 
 ## Who may ask
 
