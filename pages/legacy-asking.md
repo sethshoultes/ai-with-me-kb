@@ -31,7 +31,7 @@ Only when someone asks, your question and their kept notes go to an outside serv
 - **Their own words.** One or more quotes. Each is whole sentences from a note they kept, with the day they wrote it (in UTC) and the note's id. No one has added to them or spoken for them. A "…" means the note goes on. Your app should show them as written.
 - **A whole note, or "Drawn from a longer note they kept."** When a note has more than one heading, a part of it could be read under the wrong one, so it is never cut. A note of up to 1,200 characters is quoted whole. A longer one gives only this line, with its day and id, and none of its words.
 - **"They didn't write about that in the notes they kept."** Their kept notes don't cover it.
-- **"That touches money, accounts, logins or legal matters, so Legacy doesn't answer it."** These are never answered, whatever they wrote.
+- **"That touches money, accounts, logins or legal matters, so Legacy doesn't answer it."** You get this when Legacy spots one of those subjects, whatever they wrote about it. It doesn't spot every one.
 - **"Legacy can't answer right now. Please try again later."** It's busy, or you've reached a limit. You can ask about 10 questions a day about one person.
 - **"Their notes can't be reached right now. Try again later."** Their notes are kept somewhere that isn't answering, like a computer that's switched off.
 - **"There's nothing to ask about for that address."** It goes on: "Check that you typed it correctly and that you signed in with the address our email came to. If someone named you, we'll email you when asking opens." This is the same answer whatever the reason: they didn't name you, asking isn't open, they closed it, or there's no such Legacy.
