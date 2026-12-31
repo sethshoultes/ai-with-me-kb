@@ -33,7 +33,7 @@ Turn Legacy on in the **Legacy** box on the **Memory** tab of your account at [m
 - **Your marks are stored on ai-with-me.com,** not in your note files. Your notes themselves never move.
 - **Turning Legacy off keeps your marks,** so you can turn it on again later. Remove all your marks with **Remove all**, which asks first.
 - **Some notes are left out.** Legacy looks for words about money, passwords, logins and legal matters, for text that looks like a key, and for hidden text. When it finds one, it doesn't use that note. The review marks each one with "Won't be used" and the reason, so you can reword it.
-- **It doesn't catch every such note.** The list you read shows only the first line of each one. To read a whole note, press **Edit** on it under **Your notes** on the **Memory** tab. If you wouldn't want it quoted, untick **Keep this note** and press **Save Legacy marks**. If a topic keeps it, unmark the topic.
+- **It doesn't catch every such note.** So read each one to the end. If you wouldn't want a note quoted, find it under **Your notes** on the **Memory** tab, untick **Keep this note** and press **Save Legacy marks**. If a topic keeps it, unmark the topic.
 
 ## Who may ask
 
@@ -58,9 +58,10 @@ They can't read your notes or add anyone. Every change they make emails you. A t
 
 ## Read what you've kept
 
-Nothing you've kept can be asked about until you've read it. Under **Before anyone can ask**, press **Read what you've kept**. The page lists the first line of each kept note, then of each ruling. Someone who asks may be shown more of a note than that. A note that may name someone says so. Press **I've read these** at the end.
+Nothing you've kept can be asked about until you've read it. Under **Before anyone can ask**, press **Read what you've kept**. The page shows the whole of each kept note, then of each ruling. Someone who asks may be shown any part of them. A note that may name someone says so. Press **I've read these** at the end.
 
 - **A mark made after you read waits.** The box says how many kept notes are waiting for you to read them, and those notes can't be asked about until you read again.
+- **A note you change later waits too.** If a note you've read is edited, it has to be read again before anyone can ask about it.
 - **If your list changes while you read,** say an app saves a new note into a marked topic, the button refuses: "Your list changed while you read it." Read it again, then press it once more.
 - **Once a year we email you** to check that Legacy is still set the way you want. If you don't confirm, nothing is deleted.
 
