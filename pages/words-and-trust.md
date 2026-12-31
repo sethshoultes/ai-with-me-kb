@@ -5,6 +5,7 @@ page_level: public
 topics: [account, words, trust, privacy, memory]
 sources:
   - sethshoultes/ai-with-me-dev#238
+  - sethshoultes/ai-with-me-cloud#441
   - sethshoultes/ai-with-me-cloud:AGENTS.md@4058aefd
   - sethshoultes/ai-with-me-cloud:src/pages.ts@4058aefd
   - sethshoultes/ai-with-me-cloud:src/lib/crypto.ts@4058aefd
@@ -13,6 +14,8 @@ sources:
   - sethshoultes/ai-with-me-cloud:src/feedback.ts@4058aefd
   - sethshoultes/ai-with-me-cloud:src/decisions/stoplist.ts@4058aefd
   - sethshoultes/ai-with-me-cloud:src/decisions/ask.ts@4058aefd
+  - sethshoultes/ai-with-me-cloud:src/oauth/fixed.ts@fd32be05
+  - sethshoultes/ai-with-me-cloud:src/legacy-ask.ts@fd32be05
   - sethshoultes/ai-with-me-cloud:migrations/0017_mailin.sql@4058aefd
   - sethshoultes/ai-with-me-cloud:migrations/0021_billing.sql@4058aefd
   - sethshoultes/ai-with-me-cloud:migrations/0022_whatsapp.sql@4058aefd
@@ -41,7 +44,7 @@ That's nearly the whole story. The rest is below, plainly, so you can decide for
 
 ## What leaves AI With Me
 
-- **Decisions go to Ollama Cloud.** When an app you allow asks what you would decide, its question and the decisions that apply (choices you've made that your AI apps follow) go to a model provider, Ollama Cloud, for the answer. Questions about money, credentials, logins or legal matters are never sent. They always come to you.
+- **Your decisions go to Ollama Cloud only through Legacy, for now.** [Legacy](legacy.md) lets people you name ask about what you've kept, after you've died, or sooner if you choose. Once asking is open and one of them asks, their question goes to a model provider, Ollama Cloud, for the answer, with notes and decisions from the list you've read there. Legacy looks for words about money, credentials, logins and legal matters, and holds a question back when it finds one. It doesn't catch every such question, so some can still be sent. Your AI apps can't ask about your decisions yet. We're trying that on one test account.
 - **Your email address goes to Resend,** the mail provider, whenever AI With Me sends you a sign-in code or a notice.
 - **WhatsApp replies and daily counts go to Meta,** if you use WhatsApp.
 - **Your email address goes to Stripe** at checkout, if you choose a paid plan.
@@ -66,4 +69,4 @@ That's nearly the whole story. The rest is below, plainly, so you can decide for
 - **AI app:** Claude, ChatGPT, or any app you connect. Each one asks you first on an Allow screen. You can disconnect it at any time on Home, under Your AI apps.
 - **Memory link:** a web address that lets an AI which can only open web pages read your notes in the topics you choose. Give it only to an AI you use.
 - **Conversations:** when you turn this on for an app, that app can ask your other AI apps a question, and can answer questions they ask. It's off until you turn it on, and then it's on for each app you choose, as Your AI apps on Home shows.
-- **Decisions:** choices you've made that your AI apps follow. Only you can add or change them.
+- **Decisions:** your own record of the calls you've made. Your AI apps don't read these yet. Only you can add or change them.
