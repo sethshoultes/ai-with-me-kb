@@ -152,6 +152,6 @@ Each one opens your browser to sign in with your email and press Allow.
 
 Tell your AI app your idea for a post. It leaves a draft on your site and gives you a link. Open it, read it, change what you like, and publish it yourself in WordPress.
 
-It writes drafts by default. To have it publish for you, an administrator turns publishing on in the AI With Me menu, on the Settings tab. Then the person the app acts as presses **Let it publish** next to that app under Your AI apps, where each app says whether it can publish.
+It writes drafts by default. To have it publish for you, the person the app acts as presses **Let it publish** next to that app under Your AI apps, where each app says whether it can publish. An administrator can switch publishing off for the whole site on the Settings tab.
 
 To stop an app, open the AI With Me menu on your site, find it under Your AI apps, and press **Disconnect**. If an app's row says Reconnect to add, see [Reconnecting an app](how-connecting-works.md#reconnecting-an-app).

@@ -35,7 +35,7 @@ Another plugin can add more tools, but only if you let it. A plugin that adds to
 
 Not unless it's switched on. Everything it writes is a draft that only you and your team can see until it's published.
 
-If an administrator turns publishing on in the AI With Me menu, on the Settings tab, and the person the app acts as presses Let it publish next to it under Your AI apps, that app can publish, schedule and unpublish your own posts. Each one is listed there with an undo. The undo can't recall emails, feeds or pingbacks already sent.
+If the person the app acts as presses **Let it publish** next to it under Your AI apps, that app can publish, schedule and unpublish your own posts. Each one is listed there with an undo. The undo can't recall emails, feeds or pingbacks already sent.
 
 An administrator can switch publishing off for the whole site. When publishing is off for an app, it still sees the publishing tools, and it's told in plain words why it can't use them.
 

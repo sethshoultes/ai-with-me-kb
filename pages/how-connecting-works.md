@@ -68,13 +68,13 @@ The page only tells you the address your site gives out. It doesn't prove the si
 
 ## What you see on the Allow screen
 
-- **Who's connecting.** "Claude wants to work on yoursite.com", then "Signed in as" and your name. Read that name before you press Allow: the app will act as that person. If it isn't you, say an old administrator login your browser kept, press **Not you?**. It signs you out and brings you back to the same Allow screen once you sign in as the right person. Or press Cancel, and nothing is connected.
-- **What it may do.** Write drafts (you publish them), Publish its own posts (like an Author), Edit anything (like an Editor), or Everything I can do (like an Administrator). Anything above your own role is greyed out. An app can never do more than you can. The first time, it suggests Publish its own posts, and publishing stays off until you press Let it publish under Your AI apps. After that, it starts on whatever you picked last time. The Allow screen is the only place you choose this.
+- **Who's connecting.** "Claude wants to work on yoursite.com", then "Signed in as" and your name. Read that name before you press Allow: the app will act as that person. If it isn't you, say an old administrator login your browser kept, press **Not you?**. It signs you out and brings you back to the same Allow screen once you sign in as the right person. Or press **Deny**, and nothing is connected.
+- **What it may do.** Write drafts (you publish them), Publish its own posts (like an Author), Edit anything (like an Editor), or Everything I can do (like an Administrator). Anything above your own role is greyed out. An app can never do more than you can. The first time, it suggests Publish its own posts, and publishing stays off until you press Let it publish under Your AI apps. After that, it starts on whatever you picked last time. You can change it later under **May do**, next to the app under Your AI apps.
 - **Which notes it can see**, when Memory is on: Public (ticked to start), Private (unticked), and Team if your site has team memory. See [Note levels](note-levels.md).
 - **What it can use.** Each tool it gets, with a warning for any that can change or remove things.
 - **The app's name and where it sends you back.** Only press Allow if you just started connecting an app yourself.
 
-Publishing is a separate switch, and it stays off until you turn it on. An administrator turns it on on the Settings tab, then the person the app acts as presses Let it publish next to that app under Your AI apps. **Stop publishing** on the same row turns it off again: the app goes back to leaving drafts, and posts it already published or scheduled stay as they are.
+Publishing is a separate switch for each app, and it stays off until the person the app acts as presses **Let it publish** next to that app under Your AI apps. **Stop publishing** on the same row turns it off again: the app goes back to leaving drafts, and posts it already published or scheduled stay as they are. An administrator can switch publishing off for the whole site on the Settings tab.
 
 ## After you connect
 
