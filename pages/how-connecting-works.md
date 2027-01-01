@@ -74,7 +74,7 @@ The page only tells you the address your site gives out. It doesn't prove the si
 - **What it can use.** Each tool it gets, with a warning for any that can change or remove things.
 - **The app's name and where it sends you back.** Only press Allow if you just started connecting an app yourself.
 
-Publishing is a separate switch for each app, and it stays off until the person the app acts as presses **Let it publish** next to that app under Your AI apps. **Stop publishing** on the same row turns it off again: the app goes back to leaving drafts, and posts it already published or scheduled stay as they are. An administrator can switch publishing off for the whole site on the Settings tab.
+Publishing is a separate switch for each app, and it starts off. To turn it on, the person who connected the app presses **Let it publish** next to it under Your AI apps. If the button isn't there on an app you connected, check that **May do** isn't set to Drafts only. **Stop publishing** on the same row turns it off again: the app goes back to leaving drafts, and posts it already published or scheduled stay as they are. An administrator can switch publishing off for the whole site on the Settings tab.
 
 ## After you connect
 
